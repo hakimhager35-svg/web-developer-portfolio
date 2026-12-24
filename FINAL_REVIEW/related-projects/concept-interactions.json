@@ -1,0 +1,93 @@
+[
+  {
+    "project": "معرض النجار للأثاث والمطابخ",
+    "action": "1.40 متر",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "عيادة د. عاصم عبيد البيطرية",
+    "action": "قطة",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "عيادة الشعراء البيطرية",
+    "action": "قطط",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "قاعة إليا للأفراح",
+    "action": "خطوبة",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "قاعة ريفيرا للمناسبات",
+    "action": "الكوشة",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "سامح حسن بيوتي سالون",
+    "action": "اطلب الموقع ده",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "Rosale Flowers",
+    "action": "أصفر",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "بصريات ايما",
+    "action": "طبي",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "بدير للستائر والأنتيكات",
+    "action": "افتح الموقع",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "باركاديلو للحيوانات الأليفة",
+    "action": "كلب",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "ديزني لاند — حضانة أطفال",
+    "action": null,
+    "clicked": false,
+    "reason": "Control not visible",
+    "errors": []
+  },
+  {
+    "project": "كارما كار كير ٧٧",
+    "action": "غسيل داخلي وخارجي",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "My Bike Shop",
+    "action": "أحمر",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "دراي كلين سوبر ستار ٢",
+    "action": "تنظيف جاف",
+    "clicked": true,
+    "errors": []
+  },
+  {
+    "project": "M&S Gift Gallery — هدايا وشنط",
+    "action": "زواج أو خطوبة",
+    "clicked": true,
+    "errors": []
+  }
+]

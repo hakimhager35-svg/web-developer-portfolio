@@ -1,0 +1,935 @@
+[
+  {
+    "project": "EduBridge — جسر التعلّم",
+    "links": [
+      {
+        "raw": "#/",
+        "url": "http://127.0.0.1:62504/#/",
+        "status": "BLOCKED",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/library",
+        "url": "http://127.0.0.1:62504/#/library",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/mentor",
+        "url": "http://127.0.0.1:62504/#/mentor",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/progress",
+        "url": "http://127.0.0.1:62504/#/progress",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/games",
+        "url": "http://127.0.0.1:62504/#/games",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/cell",
+        "url": "http://127.0.0.1:62504/#/lesson/cell",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/dna",
+        "url": "http://127.0.0.1:62504/#/lesson/dna",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/atom",
+        "url": "http://127.0.0.1:62504/#/lesson/atom",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/heart",
+        "url": "http://127.0.0.1:62504/#/lesson/heart",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/solar",
+        "url": "http://127.0.0.1:62504/#/lesson/solar",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/water",
+        "url": "http://127.0.0.1:62504/#/lesson/water",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      }
+    ],
+    "forms": []
+  },
+  {
+    "project": "KAFA — قهوة بطابع مختلف",
+    "links": [
+      {
+        "raw": "#top",
+        "url": "http://127.0.0.1:59761/#top",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#story",
+        "url": "http://127.0.0.1:59761/#story",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#roast",
+        "url": "http://127.0.0.1:59761/#roast",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#coffee",
+        "url": "http://127.0.0.1:59761/#coffee",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#shop",
+        "url": "http://127.0.0.1:59761/#shop",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "mailto:hello@kafa.coffee",
+        "url": "mailto:hello@kafa.coffee",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "forms": []
+  },
+  {
+    "project": "Mac / Guide",
+    "links": [
+      {
+        "raw": "#details",
+        "url": "http://127.0.0.1:49970/#details",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#top",
+        "url": "http://127.0.0.1:49970/#top",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#device",
+        "url": "http://127.0.0.1:49970/#device",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#shops",
+        "url": "http://127.0.0.1:49970/#shops",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "https://www.apple.com/eg/macbook-pro/liquid-retina-xdr-display/specs/",
+        "url": "https://www.apple.com/eg/macbook-pro/liquid-retina-xdr-display/specs/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/14-inch-macbook-pro-m6-mhwt4ae-a",
+        "url": "https://tradelinestores.com/products/14-inch-macbook-pro-m6-mhwt4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/shop/buy-mac/macbook-pro",
+        "url": "https://www.apple.com/shop/buy-mac/macbook-pro",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://linkemstores.com/product/7756?att1=Citrus",
+        "url": "https://linkemstores.com/product/7756?att1=Citrus",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/13-inch-macbook-neo-mhfe4ae-a",
+        "url": "https://tradelinestores.com/products/13-inch-macbook-neo-mhfe4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/13-inch-macbook-air-mdhh4ae-a",
+        "url": "https://tradelinestores.com/products/13-inch-macbook-air-mdhh4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/13-inch-macbook-air-mdh94ae-a",
+        "url": "https://tradelinestores.com/products/13-inch-macbook-air-mdh94ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/15-inch-macbook-air-mdvk4ae-a",
+        "url": "https://tradelinestores.com/products/15-inch-macbook-air-mdvk4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.dubaiphone.net/en/shop/macbook-air-15-inch-m5-chip-with-10-core-cpu-10-core-gpu-16gb-512gb-ssd-2",
+        "url": "https://www.dubaiphone.net/en/shop/macbook-air-15-inch-m5-chip-with-10-core-cpu-10-core-gpu-16gb-512gb-ssd-2",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/15-inch-macbook-air-mdvq4ae-a",
+        "url": "https://tradelinestores.com/products/15-inch-macbook-air-mdvq4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/14-inch-macbook-pro-m5-pro-mgdn4ae-a",
+        "url": "https://tradelinestores.com/products/14-inch-macbook-pro-m5-pro-mgdn4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/14-inch-macbook-pro-m5-pro-mgdp4ae-a",
+        "url": "https://tradelinestores.com/products/14-inch-macbook-pro-m5-pro-mgdp4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/14-inch-macbook-pro-m5-max-mgdu4ae-a",
+        "url": "https://tradelinestores.com/products/14-inch-macbook-pro-m5-max-mgdu4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/16-inch-macbook-pro-m5-pro-mgea4ae-a",
+        "url": "https://tradelinestores.com/products/16-inch-macbook-pro-m5-pro-mgea4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/16-inch-macbook-pro-m5-max-mged4ae-a",
+        "url": "https://tradelinestores.com/products/16-inch-macbook-pro-m5-max-mged4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2g4ae-a",
+        "url": "https://tradelinestores.com/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2g4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2k4ae-a",
+        "url": "https://tradelinestores.com/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj2k4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mmf54ae-a",
+        "url": "https://tradelinestores.com/products/14-inch-macbook-pro-with-proled-xdr-display-m5-pro-mmf54ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/14-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2m4ae-a",
+        "url": "https://tradelinestores.com/products/14-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2m4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj304ae-a",
+        "url": "https://tradelinestores.com/products/16-inch-macbook-pro-with-proled-xdr-display-m5-pro-mj304ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj314ae-a",
+        "url": "https://tradelinestores.com/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj314ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tradelinestores.com/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2y4ae-a",
+        "url": "https://tradelinestores.com/products/16-inch-macbook-pro-with-proled-xdr-display-m5-max-mj2y4ae-a",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.tradelinestores.com",
+        "url": "https://www.tradelinestores.com/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.tradelinestores.com/stores",
+        "url": "https://www.tradelinestores.com/stores",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Mohandessin%2C%208%20Lebanon%20Street%2C%20Mohandessin%2C%20Cairo%2C%20Egypt",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mohandessin%2C%208%20Lebanon%20Street%2C%20Mohandessin%2C%20Cairo%2C%20Egypt",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=City%20Stars%2C%20Omar%20Ibn%20El%20Khattab%20St.%20Off%20El%20Nasr%20Rd.%20Heliopolis%2C%20Cairo%2C%20Egypt%20Store%20130%20Phase%201%2C%20Level%200",
+        "url": "https://www.google.com/maps/search/?api=1&query=City%20Stars%2C%20Omar%20Ibn%20El%20Khattab%20St.%20Off%20El%20Nasr%20Rd.%20Heliopolis%2C%20Cairo%2C%20Egypt%20Store%20130%20Phase%201%2C%20Level%200",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Dandy%20Mega%20Mall%2C%20Cairo%20Alex%20Desert%20Rd.%2C%20Cairo%2C%20Egypt%20Store%20105A%20Ground%20floor",
+        "url": "https://www.google.com/maps/search/?api=1&query=Dandy%20Mega%20Mall%2C%20Cairo%20Alex%20Desert%20Rd.%2C%20Cairo%2C%20Egypt%20Store%20105A%20Ground%20floor",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Arabia%2C%20Mehwer%2026th%20July%2C%206th%20of%20October%20City%2C%20Juhaynah%20Square%2C%20Cairo%2C%20Egypt%20Gate%209",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Arabia%2C%20Mehwer%2026th%20July%2C%206th%20of%20October%20City%2C%20Juhaynah%20Square%2C%20Cairo%2C%20Egypt%20Gate%209",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Concord%20Plaza%2C%20Concord%20plaza%20Mall%2C%20New%20Cairo%2C%2090th%20Street%2C%20South%20Investors%20Area%2C%20Cairo%2C%20Egypt%20Store%2036",
+        "url": "https://www.google.com/maps/search/?api=1&query=Concord%20Plaza%2C%20Concord%20plaza%20Mall%2C%20New%20Cairo%2C%2090th%20Street%2C%20South%20Investors%20Area%2C%20Cairo%2C%20Egypt%20Store%2036",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Americana%20Plaza%2C%20Mehwar%20Axis%20-%20El%20Sheikh%20Zayed",
+        "url": "https://www.google.com/maps/search/?api=1&query=Americana%20Plaza%2C%20Mehwar%20Axis%20-%20El%20Sheikh%20Zayed",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Sodic%20West%2C%20Beverly%20Hills%2C%20West%20Town%20Hub%2C%20Sodic%20West%2C%20Beverly%20Hills%20-%20In%20front%20of%20BISC%20School",
+        "url": "https://www.google.com/maps/search/?api=1&query=Sodic%20West%2C%20Beverly%20Hills%2C%20West%20Town%20Hub%2C%20Sodic%20West%2C%20Beverly%20Hills%20-%20In%20front%20of%20BISC%20School",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=San%20Stefano%2C%20El-Gaish%20Road%2C%20San%20Stefeno%2C%20Alexandria%2C%20Egypt%20Store%204",
+        "url": "https://www.google.com/maps/search/?api=1&query=San%20Stefano%2C%20El-Gaish%20Road%2C%20San%20Stefeno%2C%20Alexandria%2C%20Egypt%20Store%204",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Carrefour%20City%20Center%2C%20Alexandria%2C%201st%20Alexandria%20Cairo%20Desert%20Road%20-%20Alexandria",
+        "url": "https://www.google.com/maps/search/?api=1&query=Carrefour%20City%20Center%2C%20Alexandria%2C%201st%20Alexandria%20Cairo%20Desert%20Road%20-%20Alexandria",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Mansoura%2C%20Al%20Gomhouria%20Street.%20El%20Ahlam%20Building%2C%20intersection%20of%20Al%20Gomhouria%20Street%20with%20Al%20Modeer%20Street.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mansoura%2C%20Al%20Gomhouria%20Street.%20El%20Ahlam%20Building%2C%20intersection%20of%20Al%20Gomhouria%20Street%20with%20Al%20Modeer%20Street.",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Egypt%2C%20Al%20Wahat%20Road%2025km%20south%20west%20of%20the%20city%20centre%20Level%20One%20in%20front%20of%20Ski%20Egypt",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Egypt%2C%20Al%20Wahat%20Road%2025km%20south%20west%20of%20the%20city%20centre%20Level%20One%20in%20front%20of%20Ski%20Egypt",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Point%2090%20Mall%2C%20New%20Cairo%2C%20South%20Investors%20Area%2C%20In%20front%20of%20AUC%20Gate%204",
+        "url": "https://www.google.com/maps/search/?api=1&query=Point%2090%20Mall%2C%20New%20Cairo%2C%20South%20Investors%20Area%2C%20In%20front%20of%20AUC%20Gate%204",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Port%20Said%2C%20El-Gomhoreya%2C%20Port%20Said%20Governorate",
+        "url": "https://www.google.com/maps/search/?api=1&query=Port%20Said%2C%20El-Gomhoreya%2C%20Port%20Said%20Governorate",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Korba%2C%209%20Thawra%20St.%20Korba%2C%20Masr%20El%20Gedida%2C%20Heliopolis.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Korba%2C%209%20Thawra%20St.%20Korba%2C%20Masr%20El%20Gedida%2C%20Heliopolis.",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Zamalek%2C%2015%20Hassan%20Sabry%20Street.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Zamalek%2C%2015%20Hassan%20Sabry%20Street.",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Madinaty%2C%20Mall%20of%20Madinaty%20(%20Open%20Air%20Mall%20)",
+        "url": "https://www.google.com/maps/search/?api=1&query=Madinaty%2C%20Mall%20of%20Madinaty%20(%20Open%20Air%20Mall%20)",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Tanta%2C%20Mall%20Of%20Tanta",
+        "url": "https://www.google.com/maps/search/?api=1&query=Tanta%2C%20Mall%20Of%20Tanta",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Waterway%202%2C%20Al%20Salam%20Axis%2C%20First%20New%20Cairo%2C%20Cairo%20Governorate",
+        "url": "https://www.google.com/maps/search/?api=1&query=Waterway%202%2C%20Al%20Salam%20Axis%2C%20First%20New%20Cairo%2C%20Cairo%20Governorate",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=City%20Center%20Almaza%2C%20Passage%20Inside%20Almaza%20Airport%2C%20Sheraton%20Al%20Matar%2C%20El%20Nozha%2C%20Cairo%20Governorate",
+        "url": "https://www.google.com/maps/search/?api=1&query=City%20Center%20Almaza%2C%20Passage%20Inside%20Almaza%20Airport%2C%20Sheraton%20Al%20Matar%2C%20El%20Nozha%2C%20Cairo%20Governorate",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Maadi%2C%202%20216%2C%20Maadi%20as%20Sarayat%20Al%20Gharbeyah%2C%20Maadi%2C%20Cairo%20Governorate%2011742",
+        "url": "https://www.google.com/maps/search/?api=1&query=Maadi%2C%202%20216%2C%20Maadi%20as%20Sarayat%20Al%20Gharbeyah%2C%20Maadi%2C%20Cairo%20Governorate%2011742",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=WOC%2C%2038km%2C%20Cairo%20-%20Alexandria%20Desert%20Rd%2C%20Al%20Sheikh%20Zayed%2C%20Giza%20Governorate",
+        "url": "https://www.google.com/maps/search/?api=1&query=WOC%2C%2038km%2C%20Cairo%20-%20Alexandria%20Desert%20Rd%2C%20Al%20Sheikh%20Zayed%2C%20Giza%20Governorate",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Arkan%2C%20Arkan%20Mall%2C%202000%20Sheikh%20Zayed%20City%2C%20Giza%20Governorate",
+        "url": "https://www.google.com/maps/search/?api=1&query=Arkan%2C%20Arkan%20Mall%2C%202000%20Sheikh%20Zayed%20City%2C%20Giza%20Governorate",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Waterway%203%2C%20%D9%88%D8%A7%D8%AA%D8%B1%D9%88%D8%A7%D9%8A%20%D9%A3%20%D9%85%D8%AD%D9%84%20%D9%A3%D9%A5%20%D8%B1%D9%82%D9%85%20%D9%A5%20%D8%A8%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20%D9%A5%D8%A3%20%D8%A8%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9%2C%20Cairo%20Governorate%2C%20Egypt%20Governorate",
+        "url": "https://www.google.com/maps/search/?api=1&query=Waterway%203%2C%20%D9%88%D8%A7%D8%AA%D8%B1%D9%88%D8%A7%D9%8A%20%D9%A3%20%D9%85%D8%AD%D9%84%20%D9%A3%D9%A5%20%D8%B1%D9%82%D9%85%20%D9%A5%20%D8%A8%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%20%D9%A5%D8%A3%20%D8%A8%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9%2C%20Cairo%20Governorate%2C%20Egypt%20Governorate",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=District%205%2C%20District%205%20Mall%2C%20Cairo%2C%20Egypt",
+        "url": "https://www.google.com/maps/search/?api=1&query=District%205%2C%20District%205%20Mall%2C%20Cairo%2C%20Egypt",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=North%20Coast%20(El%20Alamein)%2C%20El%20Alamein%2C%20Marsa%20Matrouh",
+        "url": "https://www.google.com/maps/search/?api=1&query=North%20Coast%20(El%20Alamein)%2C%20El%20Alamein%2C%20Marsa%20Matrouh",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+20224149900",
+        "url": "tel:+20224149900",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.linkemstores.com",
+        "url": "https://www.linkemstores.com/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.linkemstores.com/contactus",
+        "url": "https://www.linkemstores.com/contactus",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Heliopolis%2C%206%20Mohamed%20Ezzat%20St.%20(56%20El%20Nozha%20St.)%2C%20Heliopolis%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Heliopolis%2C%206%20Mohamed%20Ezzat%20St.%20(56%20El%20Nozha%20St.)%2C%20Heliopolis%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Madinaty%2C%20Open%20Air%20Mall%2C%20Open%20Air%20Mall%2C%20Gate%20A%2C%20Madinaty%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Madinaty%2C%20Open%20Air%20Mall%2C%20Open%20Air%20Mall%2C%20Gate%20A%2C%20Madinaty%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Sheikh%20Zayed%2C%20Bermillan%2C%2010%20Crazy%20Water%20Axis%2C%20Sheikh%20Zayed%2C%20Giza",
+        "url": "https://www.google.com/maps/search/?api=1&query=Sheikh%20Zayed%2C%20Bermillan%2C%2010%20Crazy%20Water%20Axis%2C%20Sheikh%20Zayed%2C%20Giza",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Palma%2C%20Port%20Said%2C%20Tarh-Elbahr%20St.%2C%20Palma%20Hotel%2C%20behind%20Port%20Said%20Stadium%2C%20Port%20Said%2042511",
+        "url": "https://www.google.com/maps/search/?api=1&query=Palma%2C%20Port%20Said%2C%20Tarh-Elbahr%20St.%2C%20Palma%20Hotel%2C%20behind%20Port%20Said%20Stadium%2C%20Port%20Said%2042511",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Telal%20North%20Coast%2C%20Telalians%20by%20The%20Platform%2C%20Alexandria%E2%80%93Marsa%20Matrouh%20Rd.%2C%20Matrouh",
+        "url": "https://www.google.com/maps/search/?api=1&query=Telal%20North%20Coast%2C%20Telalians%20by%20The%20Platform%2C%20Alexandria%E2%80%93Marsa%20Matrouh%20Rd.%2C%20Matrouh",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://switchpluseg.com",
+        "url": "https://switchpluseg.com/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://switchpluseg.com/pages/store-locator",
+        "url": "https://switchpluseg.com/pages/store-locator",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=29.9912896%2C31.4331227",
+        "url": "https://www.google.com/maps/search/?api=1&query=29.9912896%2C31.4331227",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=30.0555372%2C31.0738167",
+        "url": "https://www.google.com/maps/search/?api=1&query=30.0555372%2C31.0738167",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=30.0288104%2C31.4076654",
+        "url": "https://www.google.com/maps/search/?api=1&query=30.0288104%2C31.4076654",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=29.9827244%2C31.3162651",
+        "url": "https://www.google.com/maps/search/?api=1&query=29.9827244%2C31.3162651",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=29.9591968%2C31.2695719",
+        "url": "https://www.google.com/maps/search/?api=1&query=29.9591968%2C31.2695719",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=30.0483596%2C31.2046445",
+        "url": "https://www.google.com/maps/search/?api=1&query=30.0483596%2C31.2046445",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=30.0795488%2C31.3261521",
+        "url": "https://www.google.com/maps/search/?api=1&query=30.0795488%2C31.3261521",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=27.0955375%2C33.8219067",
+        "url": "https://www.google.com/maps/search/?api=1&query=27.0955375%2C33.8219067",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=31.2098497%2C29.9367405",
+        "url": "https://www.google.com/maps/search/?api=1&query=31.2098497%2C29.9367405",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=30.0570732%2C31.2226013",
+        "url": "https://www.google.com/maps/search/?api=1&query=30.0570732%2C31.2226013",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:15254",
+        "url": "tel:15254",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.dubaiphone.net/en",
+        "url": "https://www.dubaiphone.net/en",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.dubaiphone.net/en/store-locator",
+        "url": "https://www.dubaiphone.net/en/store-locator",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=7%20Stars%2C%205th%20Settlement%2C%207Stars%20Mall%2C%20Ground%20Floor%2C%20Next%20to%20El%20Hamd%20Mosque%2C%205th%20Settlement%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=7%20Stars%2C%205th%20Settlement%2C%207Stars%20Mall%2C%20Ground%20Floor%2C%20Next%20to%20El%20Hamd%20Mosque%2C%205th%20Settlement%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Agamy%2C%20Alexandria%2C%20(35)%20Elbetash%20St.%20(Next%20to%20Banque%20Misr)%2C%20El%20Agamy%2C%20Alexandria",
+        "url": "https://www.google.com/maps/search/?api=1&query=Agamy%2C%20Alexandria%2C%20(35)%20Elbetash%20St.%20(Next%20to%20Banque%20Misr)%2C%20El%20Agamy%2C%20Alexandria",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Al%20Korba%2C%20Baghdad%20St%2C%20(16)%20Baghdad%20St.%2C%20Next%20to%20Banque%20de%20Caire%2C%20Korba%20Sq.%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Al%20Korba%2C%20Baghdad%20St%2C%20(16)%20Baghdad%20St.%2C%20Next%20to%20Banque%20de%20Caire%2C%20Korba%20Sq.%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Alf%20Maskan%2C%20Gesr%20Al-Suez%20St%2C%20(148A)%20Alf%20Maskan%20Sq.%2C%20Gesr%20El%20Suez%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Alf%20Maskan%2C%20Gesr%20Al-Suez%20St%2C%20(148A)%20Alf%20Maskan%20Sq.%2C%20Gesr%20El%20Suez%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Banha%2C%20Nile%20View%20Mall%2C%20Nile%20View%20Mall%2C%201st%20Floor%2C%20Kamal%20El-Deen%20Hussein%20St.%2C%20Banha%2C%20Al%20Qalyubia",
+        "url": "https://www.google.com/maps/search/?api=1&query=Banha%2C%20Nile%20View%20Mall%2C%20Nile%20View%20Mall%2C%201st%20Floor%2C%20Kamal%20El-Deen%20Hussein%20St.%2C%20Banha%2C%20Al%20Qalyubia",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=City%20Center%2C%20Nasr%20City%2C%20(2B)%20City%20Center%20Mall%2C%202nd%20Floor%2C%20Makram%20Ebeid%20St.%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=City%20Center%2C%20Nasr%20City%2C%20(2B)%20City%20Center%20Mall%2C%202nd%20Floor%2C%20Makram%20Ebeid%20St.%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=City%20Stars%2C%20Nasr%20City%2C%20City%20Stars%20Mall%2C%20Gate%201%2C%201st%20Floor%2C%20G137%2C%20Next%20to%20Orange%2C%20Nasr%20City%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=City%20Stars%2C%20Nasr%20City%2C%20City%20Stars%20Mall%2C%20Gate%201%2C%201st%20Floor%2C%20G137%2C%20Next%20to%20Orange%2C%20Nasr%20City%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Concord%20Plaza%2C%205th%20Settlement%2C%20(B49)%20Concord%20Plaza%20Mall%2C%20South%2090th%20St.%2C%205th%20Settlement%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Concord%20Plaza%2C%205th%20Settlement%2C%20(B49)%20Concord%20Plaza%20Mall%2C%20South%2090th%20St.%2C%205th%20Settlement%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=District%209%2C%20Hadaek%20Al-Ahram%2C%20District%209%2C%20E-04%2C%20Zone%20E%2C%20Next%20to%20Gate%203%20of%20Hadayek%20Elahram%2C%20Alfayoum%20Road%2C%20Giza",
+        "url": "https://www.google.com/maps/search/?api=1&query=District%209%2C%20Hadaek%20Al-Ahram%2C%20District%209%2C%20E-04%2C%20Zone%20E%2C%20Next%20to%20Gate%203%20of%20Hadayek%20Elahram%2C%20Alfayoum%20Road%2C%20Giza",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Dokki%2C%20Mosadak%20St%2C%20(44)%20Mosadak%20St.%2C%20Dokki%2C%20Giza",
+        "url": "https://www.google.com/maps/search/?api=1&query=Dokki%2C%20Mosadak%20St%2C%20(44)%20Mosadak%20St.%2C%20Dokki%2C%20Giza",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Faisal%2C%20Al%20Taawun%2C%20(266)%20Faisal%20St.%2C%20Dubai%20Phone%20building%2C%20Matbaa%20Station%2C%20Giza",
+        "url": "https://www.google.com/maps/search/?api=1&query=Faisal%2C%20Al%20Taawun%2C%20(266)%20Faisal%20St.%2C%20Dubai%20Phone%20building%2C%20Matbaa%20Station%2C%20Giza",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Hadayek%20El%20Maadi%2C%20Street%209%2C%20(1)%20El%20Dandarawy%20St.%2C%209%20St.%2C%20In%20front%20of%20Hadayek%20El%20Maadi%20Metro%20Station%2C%20Hadayek%20El%20Maadi%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hadayek%20El%20Maadi%2C%20Street%209%2C%20(1)%20El%20Dandarawy%20St.%2C%209%20St.%2C%20In%20front%20of%20Hadayek%20El%20Maadi%20Metro%20Station%2C%20Hadayek%20El%20Maadi%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Helwan%2C%20Cairo%2C%20(30)%20Abdallah%20St.%2C%20Corner%20of%20Mohamed%20Sayed%20Ahmed%20St.%2C%20Helwan%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Helwan%2C%20Cairo%2C%20(30)%20Abdallah%20St.%2C%20Corner%20of%20Mohamed%20Sayed%20Ahmed%20St.%2C%20Helwan%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Hosary%2C%206%20October%2C%20(1)%20American%20Mall%2C%20Hossary%20Sq.%2C%206th%20of%20October%2C%20Giza",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hosary%2C%206%20October%2C%20(1)%20American%20Mall%2C%20Hossary%20Sq.%2C%206th%20of%20October%2C%20Giza",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Hub%20Mall%2C%20Al%20Obour%2C%20Hub%20Mall%2C%20A110%2C%20Next%20to%20Chellout%20Gas%20Station%2C%20El%20Obour%20Axis%2C%20El%20Obour%2C%20Al%20Qalyubia",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hub%20Mall%2C%20Al%20Obour%2C%20Hub%20Mall%2C%20A110%2C%20Next%20to%20Chellout%20Gas%20Station%2C%20El%20Obour%20Axis%2C%20El%20Obour%2C%20Al%20Qalyubia",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Louran%2C%20Alexandria%2C%20(695)%20Elhorreya%20Road%2C%20Louran%2C%20Alex",
+        "url": "https://www.google.com/maps/search/?api=1&query=Louran%2C%20Alexandria%2C%20(695)%20Elhorreya%20Road%2C%20Louran%2C%20Alex",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Maadi%2C%20El-Nasr%20St%2C%20(AH19)%20El%20Nasr%20St.%2C%20In%20front%20of%20Pizza%20Hut%2C%20Maadi%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Maadi%2C%20El-Nasr%20St%2C%20(AH19)%20El%20Nasr%20St.%2C%20In%20front%20of%20Pizza%20Hut%2C%20Maadi%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Maadi%2C%20Outlet%2C%20(4)%20Elnasr%20St.%2C%20Next%20to%20HSBC%2C%20Maadi%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Maadi%2C%20Outlet%2C%20(4)%20Elnasr%20St.%2C%20Next%20to%20HSBC%2C%20Maadi%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Madinaty%20-The%20strip%20mall%2C%20The%20strip%20mall%2C%20Land%205%2C%20Building%201%2C%20G1%2C%20Madinaty%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Madinaty%20-The%20strip%20mall%2C%20The%20strip%20mall%2C%20Land%205%2C%20Building%201%2C%20G1%2C%20Madinaty%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Arabia%2C%20Sheikh%20Zayed%2C%20Mall%20of%20Arabia%2C%20Gate%2023%2C%20G279%2C%20Zone%202%2C%20October%2C%20Giza",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Arabia%2C%20Sheikh%20Zayed%2C%20Mall%20of%20Arabia%2C%20Gate%2023%2C%20G279%2C%20Zone%202%2C%20October%2C%20Giza",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Egypt%2C%206%20October%2C%20Mall%20of%20Egypt%2C%20Gate%20C2%2C%201st%20Floor%2C%20C109%2C%20October%2C%20Giza",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Egypt%2C%206%20October%2C%20Mall%20of%20Egypt%2C%20Gate%20C2%2C%201st%20Floor%2C%20C109%2C%20October%2C%20Giza",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Tanta%2C%20Tanta%2C%20Mall%20of%20Tanta%2C%20Gate%201%2C%201st%20Floor%2C%20C008%2C%20Mansheyat%20Al%20Awqaf%2C%20Tanta%2C%20Gharbia",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mall%20of%20Tanta%2C%20Tanta%2C%20Mall%20of%20Tanta%2C%20Gate%201%2C%201st%20Floor%2C%20C008%2C%20Mansheyat%20Al%20Awqaf%2C%20Tanta%2C%20Gharbia",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Maxim%20Mall%2C%205th%20Settlement%2C%20Maxim%20Mall%2C%20Grond%20Floor%2C%20G35%2C%20North%2090%20St.%2C%205th%20Settement%2CCairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Maxim%20Mall%2C%205th%20Settlement%2C%20Maxim%20Mall%2C%20Grond%20Floor%2C%20G35%2C%20North%2090%20St.%2C%205th%20Settement%2CCairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Merghany%2C%20Heliopolis%2C%20(86)%20Merghany%20St.%2C%20Masr%20Al%20Gadida%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Merghany%2C%20Heliopolis%2C%20(86)%20Merghany%20St.%2C%20Masr%20Al%20Gadida%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Miami%2C%20Alexandria%2C%20(1)%20Ebn%20Talha%20St%2C%20Khalil%20Hamada%20St.%2C%20Gamal%20Abd%20Elnaser%20Rd%2C%20Gehan%20Sq.%2C%20Miami",
+        "url": "https://www.google.com/maps/search/?api=1&query=Miami%2C%20Alexandria%2C%20(1)%20Ebn%20Talha%20St%2C%20Khalil%20Hamada%20St.%2C%20Gamal%20Abd%20Elnaser%20Rd%2C%20Gehan%20Sq.%2C%20Miami",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Mohandsen%2C%20El%20Batal%20St%2C%20(39)%20El%20Batal%20Ahmed%20Abd%20El%20Aziz%20St.%2C%20Next%20to%20Banque%20Misr%20Mohandseen%2C%20Giza",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mohandsen%2C%20El%20Batal%20St%2C%20(39)%20El%20Batal%20Ahmed%20Abd%20El%20Aziz%20St.%2C%20Next%20to%20Banque%20Misr%20Mohandseen%2C%20Giza",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Shubra%20Street%2C%20Cairo%2C%20(41)%20A%20Shubra%20St.%2C%20Gezeret%20Badran%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Shubra%20Street%2C%20Cairo%2C%20(41)%20A%20Shubra%20St.%2C%20Gezeret%20Badran%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Smouha%2C%20Alexandria%2C%20(90)%20Sama%20Elhorreya%20Tower%2C%20Fawzy%20Moaaz%20St.%2C%20Smouha%2C%20Alex",
+        "url": "https://www.google.com/maps/search/?api=1&query=Smouha%2C%20Alexandria%2C%20(90)%20Sama%20Elhorreya%20Tower%2C%20Fawzy%20Moaaz%20St.%2C%20Smouha%2C%20Alex",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Town%20Center%2C%20Al%20Salam%2C%20Town%20Center%20Mall%2C%20G1%2C%20El%20Salam%20City%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Town%20Center%2C%20Al%20Salam%2C%20Town%20Center%20Mall%2C%20G1%2C%20El%20Salam%20City%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Zamalek%2C%2026th%20of%20July%20St%2C%20(159)%2026th%20July%20St.%2C%20In%20front%20of%20Mobil%20Gas%20Station%2C%20Zamalek%2C%20Cairo",
+        "url": "https://www.google.com/maps/search/?api=1&query=Zamalek%2C%2026th%20of%20July%20St%2C%20(159)%2026th%20July%20St.%2C%20In%20front%20of%20Mobil%20Gas%20Station%2C%20Zamalek%2C%20Cairo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/eg/buy/",
+        "url": "https://www.apple.com/eg/buy/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/eg/mac/",
+        "url": "https://www.apple.com/eg/mac/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/eg/macbook-neo/specs/",
+        "url": "https://www.apple.com/eg/macbook-neo/specs/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/eg/macbook-air/specs/",
+        "url": "https://www.apple.com/eg/macbook-air/specs/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/eg/macbook-pro/proled-xdr-display/specs/",
+        "url": "https://www.apple.com/eg/macbook-pro/proled-xdr-display/specs/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/shop/buy-mac/macbook-neo",
+        "url": "https://www.apple.com/shop/buy-mac/macbook-neo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/shop/buy-mac/macbook-air",
+        "url": "https://www.apple.com/shop/buy-mac/macbook-air",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.apple.com/shop/buy-mac/macbook-pro-proled-xdr",
+        "url": "https://www.apple.com/shop/buy-mac/macbook-pro-proled-xdr",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://hakimhager35-svg.github.io/portfolio/",
+        "url": "https://hakimhager35-svg.github.io/portfolio/",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "forms": []
+  },
+  {
+    "project": "أبو عوف — من الحبة للفنجان",
+    "links": [],
+    "forms": []
+  },
+  {
+    "project": "ميزان — تحليل المحتوى",
+    "links": [],
+    "forms": []
+  },
+  {
+    "project": "MacBook Pro — After Dark",
+    "links": [
+      {
+        "raw": "#details",
+        "url": "http://127.0.0.1:63680/#details",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#top",
+        "url": "http://127.0.0.1:63680/#top",
+        "status": "PASS",
+        "reason": "Anchor target"
+      }
+    ],
+    "forms": []
+  },
+  {
+    "project": "مصنّف الأشياء الذكية",
+    "links": [
+      {
+        "raw": "results.html",
+        "url": "http://127.0.0.1:54575/results.html",
+        "status": "PASS",
+        "http": 200
+      }
+    ],
+    "forms": []
+  },
+  {
+    "project": "كشف معدات السلامة",
+    "links": [],
+    "forms": []
+  },
+  {
+    "project": "EduBridge original",
+    "links": [
+      {
+        "raw": "#app",
+        "url": "http://127.0.0.1:55809/#app",
+        "status": "PASS",
+        "reason": "Anchor target"
+      },
+      {
+        "raw": "#/",
+        "url": "http://127.0.0.1:55809/#/",
+        "status": "BLOCKED",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/library",
+        "url": "http://127.0.0.1:55809/#/library",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/mentor",
+        "url": "http://127.0.0.1:55809/#/mentor",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/progress",
+        "url": "http://127.0.0.1:55809/#/progress",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/games",
+        "url": "http://127.0.0.1:55809/#/games",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/cell",
+        "url": "http://127.0.0.1:55809/#/lesson/cell",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/dna",
+        "url": "http://127.0.0.1:55809/#/lesson/dna",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/atom",
+        "url": "http://127.0.0.1:55809/#/lesson/atom",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/heart",
+        "url": "http://127.0.0.1:55809/#/lesson/heart",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/solar",
+        "url": "http://127.0.0.1:55809/#/lesson/solar",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      },
+      {
+        "raw": "#/lesson/water",
+        "url": "http://127.0.0.1:55809/#/lesson/water",
+        "status": "PASS",
+        "reason": "SPA route navigation"
+      }
+    ],
+    "forms": []
+  }
+]

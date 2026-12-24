@@ -1,0 +1,664 @@
+[
+  {
+    "project": "معرض النجار للأثاث والمطابخ",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "1.20 متر",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 1,
+        "label": "1.40 متر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "1.60 متر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "2.00 متر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "أكريليك",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 5,
+        "label": "خشب",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "بومبية / عمولة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 7,
+        "label": "أوف وايت",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "TimeoutError: locator.click: Timeout 1500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-qa-index=\"7\"]')\u001b[22m\n\u001b[2m    - locator resolved to "
+      },
+      {
+        "i": 8,
+        "label": "أخضر زيتي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 9,
+        "label": "أزرق رمادي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 10,
+        "label": "رمادي غامق",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 11,
+        "label": "خشبي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 12,
+        "label": "✓\nمطبقية (وحدة مفتوحة فوق)",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 13,
+        "label": "✓\nدولاب خزين",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "TimeoutError: locator.click: Timeout 1500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-qa-index=\"13\"]')\u001b[22m\n\u001b[2m    - locator resolved to"
+      },
+      {
+        "i": 14,
+        "label": "انسخ المواصفات",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "TimeoutError: locator.click: Timeout 1500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-qa-index=\"14\"]')\u001b[22m\n\u001b[2m    - locator resolved to"
+      },
+      {
+        "i": 15,
+        "label": "🛏\nغرف نوم\nسرير، دولاب، تسريحة",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 16,
+        "label": "🧸\nغرف أطفال\nسرير بمقاس صغير ودواليب",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 17,
+        "label": "🛋\nركنات\nركنة وانتريه",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 18,
+        "label": "🪞\nنيش\nوحدات عرض وديكور",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 19,
+        "label": "🍽\nسفرة\nطربيزة وكراسي",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "TimeoutError: locator.click: Timeout 1500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-qa-index=\"19\"]')\u001b[22m\n\u001b[2m    - locator resolved to"
+      },
+      {
+        "i": 20,
+        "label": "🔌\nأجهزة كهربائية\nفرز أول",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 22,
+        "label": "اطلب تصميم موقع زي ده",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [
+      {
+        "required": 2,
+        "initial": false,
+        "valid": false,
+        "status": "FAIL"
+      }
+    ],
+    "links": [
+      {
+        "raw": "#kitchen",
+        "url": "http://127.0.0.1:56102/concept/najjar.html#kitchen",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "#rooms",
+        "url": "http://127.0.0.1:56102/concept/najjar.html#rooms",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "#products",
+        "url": "http://127.0.0.1:56102/concept/najjar.html#products",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "#gallery",
+        "url": "http://127.0.0.1:56102/concept/najjar.html#gallery",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "#packages",
+        "url": "http://127.0.0.1:56102/concept/najjar.html#packages",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "#visit",
+        "url": "http://127.0.0.1:56102/concept/najjar.html#visit",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "https://wa.me/201006381768",
+        "url": "https://wa.me/201006381768",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201006381768",
+        "url": "tel:+201006381768",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201030125985",
+        "url": "tel:+201030125985",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201281358858",
+        "url": "tel:+201281358858",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1%20%D9%84%D9%84%D8%A3%D8%AB%D8%A7%D8%AB%20%D9%88%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+        "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1%20%D9%84%D9%84%D8%A3%D8%AB%D8%A7%D8%AB%20%D9%88%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "قاعة ريفيرا للمناسبات",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "القاعة كلها",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 1,
+        "label": "الكوشة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "دانس فلور",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "الطاولات",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "البوفيه",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "المدخل",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 7,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 8,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 9,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 10,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 11,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 12,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 13,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 14,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 15,
+        "label": "انسخ الرسالة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 16,
+        "label": "اطلب تصميم موقع زي ده",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [
+      {
+        "required": 2,
+        "initial": false,
+        "valid": false,
+        "status": "FAIL"
+      }
+    ],
+    "links": [
+      {
+        "raw": "tel:01015773654",
+        "url": "tel:01015773654",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201015773654?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D9%82%D8%A7%D8%B9%D8%A9%20%D8%B1%D9%8A%D9%81%D9%8A%D8%B1%D8%A7%20%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%A8%D8%B1.%0A%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%B4%20%D9%85%D8%AD%D8%AF%D8%AF%20%E2%80%94%20%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%B6%D9%8A%D9%88%D9%81%3A%20150.%0A%D9%82%D8%A8%D9%84%20%D9%85%D8%A7%20%D8%A3%D8%AD%D8%AC%D8%B2%D8%8C%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A3%D8%B9%D8%B1%D9%81%3A%0A1.%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D8%A8%D9%8A%D8%B4%D9%85%D9%84%20%D8%A5%D9%8A%D9%87%20%D8%A8%D8%A7%D9%84%D8%B8%D8%A8%D8%B7%20(%D8%A7%D9%84%D9%83%D9%88%D8%B4%D8%A9%D8%8C%20%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D8%8C%20%D8%A7%D9%84%D8%AF%D9%8A%20%D8%AC%D9%8A%D8%8C%20%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9)%D8%9F%0A2.%20%D9%87%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%B3%D9%88%D9%85%20%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%B6%D9%8A%D9%88%D9%81%20%D9%81%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%81%D9%82%20%D8%B9%D9%84%D9%8A%D9%87%D8%A7%D8%9F%0A3.%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%88%D9%86%20%D9%83%D8%A7%D9%85%D8%8C%20%D9%88%D8%A5%D9%8A%D9%87%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%A7%D9%84%D8%A5%D9%84%D8%BA%D8%A7%D8%A1%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AA%D8%A3%D8%AC%D9%8A%D9%84%D8%9F%0A4.%20%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2%20%D9%83%D8%A7%D9%85%20%D8%B3%D8%A7%D8%B9%D8%A9%D8%8C%20%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D8%AF%D8%A7%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D9%88%D9%84%D8%A7%20%D8%A8%D8%B1%D9%91%D8%A7%D9%87%D8%A7%D8%9F%0A%D9%8A%D8%A7%D8%B1%D9%8A%D8%AA%20%D8%AA%D8%A8%D8%B9%D8%AA%D9%88%D8%A7%20%D8%A7%D9%84%D8%B1%D8%AF%20%D9%85%D9%83%D8%AA%D9%88%D8%A8%D8%8C%20%D9%88%D8%B4%D9%83%D8%B1%D9%8B%D8%A7.",
+        "url": "https://wa.me/201015773654?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D9%82%D8%A7%D8%B9%D8%A9%20%D8%B1%D9%8A%D9%81%D9%8A%D8%B1%D8%A7%20%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%A8%D8%B1.%0A%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9%3A%20%D9%84%D8%B3%D9%87%20%D9%85%D8%B4%20%D9%85%D8%AD%D8%AF%D8%AF%20%E2%80%94%20%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%B6%D9%8A%D9%88%D9%81%3A%20150.%0A%D9%82%D8%A8%D9%84%20%D9%85%D8%A7%20%D8%A3%D8%AD%D8%AC%D8%B2%D8%8C%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A3%D8%B9%D8%B1%D9%81%3A%0A1.%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D8%A8%D9%8A%D8%B4%D9%85%D9%84%20%D8%A5%D9%8A%D9%87%20%D8%A8%D8%A7%D9%84%D8%B8%D8%A8%D8%B7%20(%D8%A7%D9%84%D9%83%D9%88%D8%B4%D8%A9%D8%8C%20%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D8%8C%20%D8%A7%D9%84%D8%AF%D9%8A%20%D8%AC%D9%8A%D8%8C%20%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9)%D8%9F%0A2.%20%D9%87%D9%84%20%D9%81%D9%8A%20%D8%B1%D8%B3%D9%88%D9%85%20%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%B6%D9%8A%D9%88%D9%81%20%D9%81%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D9%81%D9%82%20%D8%B9%D9%84%D9%8A%D9%87%D8%A7%D8%9F%0A3.%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%88%D9%86%20%D9%83%D8%A7%D9%85%D8%8C%20%D9%88%D8%A5%D9%8A%D9%87%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%A7%D9%84%D8%A5%D9%84%D8%BA%D8%A7%D8%A1%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%AA%D8%A3%D8%AC%D9%8A%D9%84%D8%9F%0A4.%20%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2%20%D9%83%D8%A7%D9%85%20%D8%B3%D8%A7%D8%B9%D8%A9%D8%8C%20%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D8%AF%D8%A7%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D8%AF%D8%A9%20%D9%88%D9%84%D8%A7%20%D8%A8%D8%B1%D9%91%D8%A7%D9%87%D8%A7%D8%9F%0A%D9%8A%D8%A7%D8%B1%D9%8A%D8%AA%20%D8%AA%D8%A8%D8%B9%D8%AA%D9%88%D8%A7%20%D8%A7%D9%84%D8%B1%D8%AF%20%D9%85%D9%83%D8%AA%D9%88%D8%A8%D8%8C%20%D9%88%D8%B4%D9%83%D8%B1%D9%8B%D8%A7.",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:01002353142",
+        "url": "tel:01002353142",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201015773654?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%82%D8%A7%D8%B9%D8%A9%20%D8%B1%D9%8A%D9%81%D9%8A%D8%B1%D8%A7%20%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%A8%D8%B1%20%E2%80%94%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%B6%D9%8A%D9%88%D9%81.",
+        "url": "https://wa.me/201015773654?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%82%D8%A7%D8%B9%D8%A9%20%D8%B1%D9%8A%D9%81%D9%8A%D8%B1%D8%A7%20%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%20%D9%81%D9%8A%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%A8%D8%B1%20%E2%80%94%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%88%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%B6%D9%8A%D9%88%D9%81.",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "بدير للستائر والأنتيكات",
+    "buttons": [
+      {
+        "i": 1,
+        "label": "بيج فاتح",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "موف هادي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "وردي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "أزرق رمادي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "بنفسجي غامق",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "ذهبي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [],
+    "links": [
+      {
+        "raw": "https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D9%8A%D8%B1",
+        "url": "https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D9%8A%D8%B1",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1",
+        "url": "https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201069464197",
+        "url": "tel:+201069464197",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%20%D8%B9%D9%86%D8%AF%D9%83%D9%85%20%D9%81%D9%8A%20%D9%84%D9%88%D9%86%20%D8%A8%D9%8A%D8%AC%20%D9%81%D8%A7%D8%AA%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D8%B1.",
+        "url": "https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%20%D8%B9%D9%86%D8%AF%D9%83%D9%85%20%D9%81%D9%8A%20%D9%84%D9%88%D9%86%20%D8%A8%D9%8A%D8%AC%20%D9%81%D8%A7%D8%AA%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D8%B1.",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://maps.google.com/?q=%D8%A8%D8%AF%D9%8A%D8%B1+%D9%84%D9%84%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1+%D9%88%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D9%8A%D9%83%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://maps.google.com/?q=%D8%A8%D8%AF%D9%8A%D8%B1+%D9%84%D9%84%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1+%D9%88%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D9%8A%D9%83%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "url": "https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "My Bike Shop",
+    "buttons": [
+      {
+        "i": 1,
+        "label": "155–165 سم · مقاس S",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "165–175 سم · مقاس M",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "175–185 سم · مقاس L",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "أطول من 185 سم · مقاس XL",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "أخضر",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 6,
+        "label": "أحمر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 7,
+        "label": "أزرق",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 8,
+        "label": "أبيض",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 9,
+        "label": "أسود",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [],
+    "links": [
+      {
+        "raw": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B9%D8%AC%D9%84%D8%A9",
+        "url": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B9%D8%AC%D9%84%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1",
+        "url": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201007216718",
+        "url": "tel:+201007216718",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tevy.dev/models/mountain-bicycle",
+        "url": "https://tevy.dev/models/mountain-bicycle",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B7%D9%88%D9%84%D9%8A%20165%E2%80%93175%20%D8%B3%D9%85%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B9%D8%AC%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D8%B9%D9%86%D8%AF%D9%83%D9%85.",
+        "url": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B7%D9%88%D9%84%D9%8A%20165%E2%80%93175%20%D8%B3%D9%85%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B9%D8%AC%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D8%B9%D9%86%D8%AF%D9%83%D9%85.",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD",
+        "url": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://m.facebook.com/groups/843960592290783",
+        "url": "https://m.facebook.com/groups/843960592290783",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://maps.google.com/?q=My+Bike+Shop+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D8%A7%D8%B1%D9%81+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://maps.google.com/?q=My+Bike+Shop+%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D8%A7%D8%B1%D9%81+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "url": "https://wa.me/201007216718?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  }
+]

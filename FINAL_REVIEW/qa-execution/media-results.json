@@ -1,0 +1,67 @@
+[
+  {
+    "project": "barkadelo",
+    "errors": [],
+    "model": "PASS",
+    "videoCount": 0,
+    "video": "NOT APPLICABLE"
+  },
+  {
+    "project": "mybike",
+    "errors": [],
+    "model": "PASS",
+    "disassembly": "PASS",
+    "videoCount": 0,
+    "video": "NOT APPLICABLE"
+  },
+  {
+    "project": "disney",
+    "errors": [],
+    "model": "PASS",
+    "videoCount": 0,
+    "video": "NOT APPLICABLE"
+  },
+  {
+    "project": "badeer",
+    "errors": [],
+    "model": "NOT APPLICABLE",
+    "videoCount": 1,
+    "video": "BLOCKED",
+    "videoReason": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 29925.42ms exceeded.\nCall log:\n\u001b[2m  - attempting scroll into view action\u001b[22m\n\u001b[2m    2 × waiting for element to be stable\u001b[2"
+  },
+  {
+    "project": "eyama",
+    "errors": [],
+    "model": "NOT APPLICABLE",
+    "videoCount": 3,
+    "video": "PASS"
+  },
+  {
+    "project": "karma",
+    "errors": [],
+    "model": "NOT APPLICABLE",
+    "videoCount": 4,
+    "video": "PASS"
+  },
+  {
+    "project": "msgift",
+    "errors": [],
+    "model": "NOT APPLICABLE",
+    "videoCount": 1,
+    "video": "PASS"
+  },
+  {
+    "project": "samah",
+    "errors": [],
+    "model": "NOT APPLICABLE",
+    "videoCount": 4,
+    "video": "PASS"
+  },
+  {
+    "project": "superstar",
+    "errors": [],
+    "model": "NOT APPLICABLE",
+    "videoCount": 1,
+    "video": "PASS"
+  }
+]

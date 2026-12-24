@@ -1,0 +1,276 @@
+[
+  {
+    "width": 360,
+    "after": {
+      "width": 360,
+      "scroll": 360,
+      "offenders": []
+    },
+    "cartOpen": true,
+    "menuItems": 128,
+    "flow": "NOT APPLICABLE",
+    "pass": true
+  },
+  {
+    "width": 375,
+    "after": {
+      "width": 375,
+      "scroll": 375,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 305,
+          "right": 390
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        }
+      ]
+    },
+    "cartOpen": true,
+    "menuItems": 128,
+    "flow": "NOT APPLICABLE",
+    "pass": true
+  },
+  {
+    "width": 390,
+    "after": {
+      "width": 390,
+      "scroll": 390,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 388,
+          "right": 465
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 469,
+          "right": 521
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 525,
+          "right": 613
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 617,
+          "right": 687
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 691,
+          "right": 754
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 758,
+          "right": 814
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 818,
+          "right": 891
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 895,
+          "right": 975
+        }
+      ]
+    },
+    "cartOpen": true,
+    "menuItems": 128,
+    "flow": "PASS",
+    "pass": true
+  },
+  {
+    "width": 430,
+    "after": {
+      "width": 430,
+      "scroll": 430,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 907,
+          "right": 988
+        }
+      ]
+    },
+    "cartOpen": true,
+    "menuItems": 128,
+    "flow": "NOT APPLICABLE",
+    "pass": true
+  },
+  {
+    "width": 768,
+    "after": {
+      "width": 768,
+      "scroll": 768,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 715,
+          "right": 780
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 784,
+          "right": 841
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 845,
+          "right": 919
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 923,
+          "right": 1004
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 1008,
+          "right": 1062
+        }
+      ]
+    },
+    "cartOpen": true,
+    "menuItems": 128,
+    "flow": "NOT APPLICABLE",
+    "pass": true
+  },
+  {
+    "width": 1024,
+    "after": {
+      "width": 1024,
+      "scroll": 1024,
+      "offenders": []
+    },
+    "cartOpen": true,
+    "menuItems": 128,
+    "flow": "NOT APPLICABLE",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "after": {
+      "width": 1440,
+      "scroll": 1440,
+      "offenders": []
+    },
+    "cartOpen": true,
+    "menuItems": 128,
+    "flow": "PASS",
+    "pass": true
+  },
+  {
+    "width": 1920,
+    "after": {
+      "width": 1920,
+      "scroll": 1920,
+      "offenders": []
+    },
+    "cartOpen": true,
+    "menuItems": 128,
+    "flow": "NOT APPLICABLE",
+    "pass": true
+  }
+]
