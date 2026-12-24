@@ -1,8 +1,8 @@
-# Hager | Web Developer Portfolio
+# HAGER Portfolio V2
 
-The original HAGER portfolio, enhanced with a Three.js hero, GSAP and ScrollTrigger motion, bilingual content, and four original project illustrations. The portfolio remains a static site suitable for GitHub Pages.
+A midnight-blue portfolio built on the existing Vite, Three.js and GSAP project. The hero and About section use the original photograph from [portfolio/hager.jpg](https://github.com/hakimhager35-svg/portfolio/blob/main/hager.jpg). The file is preserved byte for byte.
 
-## Local development
+## Run locally
 
 Use Node.js 22 or newer and npm.
 
@@ -11,42 +11,29 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite. To build and preview the production site, run
+To test the production build, run `npm run build` followed by `npm run preview`.
 
-```bash
-npm run build
-npm run preview
-```
+## Features
 
-The build is written to `dist/`. Fonts and artwork are bundled locally. The Three.js scene and GSAP motion load separately from the initial page. The CSS hero remains available when WebGL or the required browser features are unavailable. Reduced motion preferences disable automatic animation. The scene also pauses when it is offscreen or the tab is hidden.
+- Responsive editorial showcase with actual desktop and mobile captures
+- Interactive Three.js architectural H, keyboard controls and a static fallback
+- GSAP and ScrollTrigger motion with reduced-motion support
+- English and Arabic content, RTL layout and mobile navigation
+- Filterable directory of published projects with source links
+- Project notes, concept disclosures and locally bundled images
+- Original portrait in the hero and About section
+- Open Graph metadata, social image and favicon
 
-## Project structure
+## Portrait and preview provenance
 
-```text
-index.html                 Original portfolio content and page structure
-src/main.js                Progressive loading
-src/language.js            English and Arabic, RTL, mobile navigation
-src/scene.js               Three.js scene and controls
-src/motion.js              GSAP and ScrollTrigger effects
-src/styles.css             Responsive layout and visual identity
-src/art/                   Original SVG illustrations and site icon
-public/licenses/           Notices for bundled fonts and libraries
-.github/workflows/pages.yml  GitHub Pages build and deployment
-```
+The portrait comes from the existing public portfolio at `hager.jpg`. Its SHA-256 is `E6F7CB2112459E9D640516FCEBAAE0F173975B9A0B2FBA2C0B5F0398529A94DA`. CSS crops the frame responsively without modifying the photograph. Project previews are browser captures of the linked published sites. The Concept Sites landing page has no usable gallery, so its individual published pages were captured directly.
 
-## Deploy to GitHub Pages
+## GitHub Pages
 
-1. Commit the project files, including `package-lock.json` and `.github/workflows/pages.yml`, to the repository root on `main`.
-2. In the repository settings, open **Pages** and choose **GitHub Actions** as the source.
-3. Push to `main` or run **Deploy portfolio to GitHub Pages** from the Actions tab.
-4. Open the deployment URL shown in the workflow run.
+The included workflow builds and deploys `dist/` on pushes to `main`. In repository Settings → Pages, select GitHub Actions as the source. Review the V2 visually before merging its branch to `main`. The V2 branch does not deploy automatically.
 
-Vite uses relative asset paths so the build works under a repository URL. If your default branch has a different name, update `branches` in the workflow. The workflow builds and publishes `dist/` automatically. See [GitHub’s custom workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+## Verification
 
-## Content and links
+A clean npm installation and production build succeeded. Chromium checks covered 360, 390, 768, 1024, 1440 and 1920 pixels, English and Arabic direction, the mobile menu, directory filters, image decoding, WebGL controls and the reduced-motion fallback. LinkedIn may reject automated requests, so the original profile URL is retained for manual confirmation.
 
-Edit the original text and project links in `index.html`. Additional interface translations are in `src/language.js`. The project illustrations are original visual interpretations of the listed projects. The four project URLs and the LinkedIn URL are preserved from the supplied portfolio.
-
-The four GitHub Pages project destinations returned HTTP 200 during preparation. LinkedIn returned status 999 to an automated request, so the profile’s availability could not be confirmed from this environment. Open it in a signed-in browser to confirm the intended profile before publishing.
-
-The site does not require a backend or API keys. Library and font notices are in `public/licenses/`.
+The separate master completion report tracks the broader collection and outstanding work.

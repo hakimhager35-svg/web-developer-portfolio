@@ -1,378 +1,198 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#08090d" />
-    <meta
-      name="description"
-      content="Hager — Web Developer crafting responsive, modern and interactive web experiences."
-    />
-    <title>Hager | Web Developer</title>
-    <link rel="icon" type="image/svg+xml" href="./src/art/mark.svg" />
-    <link rel="stylesheet" href="./src/styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#home" data-en="Skip to content" data-ar="تخطي إلى المحتوى"
-      >Skip to content</a
-    >
-    <header class="nav">
-      <div class="wrap nav-inner">
-        <a class="brand" href="#home">HAGER<span>.</span></a>
-        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-          <a href="#work" data-en="Work" data-ar="المشروعات">Work</a
-          ><a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a
-          ><a href="#about" data-en="About" data-ar="نبذة">About</a
-          ><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
-        </nav>
-        <div class="nav-actions">
-          <button class="lang" id="langBtn" type="button" lang="ar">عربي</button
-          ><button
-            class="menu-btn"
-            id="menuBtn"
-            type="button"
-            aria-label="Open menu"
-            aria-expanded="false"
-            aria-controls="navLinks"
-          >
-            ☰
-          </button>
-        </div>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080D19" />
+  <meta name="description" content="Hager is a web developer and digital experience creator. Explore selected storefronts, educational technology and concept websites." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="HAGER | Web Developer & Digital Experience Creator" />
+  <meta property="og:description" content="Selected digital experiences by Hager, spanning commerce, education and creative web design." />
+  <meta property="og:url" content="https://hakimhager35-svg.github.io/web-developer-portfolio/" />
+  <meta property="og:image" content="https://hakimhager35-svg.github.io/web-developer-portfolio/social-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>HAGER | Web Developer & Digital Experience Creator</title>
+  <link rel="icon" type="image/svg+xml" href="./src/art/mark.svg" />
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-ar="تخطي إلى المحتوى">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Hager home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 5h8v12h14V5h8v30h-8V23H13v12H5z" fill="currentColor"/><path d="M5 5l4-3h8l-4 3zm22 0 4-3h8l-4 3z" fill="#8CB8FF"/></svg><span>HAGER<span class="brand-dot">.</span></span></a>
+      <nav id="navigation" class="navigation" aria-label="Main navigation">
+        <a href="#work" data-en="Work" data-ar="الأعمال">Work</a>
+        <a href="#about" data-en="About" data-ar="نبذة">About</a>
+        <a href="#expertise" data-en="Expertise" data-ar="الخبرات">Expertise</a>
+        <a href="#approach" data-en="Approach" data-ar="المنهج">Approach</a><a href="#collection" data-en="Collection" data-ar="المجموعة">Collection</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language" id="langBtn" type="button" lang="ar">عربي</button>
+        <a class="nav-contact" href="#contact" data-en="Contact ↗" data-ar="تواصل ↗">Contact ↗</a>
+        <button class="menu-toggle" id="menuBtn" type="button" aria-label="Open menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
       </div>
-    </header>
-    <main id="home" tabindex="-1">
-      <section class="wrap hero">
-        <div class="hero-copy-wrap">
-          <div class="status">
-            <span class="dot"></span
-            ><span data-en="OPEN TO FREELANCE PROJECTS" data-ar="متاحة لمشروعات العمل الحر"
-              >OPEN TO FREELANCE PROJECTS</span
-            >
-          </div>
-          <div
-            class="eyebrow"
-            data-en="WEB DEVELOPER / DIGITAL CREATOR"
-            data-ar="مطورة ويب / صانعة تجارب رقمية"
-          >
-            WEB DEVELOPER / DIGITAL CREATOR
-          </div>
-          <h1>
-            <span data-en="Building" data-ar="أصنع">Building</span><br /><span
-              class="stroke"
-              data-en="digital"
-              data-ar="تجارب"
-              >digital</span
-            ><br /><span class="accent" data-en="experiences." data-ar="رقمية.">experiences.</span>
-          </h1>
-          <p
-            class="hero-copy"
-            data-en="I create modern, responsive and engaging web experiences for businesses and ideas. My focus is thoughtful interfaces, clear structure and details that make a website feel alive."
-            data-ar="أصمم وأطور تجارب ويب عصرية ومتجاوبة للمشروعات والأفكار. أهتم بواجهات واضحة، وبنية منظمة، وتفاصيل تفاعلية تمنح الموقع روحًا وحيوية."
-          >
-            I create modern, responsive and engaging web experiences for businesses and ideas. My
-            focus is thoughtful interfaces, clear structure and details that make a website feel
-            alive.
-          </p>
-          <div class="hero-cta">
-            <a
-              class="btn btn-primary"
-              href="#work"
-              data-en="Explore my work ↘"
-              data-ar="شاهدي أعمالي ↙"
-              >Explore my work ↘</a
-            ><a
-              class="btn btn-ghost"
-              href="https://www.linkedin.com/in/hager-hakim-ragab-247b02349/"
-              target="_blank"
-              rel="noopener"
-              data-en="Connect on LinkedIn ↗"
-              data-ar="تواصلي عبر LinkedIn ↗"
-              >Connect on LinkedIn ↗</a
-            >
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="shell hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow hero-kicker"><span class="line"></span><span data-en="INDEPENDENT PORTFOLIO" data-ar="ملف أعمال مستقل">INDEPENDENT PORTFOLIO</span></div>
+          <h1 class="hero-name">HAGER<span>.</span></h1>
+          <p class="hero-title" data-en="Web Developer &amp; Digital Experience Creator" data-ar="مطورة ويب ومصممة تجارب رقمية">Web Developer &amp; Digital Experience Creator</p>
+          <p class="hero-description" data-en="I build thoughtful, responsive web experiences that bring clear interfaces, purposeful interaction and modern development together." data-ar="أطور تجارب ويب واضحة ومتجاوبة تجمع بين الواجهات المدروسة والتفاعل الهادف والتطوير الحديث.">I build thoughtful, responsive web experiences that bring clear interfaces, purposeful interaction and modern development together.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work" data-en="Explore Selected Work ↗" data-ar="استكشفي الأعمال المختارة ↗">Explore Selected Work ↗</a>
+            <a class="button secondary" href="#contact" data-en="Let's Connect" data-ar="لنتواصل">Let's Connect</a>
           </div>
         </div>
-        <div class="hero-visual" id="heroVisual" aria-label="Abstract animated H visual">
-          <div class="orbit"></div>
-          <div class="core" id="core"></div>
-          <div class="float-tag tag-a">HTML / CSS / JS</div>
-          <div class="float-tag tag-b">UI × INTERACTION</div>
-          <div class="float-tag tag-c">CREATIVE DEVELOPMENT</div>
-          <div class="scene-controls" aria-label="3D scene controls">
+        <div class="hero-art"><figure class="portrait-frame"><img src="./src/previews/hager-original.jpg" alt="Hager Abd El Hakim Ragab, web developer" data-alt-ar="هاجر عبد الحكيم رجب، مطورة ويب" fetchpriority="high" width="1254" height="1254" /><figcaption data-en="HAGER / PROFILE" data-ar="هاجر / الملف الشخصي">HAGER / PROFILE</figcaption></figure><div class="sculpture" id="heroVisual" aria-label="Interactive architectural H sculpture">
+          <div class="scene-grid" aria-hidden="true"></div>
+          <div class="scene-fallback" aria-hidden="true"><svg viewBox="0 0 360 340"><defs><linearGradient id="metal" x2="1" y2="1"><stop stop-color="#8CB8FF"/><stop offset=".5" stop-color="#244778"/><stop offset="1" stop-color="#111D31"/></linearGradient></defs><path d="M65 35h66v104h96V35h66v264h-66V188h-96v111H65z" fill="url(#metal)" stroke="#8CB8FF" stroke-width="2"/><path d="M65 35l16-14h66l-16 14m96 0 16-14h66l-16 14m0 264 16-14V21" fill="none" stroke="#8CB8FF" stroke-width="2"/></svg></div>
+          <div class="scene-caption" aria-hidden="true"><span>H / 01</span><span data-en="FORM STUDY" data-ar="دراسة الشكل">FORM STUDY</span></div>
+          <div class="scene-controls" aria-label="3D controls">
             <button type="button" data-scene="left" aria-label="Rotate left">←</button>
-            <button
-              type="button"
-              data-scene="pause"
-              aria-label="Pause rotation"
-              aria-pressed="false"
-            >
-              Ⅱ
-            </button>
+            <button type="button" data-scene="pause" aria-label="Pause rotation" aria-pressed="false">Ⅱ</button>
             <button type="button" data-scene="right" aria-label="Rotate right">→</button>
           </div>
         </div>
-        <div class="scroll-note" data-en="SCROLL TO EXPLORE ↓" data-ar="مرري لاكتشاف المزيد ↓">
-          SCROLL TO EXPLORE ↓
         </div>
-      </section>
+      </div>
+      <div class="shell hero-bottom"><a href="#work" data-en="↓ &nbsp; SCROLL TO EXPLORE" data-ar="↓ &nbsp; مرري للاستكشاف">↓ &nbsp; SCROLL TO EXPLORE</a><span>01 — 04</span></div>
+    </section>
 
-      <section class="section" id="work">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div>
-              <div class="kicker" data-en="01 / SELECTED WORK" data-ar="01 / أعمال مختارة">
-                01 / SELECTED WORK
-              </div>
-              <h2 data-en="Made with purpose." data-ar="مشروعات صُنعت بهدف.">Made with purpose.</h2>
-            </div>
-            <p
-              class="section-intro"
-              data-en="A selection of real projects and concept work. Each link opens the published project or its live showcase."
-              data-ar="مجموعة من المشروعات الفعلية والتصميمات التجريبية. كل رابط يفتح المشروع المنشور أو معرضه المباشر."
-            >
-              A selection of real projects and concept work. Each link opens the published project
-              or its live showcase.
-            </p>
-          </div>
-          <div class="projects">
-            <article class="project reveal">
-              <div class="project-art artwork-kafa" aria-hidden="true">
-                <img src="./src/art/kafa.svg" alt="" loading="lazy" decoding="async" />
-              </div>
-              <div class="project-info">
-                <div class="project-top">
-                  <h3>KAFA Coffee</h3>
-                  <span class="project-type">Web concept</span>
-                </div>
-                <p
-                  data-en="A coffee brand website concept with a rich visual direction and a product-focused digital experience."
-                  data-ar="تصور لموقع علامة تجارية للقهوة، بهوية بصرية غنية وتجربة رقمية تركز على المنتجات."
-                >
-                  A coffee brand website concept with a rich visual direction and a product-focused
-                  digital experience.
-                </p>
-                <div class="tags">
-                  <span>Web Design</span><span>Front-End</span><span>Motion</span>
-                </div>
-                <a
-                  class="project-link"
-                  href="https://hakimhager35-svg.github.io/kafa-coffee/"
-                  target="_blank"
-                  rel="noopener"
-                  data-en="VIEW LIVE PROJECT ↗"
-                  data-ar="شاهدي المشروع ↗"
-                  >VIEW LIVE PROJECT ↗</a
-                >
-              </div>
-            </article>
-            <article class="project reveal">
-              <div class="project-art artwork-cup-it" aria-hidden="true">
-                <img src="./src/art/cup-it.svg" alt="" loading="lazy" decoding="async" />
-              </div>
-              <div class="project-info">
-                <div class="project-top">
-                  <h3>CUP IT</h3>
-                  <span class="project-type">Storefront demo</span>
-                </div>
-                <p
-                  data-en="A café storefront demo exploring a digital menu, product presentation and ordering-oriented interface."
-                  data-ar="نموذج واجهة لمتجر كافيه يستكشف القائمة الرقمية وعرض المنتجات وتجربة مهيأة للطلبات."
-                >
-                  A café storefront demo exploring a digital menu, product presentation and
-                  ordering-oriented interface.
-                </p>
-                <div class="tags">
-                  <span>Storefront UI</span><span>Responsive</span><span>JavaScript</span>
-                </div>
-                <a
-                  class="project-link"
-                  href="https://hakimhager35-svg.github.io/cup-it-demo/"
-                  target="_blank"
-                  rel="noopener"
-                  data-en="VIEW LIVE DEMO ↗"
-                  data-ar="شاهدي النموذج ↗"
-                  >VIEW LIVE DEMO ↗</a
-                >
-              </div>
-            </article>
-            <article class="project reveal">
-              <div class="project-art artwork-edubridge" aria-hidden="true">
-                <img src="./src/art/edubridge.svg" alt="" loading="lazy" decoding="async" />
-              </div>
-              <div class="project-info">
-                <div class="project-top">
-                  <h3>EduBridge</h3>
-                  <span class="project-type">EdTech project</span>
-                </div>
-                <p
-                  data-en="An educational technology project designed to make learning resources easier to discover and access."
-                  data-ar="مشروع تكنولوجيا تعليم يهدف إلى تسهيل اكتشاف الموارد التعليمية والوصول إليها."
-                >
-                  An educational technology project designed to make learning resources easier to
-                  discover and access.
-                </p>
-                <div class="tags">
-                  <span>EdTech</span><span>Web Development</span><span>Education</span>
-                </div>
-                <a
-                  class="project-link"
-                  href="https://hakimhager35-svg.github.io/Edubridge/"
-                  target="_blank"
-                  rel="noopener"
-                  data-en="EXPLORE EDUBRIDGE ↗"
-                  data-ar="استكشفي EduBridge ↗"
-                  >EXPLORE EDUBRIDGE ↗</a
-                >
-              </div>
-            </article>
-            <article class="project reveal">
-              <div class="project-art artwork-concept-sites" aria-hidden="true">
-                <img src="./src/art/concept-sites.svg" alt="" loading="lazy" decoding="async" />
-              </div>
-              <div class="project-info">
-                <div class="project-top">
-                  <h3>Concept Sites</h3>
-                  <span class="project-type">Website collection</span>
-                </div>
-                <p
-                  data-en="A collection of website concepts for different business categories, demonstrating varied visual directions."
-                  data-ar="مجموعة من تصورات المواقع لأنشطة تجارية متنوعة، وتعرض اتجاهات بصرية مختلفة."
-                >
-                  A collection of website concepts for different business categories, demonstrating
-                  varied visual directions.
-                </p>
-                <div class="tags">
-                  <span>Business Websites</span><span>UI Design</span><span>Concepts</span>
-                </div>
-                <a
-                  class="project-link"
-                  href="https://hakimhager35-svg.github.io/concept-sites/"
-                  target="_blank"
-                  rel="noopener"
-                  data-en="EXPLORE COLLECTION ↗"
-                  data-ar="استكشفي المجموعة ↗"
-                  >EXPLORE COLLECTION ↗</a
-                >
-              </div>
-            </article>
-          </div>
+    <section id="work" class="section work-section">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <div class="eyebrow" data-en="01 / SELECTED WORK" data-ar="01 / أعمال مختارة">01 / SELECTED WORK</div>
+          <div class="heading-row"><h2 data-en="Selected projects." data-ar="مشروعات مختارة.">Selected projects.</h2><p data-en="A closer look at four published experiences, presented through their actual interfaces." data-ar="نظرة أقرب على أربع تجارب منشورة من خلال واجهاتها الفعلية.">A closer look at four published experiences, presented through their actual interfaces.</p></div>
         </div>
-      </section>
+        <div class="showcase">
+          <article class="project project-kafa reveal">
+            <div class="project-copy">
+              <div class="project-index">01 / 04</div><div class="category" data-en="BRAND EXPERIENCE" data-ar="تجربة علامة تجارية">BRAND EXPERIENCE</div>
+              <h3>KAFA Coffee</h3>
+              <p data-en="An Arabic coffee brand experience with a visual coffee journey, product discovery and a storefront." data-ar="تجربة لعلامة قهوة عربية تضم رحلة بصرية للقهوة واستكشاف المنتجات ومتجراً.">An Arabic coffee brand experience with a visual coffee journey, product discovery and a storefront.</p>
+              <div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <a class="project-link" href="https://hakimhager35-svg.github.io/kafa-coffee/" target="_blank" rel="noopener" data-en="Visit KAFA ↗" data-ar="زيارة كافا ↗">Visit KAFA ↗</a><details class="case-study"><summary data-en="Project notes" data-ar="تفاصيل المشروع">Project notes</summary><p data-en="The experience pairs an Arabic-first visual identity with a product journey and storefront." data-ar="تجمع التجربة بين هوية بصرية عربية ورحلة للمنتجات ومتجر.">The experience pairs an Arabic-first visual identity with a product journey and storefront.</p><a href="https://github.com/hakimhager35-svg/kafa-coffee" target="_blank" rel="noopener" data-en="GitHub source ↗" data-ar="المصدر على GitHub ↗">GitHub source ↗</a></details>
+            </div>
+            <div class="project-stage">
+              <div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>kafa-coffee</span></div><img src="./src/previews/kafa-desktop.jpg" alt="KAFA Coffee desktop homepage in Arabic" data-alt-ar="الصفحة الرئيسية لكافا على سطح المكتب" loading="lazy" decoding="async"/></div>
+              <div class="phone"><img src="./src/previews/kafa-mobile.jpg" alt="KAFA Coffee mobile homepage" data-alt-ar="واجهة كافا على الهاتف" loading="lazy" decoding="async"/></div>
+            </div>
+          </article>
+          <article class="project project-cup reveal">
+            <div class="project-stage">
+              <div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>cup-it-demo</span></div><img src="./src/previews/cup-it-desktop.jpg" alt="CUP IT storefront desktop homepage" data-alt-ar="واجهة متجر CUP IT على سطح المكتب" loading="lazy" decoding="async"/></div>
+              <div class="phone"><img src="./src/previews/cup-it-mobile.jpg" alt="CUP IT mobile storefront" data-alt-ar="واجهة متجر CUP IT على الهاتف" loading="lazy" decoding="async"/></div>
+            </div>
+            <div class="project-copy">
+              <div class="project-index">02 / 04</div><div class="category" data-en="STOREFRONT DEMO" data-ar="نموذج متجر">STOREFRONT DEMO</div>
+              <h3>CUP IT</h3>
+              <p data-en="A café storefront demo with menu categories, a cart, gallery and reservation forms. The published demo stores activity in the browser." data-ar="نموذج متجر مقهى يضم فئات القائمة والسلة والمعرض ونماذج الحجز. يحفظ النموذج المنشور النشاط في المتصفح.">A café storefront demo with menu categories, a cart, gallery and reservation forms. The published demo stores activity in the browser.</p>
+              <div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <a class="project-link" href="https://hakimhager35-svg.github.io/cup-it-demo/" target="_blank" rel="noopener" data-en="Visit CUP IT ↗" data-ar="زيارة CUP IT ↗">Visit CUP IT ↗</a><details class="case-study"><summary data-en="Project notes" data-ar="تفاصيل المشروع">Project notes</summary><p data-en="The published demo includes menu filtering, a cart, a gallery and reservation forms. Orders remain in the visitor’s browser until shared." data-ar="يشمل النموذج المنشور تصفية القائمة والسلة والمعرض ونماذج الحجز. تبقى الطلبات في المتصفح حتى مشاركتها.">The published demo includes menu filtering, a cart, a gallery and reservation forms. Orders remain in the visitor’s browser until shared.</p><a href="https://github.com/hakimhager35-svg/cup-it-demo" target="_blank" rel="noopener" data-en="GitHub source ↗" data-ar="المصدر على GitHub ↗">GitHub source ↗</a></details>
+            </div>
+          </article>
+          <article class="project project-edu reveal">
+            <div class="project-copy">
+              <div class="project-index">03 / 04</div><div class="category" data-en="EDUCATIONAL TECHNOLOGY" data-ar="تكنولوجيا التعليم">EDUCATIONAL TECHNOLOGY</div>
+              <h3>EduBridge</h3>
+              <p data-en="A bilingual learning platform with age-based lessons, quizzes, interactive 3D models and a guided mentor." data-ar="منصة تعلم ثنائية اللغة تضم دروساً حسب العمر واختبارات ونماذج ثلاثية الأبعاد ومرشداً موجهاً.">A bilingual learning platform with age-based lessons, quizzes, interactive 3D models and a guided mentor.</p>
+              <div class="tech"><span>JavaScript</span><span>Three.js</span><span>HTML / CSS</span></div>
+              <a class="project-link" href="https://hakimhager35-svg.github.io/Edubridge/" target="_blank" rel="noopener" data-en="Visit EduBridge ↗" data-ar="زيارة EduBridge ↗">Visit EduBridge ↗</a><details class="case-study"><summary data-en="Project notes" data-ar="تفاصيل المشروع">Project notes</summary><p data-en="Learners can choose an age stage, explore lessons, take quizzes and interact with 3D models. The guided mentor draws on authored content." data-ar="يمكن للمتعلم اختيار المرحلة واستكشاف الدروس وحل الاختبارات والتفاعل مع النماذج ثلاثية الأبعاد. يعتمد المرشد على محتوى مؤلف.">Learners can choose an age stage, explore lessons, take quizzes and interact with 3D models. The guided mentor draws on authored content.</p><a href="https://github.com/hakimhager35-svg/Edubridge" target="_blank" rel="noopener" data-en="GitHub source ↗" data-ar="المصدر على GitHub ↗">GitHub source ↗</a></details>
+            </div>
+            <div class="project-stage">
+              <div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>Edubridge</span></div><img src="./src/previews/edubridge-desktop.jpg" alt="EduBridge university learning interface in Arabic" data-alt-ar="واجهة التعلم الجامعي في EduBridge" loading="lazy" decoding="async"/></div>
+              <div class="phone"><img src="./src/previews/edubridge-mobile.jpg" alt="EduBridge mobile learning interface" data-alt-ar="واجهة التعلم في EduBridge على الهاتف" loading="lazy" decoding="async"/></div>
+            </div>
+          </article>
+          <article class="project project-concepts reveal">
+            <div class="project-copy">
+              <div class="project-index">04 / 04</div><div class="category" data-en="CREATIVE COLLECTION" data-ar="مجموعة إبداعية">CREATIVE COLLECTION</div>
+              <h3>Concept Sites</h3>
+              <p data-en="A collection of proposed business websites. These previews show the published Badeer, Eyama and Karma concepts." data-ar="مجموعة مواقع مقترحة لأعمال متنوعة. تعرض المعاينات تصورات بدير وإيما وكارما المنشورة.">A collection of proposed business websites. These previews show the published Badeer, Eyama and Karma concepts.</p>
+              <div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <a class="project-link" href="https://hakimhager35-svg.github.io/concept-sites/" target="_blank" rel="noopener" data-en="Visit collection ↗" data-ar="زيارة المجموعة ↗">Visit collection ↗</a><details class="case-study"><summary data-en="Project notes" data-ar="تفاصيل المشروع">Project notes</summary><p data-en="A collection of proposed business designs. The gallery links directly to individual published concepts, each with its own visual identity." data-ar="مجموعة تصورات تصميمية للأعمال. يربط المعرض مباشرة بالتصورات المنشورة ذات الهويات البصرية المختلفة.">A collection of proposed business designs. The gallery links directly to individual published concepts, each with its own visual identity.</p><a href="https://github.com/hakimhager35-svg/concept-sites" target="_blank" rel="noopener" data-en="GitHub source ↗" data-ar="المصدر على GitHub ↗">GitHub source ↗</a></details>
+            </div>
+            <div class="concept-gallery">
+              <a href="https://hakimhager35-svg.github.io/concept-sites/badeer.html" target="_blank" rel="noopener" class="gallery-item"><img src="./src/previews/badeer-desktop.jpg" alt="Badeer curtains website" data-alt-ar="موقع بدير للستائر" loading="lazy" decoding="async"/><span>Badeer ↗</span></a>
+              <a href="https://hakimhager35-svg.github.io/concept-sites/eyama.html" target="_blank" rel="noopener" class="gallery-item"><img src="./src/previews/eyama-desktop.jpg" alt="Eyama optics website" data-alt-ar="موقع بصريات إيما" loading="lazy" decoding="async"/><span>Eyama ↗</span></a>
+              <a href="https://hakimhager35-svg.github.io/concept-sites/karma.html" target="_blank" rel="noopener" class="gallery-item"><img src="./src/previews/karma-desktop.jpg" alt="Karma Car Care website" data-alt-ar="موقع كارما للعناية بالسيارات" loading="lazy" decoding="async"/><span>Karma ↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <section class="section" id="skills">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div>
-              <div class="kicker" data-en="02 / TOOLKIT" data-ar="02 / الأدوات">02 / TOOLKIT</div>
-              <h2 data-en="Tools I work with." data-ar="تقنيات أعمل بها.">Tools I work with.</h2>
-            </div>
-            <p
-              class="section-intro"
-              data-en="A practical toolkit for building and presenting web experiences. Specific tools vary by project."
-              data-ar="مجموعة أدوات عملية لبناء تجارب الويب وعرضها. تختلف الأدوات المستخدمة حسب طبيعة كل مشروع."
-            >
-              A practical toolkit for building and presenting web experiences. Specific tools vary
-              by project.
-            </p>
-          </div>
-          <div class="skills-grid">
-            <div class="skill reveal"><strong>HTML5</strong><span>STRUCTURE</span></div>
-            <div class="skill reveal"><strong>CSS3</strong><span>LAYOUT & STYLE</span></div>
-            <div class="skill reveal"><strong>JavaScript</strong><span>INTERACTION</span></div>
-            <div class="skill reveal">
-              <strong>Responsive Design</strong><span>MULTI-DEVICE</span>
-            </div>
-            <div class="skill reveal">
-              <strong>Front-End UI</strong><span>INTERFACE BUILDING</span>
-            </div>
-            <div class="skill reveal">
-              <strong>GitHub Pages</strong><span>STATIC DEPLOYMENT</span>
-            </div>
-            <div class="skill reveal"><strong>AI Tools</strong><span>ASSISTED WORKFLOWS</span></div>
-            <div class="skill reveal"><strong>3D & Motion</strong><span>WEB VISUALS</span></div>
-          </div>
+    <section id="about" class="section about-section">
+      <div class="shell about-layout reveal">
+        <figure class="about-portrait"><img src="./src/previews/hager-original.jpg" alt="Portrait of Hager Abd El Hakim Ragab" data-alt-ar="صورة هاجر عبد الحكيم رجب" loading="lazy" decoding="async" width="1254" height="1254" /><figcaption data-en="HAGER / PROFILE" data-ar="هاجر / الملف الشخصي">HAGER / PROFILE</figcaption></figure>
+        <div class="about-content"><div class="eyebrow" data-en="02 / ABOUT ME" data-ar="02 / نبذة عني">02 / ABOUT ME</div>
+          <h2 data-en="Design-minded. Technology-driven." data-ar="أفكر بالتصميم وأبني بالتقنية.">Design-minded. Technology-driven.</h2>
+          <p data-en="I'm Hager, an Educational Technology student interested in programming, web development, AI and cloud computing. I enjoy turning ideas into useful interfaces and learning through building real projects." data-ar="أنا هاجر، طالبة تكنولوجيا تعليم مهتمة بالبرمجة وتطوير الويب والذكاء الاصطناعي والحوسبة السحابية. أستمتع بتحويل الأفكار إلى واجهات مفيدة والتعلم من خلال بناء مشروعات حقيقية.">I'm Hager, an Educational Technology student interested in programming, web development, AI and cloud computing. I enjoy turning ideas into useful interfaces and learning through building real projects.</p>
+          <p class="muted" data-en="The work shown includes personal projects and design concepts." data-ar="تشمل الأعمال المعروضة مشروعات شخصية وتصورات تصميمية.">The work shown includes personal projects and design concepts.</p>
         </div>
-      </section>
-
-      <section class="section" id="about">
-        <div class="wrap about-grid">
-          <div class="about-card reveal">
-            <div class="kicker" data-en="03 / A LITTLE ABOUT ME" data-ar="03 / نبذة عني">
-              03 / A LITTLE ABOUT ME
-            </div>
-            <div class="about-mark">H.</div>
-            <div class="mono">CURIOUS BY DESIGN.</div>
-          </div>
-          <div class="reveal">
-            <div
-              class="kicker"
-              data-en="THE PERSON BEHIND THE PIXELS"
-              data-ar="الشخص وراء التفاصيل"
-            >
-              THE PERSON BEHIND THE PIXELS
-            </div>
-            <h2
-              data-en="Design-minded.<br>Technology-driven."
-              data-ar="أفكر بالتصميم.<br>وأبني بالتقنية."
-            >
-              Design-minded.<br />Technology-driven.
-            </h2>
-            <p
-              class="about-copy"
-              data-en="I'm Hager, an Educational Technology student interested in web development, AI and digital experiences. I enjoy turning ideas into clear, useful interfaces and learning through building real projects."
-              data-ar="أنا هاجر، طالبة تكنولوجيا تعليم، مهتمة بتطوير الويب والذكاء الاصطناعي والتجارب الرقمية. أستمتع بتحويل الأفكار إلى واجهات واضحة ومفيدة، وبالتعلم من خلال تنفيذ مشروعات حقيقية."
-            >
-              I'm Hager, an Educational Technology student interested in web development, AI and
-              digital experiences. I enjoy turning ideas into clear, useful interfaces and learning
-              through building real projects.
-            </p>
-            <p
-              class="note"
-              data-en="This portfolio presents selected personal and concept projects. It does not imply client employment, commercial launches or professional experience beyond the work shown."
-              data-ar="يعرض هذا الملف مشروعات شخصية وتجريبية مختارة، ولا يدّعي وجود وظائف أو تعاقدات تجارية أو خبرات مهنية غير موضحة في الأعمال المعروضة."
-            >
-              This portfolio presents selected personal and concept projects. It does not imply
-              client employment, commercial launches or professional experience beyond the work
-              shown.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="contact">
-        <div class="wrap">
-          <div class="contact-box reveal">
-            <div>
-              <div class="kicker" data-en="04 / LET'S CONNECT" data-ar="04 / لنتواصل">
-                04 / LET'S CONNECT
-              </div>
-              <h2 data-en="Have a project in mind?" data-ar="لديك مشروع في ذهنك؟">
-                Have a project in mind?
-              </h2>
-              <p
-                class="section-intro"
-                data-en="I'm open to discussing suitable freelance projects and collaborations."
-                data-ar="منفتحة على مناقشة مشروعات العمل الحر والتعاونات المناسبة."
-              >
-                I'm open to discussing suitable freelance projects and collaborations.
-              </p>
-            </div>
-            <a
-              class="btn btn-primary"
-              href="https://www.linkedin.com/in/hager-hakim-ragab-247b02349/"
-              target="_blank"
-              rel="noopener"
-              data-en="LET'S TALK ON LINKEDIN ↗"
-              data-ar="لنتحدث على LINKEDIN ↗"
-              >LET'S TALK ON LINKEDIN ↗</a
-            >
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer class="wrap">
-      <span>© <span id="year"></span> HAGER. BUILT WITH INTENTION.</span
-      ><span>DESIGNED FOR THE WEB · HOSTED ON GITHUB PAGES</span>
-    </footer>
-    <script type="module" src="./src/main.js"></script>
-  </body>
+      </div>
+    </section>
+    <section id="expertise" class="section expertise-section">
+      <div class="shell"><div class="section-heading reveal"><div class="eyebrow" data-en="03 / TECHNICAL EXPERTISE" data-ar="03 / الخبرات التقنية">03 / TECHNICAL EXPERTISE</div><h2 data-en="A practical toolkit." data-ar="أدوات عملية.">A practical toolkit.</h2></div>
+      <div class="expertise-grid">
+        <div class="expertise-item reveal"><span>01</span><h3 data-en="Frontend Development" data-ar="تطوير الواجهات">Frontend Development</h3><p>HTML · CSS · JavaScript · Three.js · GSAP</p></div>
+        <div class="expertise-item reveal"><span>02</span><h3 data-en="Backend Development" data-ar="تطوير الخلفية">Backend Development</h3><p>Node.js · SQLite</p></div>
+        <div class="expertise-item reveal"><span>03</span><h3 data-en="Programming" data-ar="البرمجة">Programming</h3><p>JavaScript · Python</p></div>
+        <div class="expertise-item reveal"><span>04</span><h3 data-en="AI &amp; Machine Learning" data-ar="الذكاء الاصطناعي وتعلم الآلة">AI &amp; Machine Learning</h3><p>PyTorch · CNN · Streamlit</p></div>
+        <div class="expertise-item reveal"><span>05</span><h3 data-en="Cloud Computing" data-ar="الحوسبة السحابية">Cloud Computing</h3><p data-en="GitHub Pages · Static hosting" data-ar="GitHub Pages · الاستضافة الثابتة">GitHub Pages · Static hosting</p></div>
+        <div class="expertise-item reveal"><span>06</span><h3 data-en="Development Tools" data-ar="أدوات التطوير">Development Tools</h3><p>Git · GitHub · Vite</p></div>
+      </div></div>
+    </section>
+    <section id="approach" class="section approach-section">
+      <div class="shell"><div class="section-heading reveal"><div class="eyebrow" data-en="04 / DEVELOPMENT APPROACH" data-ar="04 / منهج التطوير">04 / DEVELOPMENT APPROACH</div><h2 data-en="From idea to interface." data-ar="من الفكرة إلى الواجهة.">From idea to interface.</h2></div>
+      <div class="steps">
+        <div class="step reveal"><span>01</span><h3 data-en="Understand" data-ar="الفهم">Understand</h3><p data-en="Clarify the purpose, audience and content." data-ar="تحديد الهدف والجمهور والمحتوى.">Clarify the purpose, audience and content.</p></div>
+        <div class="step reveal"><span>02</span><h3 data-en="Design" data-ar="التصميم">Design</h3><p data-en="Shape a clear visual system and user flow." data-ar="بناء نظام بصري واضح ومسار استخدام مناسب.">Shape a clear visual system and user flow.</p></div>
+        <div class="step reveal"><span>03</span><h3 data-en="Develop" data-ar="التطوير">Develop</h3><p data-en="Build responsive, accessible components." data-ar="بناء مكونات متجاوبة ويسهل الوصول إليها.">Build responsive, accessible components.</p></div>
+        <div class="step reveal"><span>04</span><h3 data-en="Refine" data-ar="التحسين">Refine</h3><p data-en="Test the experience and polish the details." data-ar="اختبار التجربة وتحسين التفاصيل.">Test the experience and polish the details.</p></div>
+      </div></div>
+    </section>
+<section id="collection" class="section collection-section"><div class="shell"><div class="section-heading"><div class="eyebrow" data-en="05 / PROJECT DIRECTORY" data-ar="05 / دليل المشروعات">05 / PROJECT DIRECTORY</div><h2 data-en="More published work." data-ar="أعمال منشورة إضافية.">More published work.</h2><p data-en="Explore the wider collection. Business concepts are proposed designs and are not official business websites." data-ar="استكشفي المجموعة الأوسع. تصورات الأعمال تصاميم مقترحة وليست مواقع رسمية للأنشطة.">Explore the wider collection. Business concepts are proposed designs and are not official business websites.</p></div><div class="directory-filters" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true" data-en="All" data-ar="الكل">All</button><button type="button" data-filter="business" aria-pressed="false" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</button><button type="button" data-filter="commerce" aria-pressed="false" data-en="E-commerce" data-ar="التجارة الإلكترونية">E-commerce</button><button type="button" data-filter="landing" aria-pressed="false" data-en="Landing Pages" data-ar="صفحات الهبوط">Landing Pages</button><button type="button" data-filter="interactive" aria-pressed="false" data-en="Interactive Experiences" data-ar="تجارب تفاعلية">Interactive Experiences</button><button type="button" data-filter="education" aria-pressed="false" data-en="Educational Technology" data-ar="تكنولوجيا التعليم">Educational Technology</button><button type="button" data-filter="applications" aria-pressed="false" data-en="Web Applications" data-ar="تطبيقات الويب">Web Applications</button></div><div class="directory-grid"><article class="directory-card" data-category="education"><div class="directory-image"><img src="./src/previews/collection/00.jpg" alt="EduBridge Agentic website preview" data-alt-ar="معاينة موقع إديو بريدج الموجه" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Educational Technology" data-ar="تكنولوجيا التعليم">Educational Technology</div><h3 data-en="EduBridge Agentic" data-ar="إديو بريدج الموجه">EduBridge Agentic</h3><p data-en="A bilingual learning experience with age-based content and guided learning." data-ar="تجربة تعليمية ثنائية اللغة تضم محتوى حسب العمر وتعلماً موجهاً.">A bilingual learning experience with age-based content and guided learning.</p><div class="tech">JavaScript · Three.js</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/edubridge-agentic/" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/edubridge-agentic" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="interactive"><div class="directory-image"><img src="./src/previews/collection/03.jpg" alt="Mac / Guide website preview" data-alt-ar="معاينة موقع ماك جايد" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Interactive Experiences" data-ar="تجارب تفاعلية">Interactive Experiences</div><h3 data-en="Mac / Guide" data-ar="ماك جايد">Mac / Guide</h3><p data-en="An interactive Mac catalog with product views and buying information." data-ar="كتالوج تفاعلي لأجهزة ماك مع عرض المنتجات ومعلومات الشراء.">An interactive Mac catalog with product views and buying information.</p><div class="tech">JavaScript · 3D · Service Worker</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/mac-guide/" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/mac-guide" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="commerce"><div class="directory-image"><img src="./src/previews/collection/04.jpg" alt="Abu Auf Coffee website preview" data-alt-ar="معاينة موقع أبو عوف" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="E-commerce" data-ar="التجارة الإلكترونية">E-commerce</div><h3 data-en="Abu Auf Coffee" data-ar="أبو عوف">Abu Auf Coffee</h3><p data-en="A Turkish coffee catalog covering varieties and the journey from bean to cup." data-ar="كتالوج للقهوة التركية يعرض الأصناف ورحلة القهوة من الحبة للفنجان.">A Turkish coffee catalog covering varieties and the journey from bean to cup.</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/abu-auf-coffee/" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/abu-auf-coffee" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="applications"><div class="directory-image"><img src="./src/previews/collection/05.jpg" alt="Mizan Post website preview" data-alt-ar="معاينة موقع ميزان البوست" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Web Applications" data-ar="تطبيقات الويب">Web Applications</div><h3 data-en="Mizan Post" data-ar="ميزان البوست">Mizan Post</h3><p data-en="An Arabic text analysis interface that runs its model in the browser." data-ar="واجهة لتحليل النصوص العربية تشغل النموذج داخل المتصفح.">An Arabic text analysis interface that runs its model in the browser.</p><div class="tech">JavaScript · ONNX Runtime Web</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/mizan-post/" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/mizan-post" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="interactive"><div class="directory-image"><img src="./src/previews/collection/06.jpg" alt="MacBook Pro — After Dark website preview" data-alt-ar="معاينة موقع ماك بوك برو — أفتر دارك" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Interactive Experiences" data-ar="تجارب تفاعلية">Interactive Experiences</div><h3 data-en="MacBook Pro — After Dark" data-ar="ماك بوك برو — أفتر دارك">MacBook Pro — After Dark</h3><p data-en="A nighttime product presentation with an interactive laptop view." data-ar="عرض ليلي تفاعلي لجهاز محمول.">A nighttime product presentation with an interactive laptop view.</p><div class="tech">JavaScript · Three.js</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/macbook-after-dark/" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/macbook-after-dark" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="applications"><div class="directory-image"><img src="./src/previews/collection/07.jpg" alt="Smart Object Classifier website preview" data-alt-ar="معاينة موقع مصنف الأشياء الذكية" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Web Applications" data-ar="تطبيقات الويب">Web Applications</div><h3 data-en="Smart Object Classifier" data-ar="مصنف الأشياء الذكية">Smart Object Classifier</h3><p data-en="A browser-based object classifier with camera or image input." data-ar="مصنف للأشياء يعمل في المتصفح باستخدام الكاميرا أو الصور.">A browser-based object classifier with camera or image input.</p><div class="tech">JavaScript · TensorFlow.js</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/smart-object-classifier/" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/smart-object-classifier" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="applications"><div class="directory-image"><img src="./src/previews/collection/08.jpg" alt="Smart Factory Safety website preview" data-alt-ar="معاينة موقع سلامة المصانع الذكية" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Web Applications" data-ar="تطبيقات الويب">Web Applications</div><h3 data-en="Smart Factory Safety" data-ar="سلامة المصانع الذكية">Smart Factory Safety</h3><p data-en="A browser-based demonstration for detecting protective equipment in images and video." data-ar="نموذج للكشف عن معدات الوقاية في الصور والفيديو داخل المتصفح.">A browser-based demonstration for detecting protective equipment in images and video.</p><div class="tech">JavaScript · ONNX Runtime Web</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/smart-factory-safety/" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/smart-factory-safety" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="business"><div class="directory-image"><img src="./src/previews/collection/09.jpg" alt="El Najjar Furniture website preview" data-alt-ar="معاينة موقع معرض النجار للأثاث" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</div><h3 data-en="El Najjar Furniture" data-ar="معرض النجار للأثاث">El Najjar Furniture</h3><p data-en="A furniture and kitchen concept with product information and quote enquiries." data-ar="تصور لمعرض أثاث ومطابخ مع معلومات المنتجات وطلب عرض سعر.">A furniture and kitchen concept with product information and quote enquiries.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/najjar.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/najjar.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="business"><div class="directory-image"><img src="./src/previews/collection/10.jpg" alt="Dr Aseem Veterinary Clinic website preview" data-alt-ar="معاينة موقع عيادة د. عاصم عبيد البيطرية" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</div><h3 data-en="Dr Aseem Veterinary Clinic" data-ar="عيادة د. عاصم عبيد البيطرية">Dr Aseem Veterinary Clinic</h3><p data-en="A veterinary clinic concept presenting treatments and appointment enquiries." data-ar="تصور لعيادة بيطرية يعرض العلاج وطلبات المواعيد.">A veterinary clinic concept presenting treatments and appointment enquiries.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/aseem.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/aseem.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="business"><div class="directory-image"><img src="./src/previews/collection/11.jpg" alt="Sharaa Veterinary Clinic website preview" data-alt-ar="معاينة موقع عيادة الشعراء البيطرية" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</div><h3 data-en="Sharaa Veterinary Clinic" data-ar="عيادة الشعراء البيطرية">Sharaa Veterinary Clinic</h3><p data-en="A veterinary concept covering care, vaccinations and opening hours." data-ar="تصور لعيادة بيطرية يعرض الرعاية والتطعيم ومواعيد العمل.">A veterinary concept covering care, vaccinations and opening hours.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/sharaa.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/sharaa.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="landing"><div class="directory-image"><img src="./src/previews/collection/12.jpg" alt="Elia Events Hall website preview" data-alt-ar="معاينة موقع قاعة إليا للأفراح" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Landing Pages" data-ar="صفحات الهبوط">Landing Pages</div><h3 data-en="Elia Events Hall" data-ar="قاعة إليا للأفراح">Elia Events Hall</h3><p data-en="An events venue concept presenting the hall, capacity and booking enquiries." data-ar="تصور لقاعة مناسبات يعرض القاعة والسعة وطلبات الحجز.">An events venue concept presenting the hall, capacity and booking enquiries.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/elia.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/elia.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="landing"><div class="directory-image"><img src="./src/previews/collection/13.jpg" alt="Riviera Events Hall website preview" data-alt-ar="معاينة موقع قاعة ريفيرا" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Landing Pages" data-ar="صفحات الهبوط">Landing Pages</div><h3 data-en="Riviera Events Hall" data-ar="قاعة ريفيرا">Riviera Events Hall</h3><p data-en="A venue concept with event information and booking details." data-ar="تصور لقاعة مناسبات مع معلومات وتفاصيل الحجز.">A venue concept with event information and booking details.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/riviera.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/riviera.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="business"><div class="directory-image"><img src="./src/previews/collection/14.jpg" alt="Samah Beauty Salon website preview" data-alt-ar="معاينة موقع سامح حسن بيوتي سالون" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</div><h3 data-en="Samah Beauty Salon" data-ar="سامح حسن بيوتي سالون">Samah Beauty Salon</h3><p data-en="A beauty salon concept showcasing services and appointment enquiries." data-ar="تصور لصالون تجميل يعرض الخدمات وطلبات المواعيد.">A beauty salon concept showcasing services and appointment enquiries.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/samah/samah.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/samah/samah.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="commerce"><div class="directory-image"><img src="./src/previews/collection/15.jpg" alt="Rosale Flowers website preview" data-alt-ar="معاينة موقع روسالي للزهور" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="E-commerce" data-ar="التجارة الإلكترونية">E-commerce</div><h3 data-en="Rosale Flowers" data-ar="روسالي للزهور">Rosale Flowers</h3><p data-en="A flower shop concept with bouquet selection and order enquiries." data-ar="تصور لمحل زهور مع اختيار الباقات وطلبات الشراء.">A flower shop concept with bouquet selection and order enquiries.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/rosale/rosale.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/rosale/rosale.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="business"><div class="directory-image"><img src="./src/previews/collection/16.jpg" alt="Eyama Optics website preview" data-alt-ar="معاينة موقع بصريات إيما" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</div><h3 data-en="Eyama Optics" data-ar="بصريات إيما">Eyama Optics</h3><p data-en="An optical retail concept with eyewear displays and appointment information." data-ar="تصور لمحل بصريات يعرض النظارات ومعلومات المواعيد.">An optical retail concept with eyewear displays and appointment information.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/eyama/eyama.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/eyama/eyama.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="interactive"><div class="directory-image"><img src="./src/previews/collection/17.jpg" alt="Badeer Curtains website preview" data-alt-ar="معاينة موقع بدير للستائر والأنتيكات" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Interactive Experiences" data-ar="تجارب تفاعلية">Interactive Experiences</div><h3 data-en="Badeer Curtains" data-ar="بدير للستائر والأنتيكات">Badeer Curtains</h3><p data-en="A curtains and antiques concept with a curtain color visualizer." data-ar="تصور للستائر والأنتيكات يتضمن تجربة ألوان الستائر.">A curtains and antiques concept with a curtain color visualizer.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/badeer/badeer.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/badeer/badeer.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="commerce"><div class="directory-image"><img src="./src/previews/collection/18.jpg" alt="Barkadelo Pet Store website preview" data-alt-ar="معاينة موقع باركاديلو للحيوانات الأليفة" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="E-commerce" data-ar="التجارة الإلكترونية">E-commerce</div><h3 data-en="Barkadelo Pet Store" data-ar="باركاديلو للحيوانات الأليفة">Barkadelo Pet Store</h3><p data-en="A pet supplies concept with a customizable care kit." data-ar="تصور لمستلزمات الحيوانات مع تجهيز حقيبة العناية.">A pet supplies concept with a customizable care kit.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/barkadelo/barkadelo.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/barkadelo/barkadelo.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="business"><div class="directory-image"><img src="./src/previews/collection/19.jpg" alt="Disney Land Nursery website preview" data-alt-ar="معاينة موقع ديزني لاند للحضانة" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</div><h3 data-en="Disney Land Nursery" data-ar="ديزني لاند للحضانة">Disney Land Nursery</h3><p data-en="A nursery concept presenting learning spaces and visit enquiries." data-ar="تصور لحضانة يعرض مساحات التعلم وطلبات الزيارة.">A nursery concept presenting learning spaces and visit enquiries.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/disney/disney.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/disney/disney.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="business"><div class="directory-image"><img src="./src/previews/collection/20.jpg" alt="Karma Car Care website preview" data-alt-ar="معاينة موقع كارما كار كير" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</div><h3 data-en="Karma Car Care" data-ar="كارما كار كير">Karma Car Care</h3><p data-en="A car care concept with wash packages and appointment enquiries." data-ar="تصور للعناية بالسيارات مع باقات الغسيل وطلبات المواعيد.">A car care concept with wash packages and appointment enquiries.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/karma/karma.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/karma/karma.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="commerce"><div class="directory-image"><img src="./src/previews/collection/21.jpg" alt="My Bike Shop website preview" data-alt-ar="معاينة موقع ماي بايك شوب" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="E-commerce" data-ar="التجارة الإلكترونية">E-commerce</div><h3 data-en="My Bike Shop" data-ar="ماي بايك شوب">My Bike Shop</h3><p data-en="A bicycle shop concept with size and color selection." data-ar="تصور لمتجر دراجات مع اختيار المقاس واللون.">A bicycle shop concept with size and color selection.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript · Three.js</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/mybike/mybike.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/mybike/mybike.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="business"><div class="directory-image"><img src="./src/previews/collection/22.jpg" alt="Superstar Dry Clean website preview" data-alt-ar="معاينة موقع دراي كلين سوبر ستار" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="Business Websites" data-ar="مواقع الأعمال">Business Websites</div><h3 data-en="Superstar Dry Clean" data-ar="دراي كلين سوبر ستار">Superstar Dry Clean</h3><p data-en="A dry-cleaning concept with service selection and order enquiries." data-ar="تصور لمغسلة مع اختيار الخدمات وطلبات الغسيل.">A dry-cleaning concept with service selection and order enquiries.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/superstar/superstar.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/superstar/superstar.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article>
+<article class="directory-card" data-category="commerce"><div class="directory-image"><img src="./src/previews/collection/23.jpg" alt="M&amp;S Gift Gallery website preview" data-alt-ar="معاينة موقع إم آند إس للهدايا" loading="lazy" decoding="async"></div><div class="directory-body"><div class="category" data-en="E-commerce" data-ar="التجارة الإلكترونية">E-commerce</div><h3 data-en="M&amp;S Gift Gallery" data-ar="إم آند إس للهدايا">M&amp;S Gift Gallery</h3><p data-en="A gift gallery concept with occasion and packaging choices." data-ar="تصور لمعرض هدايا مع اختيار المناسبة والتغليف.">A gift gallery concept with occasion and packaging choices.</p><p class="concept-notice" data-en="Design concept · not an official business website" data-ar="تصور تصميمي · ليس الموقع الرسمي للنشاط">Design concept · not an official business website</p><div class="tech">HTML · CSS · JavaScript</div><div class="directory-links"><a href="https://hakimhager35-svg.github.io/concept-sites/msgift/msgift.html" target="_blank" rel="noopener" data-en="Live site ↗" data-ar="الموقع المباشر ↗">Live site ↗</a><a href="https://github.com/hakimhager35-svg/concept-sites/blob/main/msgift/msgift.html" target="_blank" rel="noopener" data-en="Source ↗" data-ar="المصدر ↗">Source ↗</a></div></div></article></div></div></section>
+    <section id="contact" class="contact-section">
+      <div class="shell contact-inner reveal"><div class="eyebrow" data-en="06 / CONTACT" data-ar="06 / التواصل">06 / CONTACT</div>
+        <h2 data-en="Let's build something meaningful." data-ar="لنبنِ شيئاً ذا معنى.">Let's build something meaningful.</h2>
+        <p data-en="Connect with me on LinkedIn to discuss web projects and collaborations." data-ar="تواصلي معي عبر LinkedIn لمناقشة مشروعات الويب والتعاون.">Connect with me on LinkedIn to discuss web projects and collaborations.</p>
+        <a class="button primary" href="https://www.linkedin.com/in/hager-hakim-ragab-247b02349/" target="_blank" rel="noopener" data-en="Connect on LinkedIn ↗" data-ar="التواصل عبر LinkedIn ↗">Connect on LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="#home">HAGER<span>.</span></a><span>© <span id="year"></span> HAGER</span><a href="#home" data-en="Back to top ↑" data-ar="العودة للأعلى ↑">Back to top ↑</a></div></footer>
+  <script type="module" src="./src/main.js"></script>
+</body>
 </html>
+
+
+
+
+

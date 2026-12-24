@@ -1,150 +1,50 @@
-const translations = [
-  [".tag-a", "HTML / CSS / JS", "HTML / CSS / JS"],
-  [".tag-b", "UI × INTERACTION", "الواجهة × التفاعل"],
-  [".tag-c", "CREATIVE DEVELOPMENT", "التطوير الإبداعي"],
-  [
-    ".project-type",
-    ["Web concept", "Storefront demo", "EdTech project", "Website collection"],
-    ["تصور موقع", "نموذج متجر", "مشروع تعليم تقني", "مجموعة مواقع"],
-  ],
-  [
-    ".skill span",
-    [
-      "STRUCTURE",
-      "LAYOUT & STYLE",
-      "INTERACTION",
-      "MULTI-DEVICE",
-      "INTERFACE BUILDING",
-      "STATIC DEPLOYMENT",
-      "ASSISTED WORKFLOWS",
-      "WEB VISUALS",
-    ],
-    [
-      "بنية الصفحة",
-      "التخطيط والتنسيق",
-      "التفاعل",
-      "أجهزة متعددة",
-      "بناء الواجهات",
-      "النشر الثابت",
-      "سير العمل بمساعدة الأدوات",
-      "مرئيات الويب",
-    ],
-  ],
-  [
-    ".tags span",
-    [
-      "Web Design",
-      "Front-End",
-      "Motion",
-      "Storefront UI",
-      "Responsive",
-      "JavaScript",
-      "EdTech",
-      "Web Development",
-      "Education",
-      "Business Websites",
-      "UI Design",
-      "Concepts",
-    ],
-    [
-      "تصميم الويب",
-      "الواجهة الأمامية",
-      "الحركة",
-      "واجهة متجر",
-      "متجاوب",
-      "JavaScript",
-      "تعليم تقني",
-      "تطوير الويب",
-      "التعليم",
-      "مواقع الأعمال",
-      "تصميم الواجهات",
-      "تصورات",
-    ],
-  ],
-  [".about-card .mono", "CURIOUS BY DESIGN.", "فضول يصنع التصميم."],
-  [
-    "footer > span:last-child",
-    "DESIGNED FOR THE WEB · HOSTED ON GITHUB PAGES",
-    "مصمم للويب · مستضاف على GitHub Pages",
-  ],
-];
-
-function registerTranslations() {
-  for (const [selector, english, arabic] of translations) {
-    document.querySelectorAll(selector).forEach((element, index) => {
-      const en = Array.isArray(english) ? english[index] : english;
-      const ar = Array.isArray(arabic) ? arabic[index] : arabic;
-      if (en && ar) {
-        element.dataset.en = en;
-        element.dataset.ar = ar;
-      }
-    });
-  }
-}
-
 export function initLanguage() {
-  registerTranslations();
-  const languageButton = document.getElementById("langBtn");
-  const menuButton = document.getElementById("menuBtn");
-  const navigation = document.getElementById("navLinks");
-  const scene = document.getElementById("heroVisual");
+  const button = document.getElementById("langBtn");
+  const menu = document.getElementById("menuBtn");
+  const nav = document.getElementById("navigation");
   let language = "en";
-
-  function updateMenu(open) {
-    navigation.classList.toggle("open", open);
-    menuButton.setAttribute("aria-expanded", String(open));
-    menuButton.setAttribute(
-      "aria-label",
-      language === "ar"
-        ? open
-          ? "إغلاق القائمة"
-          : "فتح القائمة"
-        : open
-          ? "Close menu"
-          : "Open menu",
-    );
+  function setMenu(open) {
+    nav.classList.toggle("open", open);
+    menu.setAttribute("aria-expanded", String(open));
+    menu.setAttribute("aria-label", language === "ar" ? (open ? "إغلاق القائمة" : "فتح القائمة") : (open ? "Close menu" : "Open menu"));
   }
-
   function setLanguage(next) {
     language = next;
-    const arabic = next === "ar";
     document.documentElement.lang = next;
-    document.documentElement.dir = arabic ? "rtl" : "ltr";
-    document.body.classList.toggle("rtl", arabic);
-    document.querySelectorAll("[data-en][data-ar]").forEach((element) => {
-      // These attributes are authored in the portfolio and may contain a line break.
-      element.innerHTML = element.dataset[next];
+    document.documentElement.dir = next === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("[data-en][data-ar]").forEach(el => { el.textContent = el.dataset[next]; });
+    document.querySelectorAll("[data-alt-ar]").forEach(el => {
+      if (!el.dataset.altEn) el.dataset.altEn = el.alt;
+      el.alt = next === "ar" ? el.dataset.altAr : el.dataset.altEn;
     });
-    languageButton.textContent = arabic ? "English" : "عربي";
-    languageButton.lang = arabic ? "en" : "ar";
-    navigation.setAttribute("aria-label", arabic ? "التنقل الرئيسي" : "Main navigation");
-    scene.setAttribute("aria-label", arabic ? "مجسم حرف H متحرك" : "Abstract animated H visual");
-    document
-      .querySelector(".scene-controls")
-      .setAttribute("aria-label", arabic ? "أدوات التحكم بالمجسم" : "3D scene controls");
-    const labels = arabic
-      ? ["تدوير لليسار", "إيقاف أو تشغيل الحركة", "تدوير لليمين"]
-      : ["Rotate left", "Pause or resume rotation", "Rotate right"];
-    document
-      .querySelectorAll("[data-scene]")
-      .forEach((button, index) => button.setAttribute("aria-label", labels[index]));
-    updateMenu(false);
-    window.dispatchEvent(new Event("portfolio:languagechange"));
+    button.textContent = next === "ar" ? "English" : "عربي";
+    button.lang = next === "ar" ? "en" : "ar";
+    nav.setAttribute("aria-label", next === "ar" ? "التنقل الرئيسي" : "Main navigation");
+    document.getElementById("heroVisual").setAttribute("aria-label", next === "ar" ? "مجسم معماري تفاعلي لحرف H" : "Interactive architectural H sculpture");
+    document.querySelector(".scene-controls").setAttribute("aria-label", next === "ar" ? "أدوات التحكم بالمجسم" : "3D controls");
+    const labels = next === "ar" ? ["تدوير لليسار","إيقاف أو تشغيل الحركة","تدوير لليمين"] : ["Rotate left","Pause or resume rotation","Rotate right"];
+    document.querySelectorAll("[data-scene]").forEach((el,i) => el.setAttribute("aria-label", labels[i]));
+    setMenu(false);
+    document.dispatchEvent(new Event("portfolio:languagechange"));
   }
-
-  languageButton.addEventListener("click", () => setLanguage(language === "en" ? "ar" : "en"));
-  menuButton.addEventListener("click", () => updateMenu(!navigation.classList.contains("open")));
-  navigation
-    .querySelectorAll("a")
-    .forEach((link) => link.addEventListener("click", () => updateMenu(false)));
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && navigation.classList.contains("open")) {
-      updateMenu(false);
-      menuButton.focus();
-    }
+  button.addEventListener("click", () => setLanguage(language === "en" ? "ar" : "en"));
+  menu.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+  nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menu.focus(); }
   });
-  matchMedia("(min-width: 601px)").addEventListener("change", (event) => {
-    if (event.matches) updateMenu(false);
-  });
-  updateMenu(false);
+  matchMedia("(min-width: 761px)").addEventListener("change", e => { if (e.matches) setMenu(false); });
+  const links = [...nav.querySelectorAll("a")];
+  const sections = links.map(a => document.querySelector(a.getAttribute("href")));
+  let pending = false;
+  function updateActive() {
+    pending = false;
+    const line = Math.min(innerHeight * .35, 260);
+    let active = -1;
+    sections.forEach((section, i) => { if (section.getBoundingClientRect().top <= line) active = i; });
+    links.forEach((a,i) => { if (i === active) a.setAttribute("aria-current","location"); else a.removeAttribute("aria-current"); });
+  }
+  addEventListener("scroll", () => { if (!pending) { pending = true; requestAnimationFrame(updateActive); } }, {passive:true});
+  addEventListener("resize", updateActive);
+  updateActive(); setMenu(false);
 }
