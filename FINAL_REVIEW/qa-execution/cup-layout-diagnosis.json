@@ -1,0 +1,578 @@
+[
+  {
+    "width": 360,
+    "before": {
+      "width": 360,
+      "scroll": 366,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "cls": "flex items-center gap-gutter-xs md:gap-gutter-sm shrink-0",
+          "left": 193,
+          "right": 366
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-outline-varia",
+          "left": 284,
+          "right": 366
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 305,
+          "right": 390
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        }
+      ]
+    },
+    "after": {
+      "width": 360,
+      "scroll": 360,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 305,
+          "right": 390
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        }
+      ]
+    }
+  },
+  {
+    "width": 375,
+    "before": {
+      "width": 375,
+      "scroll": 375,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 305,
+          "right": 390
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        }
+      ]
+    },
+    "after": {
+      "width": 375,
+      "scroll": 375,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 305,
+          "right": 390
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        }
+      ]
+    }
+  },
+  {
+    "width": 390,
+    "before": {
+      "width": 390,
+      "scroll": 390,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 907,
+          "right": 988
+        }
+      ]
+    },
+    "after": {
+      "width": 390,
+      "scroll": 390,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 907,
+          "right": 988
+        }
+      ]
+    }
+  },
+  {
+    "width": 430,
+    "before": {
+      "width": 430,
+      "scroll": 430,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 907,
+          "right": 988
+        }
+      ]
+    },
+    "after": {
+      "width": 430,
+      "scroll": 430,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 394,
+          "right": 473
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 477,
+          "right": 530
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 534,
+          "right": 622
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 626,
+          "right": 695
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 699,
+          "right": 764
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 768,
+          "right": 825
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 829,
+          "right": 903
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 907,
+          "right": 988
+        }
+      ]
+    }
+  },
+  {
+    "width": 768,
+    "before": {
+      "width": 768,
+      "scroll": 793,
+      "offenders": [
+        {
+          "tag": "DIV",
+          "cls": "flex items-center gap-gutter-xs md:gap-gutter-sm shrink-0",
+          "left": 580,
+          "right": 793
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-outline-varia",
+          "left": 696,
+          "right": 793
+        },
+        {
+          "tag": "SPAN",
+          "cls": "font-label text-label-lg",
+          "left": 733,
+          "right": 776
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 715,
+          "right": 780
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 784,
+          "right": 841
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 845,
+          "right": 919
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 923,
+          "right": 1004
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 1008,
+          "right": 1062
+        }
+      ]
+    },
+    "after": {
+      "width": 768,
+      "scroll": 768,
+      "offenders": [
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 715,
+          "right": 780
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 784,
+          "right": 841
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 845,
+          "right": 919
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 923,
+          "right": 1004
+        },
+        {
+          "tag": "A",
+          "cls": "rounded-full px-gutter-sm py-1 font-label text-label-sm bg-light-surface-container text-light-on-sec",
+          "left": 1008,
+          "right": 1062
+        }
+      ]
+    }
+  },
+  {
+    "width": 1024,
+    "before": {
+      "width": 1024,
+      "scroll": 1024,
+      "offenders": []
+    },
+    "after": {
+      "width": 1024,
+      "scroll": 1024,
+      "offenders": []
+    }
+  },
+  {
+    "width": 1440,
+    "before": {
+      "width": 1440,
+      "scroll": 1440,
+      "offenders": []
+    },
+    "after": {
+      "width": 1440,
+      "scroll": 1440,
+      "offenders": []
+    }
+  },
+  {
+    "width": 1920,
+    "before": {
+      "width": 1920,
+      "scroll": 1920,
+      "offenders": []
+    },
+    "after": {
+      "width": 1920,
+      "scroll": 1920,
+      "offenders": []
+    }
+  }
+]

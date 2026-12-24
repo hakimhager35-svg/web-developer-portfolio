@@ -1,0 +1,478 @@
+[
+  {
+    "project": "عيادة الشعراء البيطرية",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "كلاب",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 1,
+        "label": "قطط",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "طيور ودواجن",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "أرانب وصغير",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "اطلب تصميم موقع زي ده",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [
+      {
+        "required": 2,
+        "initial": false,
+        "valid": false,
+        "status": "FAIL"
+      }
+    ],
+    "links": [
+      {
+        "raw": "tel:01270170735",
+        "url": "tel:01270170735",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1+%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7",
+        "url": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1+%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9+%D8%AF%D9%85%D9%8A%D8%A7%D8%B7",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201270170735?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9%3A",
+        "url": "https://wa.me/201270170735?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9%3A",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "Rosale Flowers",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "مرجاني",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 1,
+        "label": "أصفر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "أخضر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "سماوي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "موف",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "وردي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "عيد ميلاد",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 7,
+        "label": "زواج أو خطوبة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 8,
+        "label": "تهنئة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 9,
+        "label": "اعتذار",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 10,
+        "label": "شكر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 11,
+        "label": "من غير مناسبة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 12,
+        "label": "أحمر",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 13,
+        "label": "أبيض",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 14,
+        "label": "وردي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 15,
+        "label": "أصفر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 16,
+        "label": "موف",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 17,
+        "label": "ملوّن",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 18,
+        "label": "صغير · ٩ وردات",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 19,
+        "label": "وسط · ١٥ وردة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 20,
+        "label": "كبير · ٢٥ وردة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 21,
+        "label": "اطلب الموقع ده",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [
+      {
+        "required": 2,
+        "initial": false,
+        "valid": false,
+        "status": "FAIL"
+      }
+    ],
+    "links": [
+      {
+        "raw": "#build",
+        "url": "http://127.0.0.1:56105/concept/rosale/rosale.html#build",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "https://wa.me/201013602588?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%88%D9%83%D9%8A%D9%87%20%D9%85%D9%86%20Rosale%20%E2%80%94%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%3A%20%D8%B9%D9%8A%D8%AF%20%D9%85%D9%8A%D9%84%D8%A7%D8%AF%20%C2%B7%20%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%D8%A3%D8%AD%D9%85%D8%B1%20%C2%B7%20%D8%A7%D9%84%D8%AD%D8%AC%D9%85%3A%20%D9%88%D8%B3%D8%B7%20(15%20%D9%88%D8%B1%D8%AF%D8%A9).%20%D9%85%D9%85%D9%83%D9%86%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F",
+        "url": "https://wa.me/201013602588?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%88%D9%83%D9%8A%D9%87%20%D9%85%D9%86%20Rosale%20%E2%80%94%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%3A%20%D8%B9%D9%8A%D8%AF%20%D9%85%D9%8A%D9%84%D8%A7%D8%AF%20%C2%B7%20%D8%A7%D9%84%D9%84%D9%88%D9%86%3A%20%D8%A3%D8%AD%D9%85%D8%B1%20%C2%B7%20%D8%A7%D9%84%D8%AD%D8%AC%D9%85%3A%20%D9%88%D8%B3%D8%B7%20(15%20%D9%88%D8%B1%D8%AF%D8%A9).%20%D9%85%D9%85%D9%83%D9%86%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:01013602588",
+        "url": "tel:01013602588",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Rosale+Flowers+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://www.google.com/maps/search/?api=1&query=Rosale+Flowers+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "ديزني لاند — حضانة أطفال",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "رجّع زاوية العرض",
+        "visible": true,
+        "disabled": true,
+        "status": "BLOCKED",
+        "reason": "Disabled at initial load"
+      }
+    ],
+    "forms": [],
+    "links": [
+      {
+        "raw": "https://wa.me/201060605563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A9",
+        "url": "https://wa.me/201060605563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "#enroll",
+        "url": "http://127.0.0.1:56105/concept/disney/disney.html#enroll",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "tel:+201060605563",
+        "url": "tel:+201060605563",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://tevy.dev/models/playground-slide-tower",
+        "url": "https://tevy.dev/models/playground-slide-tower",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201060605563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9%20%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A9%20%D8%AF%D9%8A%D8%B2%D9%86%D9%8A%20%D9%84%D8%A7%D9%86%D8%AF.%0A%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D8%B7%D9%81%D9%84%3A%20%E2%80%94%0A%D8%A7%D9%84%D8%B3%D9%86%3A%20%D8%B3%D9%86%D8%AA%D9%8A%D9%86%0A%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%3A%20%E2%80%94%0A%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%3A%20%D8%A7%D9%84%D8%B5%D8%A8%D8%AD%20(7%3A30%20%E2%80%93%2010%3A00)",
+        "url": "https://wa.me/201060605563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9%20%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A9%20%D8%AF%D9%8A%D8%B2%D9%86%D9%8A%20%D9%84%D8%A7%D9%86%D8%AF.%0A%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D8%B7%D9%81%D9%84%3A%20%E2%80%94%0A%D8%A7%D9%84%D8%B3%D9%86%3A%20%D8%B3%D9%86%D8%AA%D9%8A%D9%86%0A%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%3A%20%E2%80%94%0A%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%3A%20%D8%A7%D9%84%D8%B5%D8%A8%D8%AD%20(7%3A30%20%E2%80%93%2010%3A00)",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://maps.google.com/?q=Disney+land+nursery+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://maps.google.com/?q=Disney+land+nursery+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201060605563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "url": "https://wa.me/201060605563?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "M&S Gift Gallery — هدايا وشنط",
+    "buttons": [
+      {
+        "i": 1,
+        "label": "عيد ميلاد",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "زواج أو خطوبة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "مولود جديد",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "تخرج",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "عيد الأم",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "من غير مناسبة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 7,
+        "label": "#1E3A5F",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 8,
+        "label": "#8E3B4E",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 9,
+        "label": "#D9A3A0",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 10,
+        "label": "#3F6B5A",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 11,
+        "label": "#D9B26A",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [],
+    "links": [
+      {
+        "raw": "https://wa.me/201004833628?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%87%D8%AF%D9%8A%D8%A9",
+        "url": "https://wa.me/201004833628?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%87%D8%AF%D9%8A%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201004833628",
+        "url": "tel:+201004833628",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201004833628?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%87%D8%AF%D9%8A%D8%A9%20%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D8%B9%D9%8A%D8%AF%20%D9%85%D9%8A%D9%84%D8%A7%D8%AF%20%E2%80%94%20%D8%B9%D9%84%D8%A8%D8%A9%20%D9%83%D8%AD%D9%84%D9%8A.%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1.",
+        "url": "https://wa.me/201004833628?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%87%D8%AF%D9%8A%D8%A9%20%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D8%B9%D9%8A%D8%AF%20%D9%85%D9%8A%D9%84%D8%A7%D8%AF%20%E2%80%94%20%D8%B9%D9%84%D8%A8%D8%A9%20%D9%83%D8%AD%D9%84%D9%8A.%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1.",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://maps.google.com/?q=M%26S+Gift+Gallery+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://maps.google.com/?q=M%26S+Gift+Gallery+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201004833628?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "url": "https://wa.me/201004833628?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  }
+]

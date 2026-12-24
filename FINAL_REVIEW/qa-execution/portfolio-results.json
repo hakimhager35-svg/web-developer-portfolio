@@ -1,0 +1,303 @@
+{
+  "responsive": [
+    {
+      "width": 360,
+      "errors": [],
+      "failures": [],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "failures": [],
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "failures": [],
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "errors": [],
+      "failures": [],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "errors": [],
+      "failures": [],
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "errors": [],
+      "failures": [],
+      "overflow": false
+    }
+  ],
+  "external": [
+    {
+      "url": "https://hakimhager35-svg.github.io/cup-it-demo/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/cup-it-demo/"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/Edubridge/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/Edubridge/"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/kafa-coffee",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/kafa-coffee"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/cup-it-demo",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/cup-it-demo"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/kafa-coffee/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/kafa-coffee/"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/karma/karma.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/karma/karma.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/badeer/badeer.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/badeer/badeer.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/eyama/eyama.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/eyama/eyama.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/Edubridge",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/Edubridge"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/edubridge-agentic/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/edubridge-agentic/"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/abu-auf-coffee/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/abu-auf-coffee/"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/mac-guide/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/mac-guide/"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/edubridge-agentic",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/edubridge-agentic"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/mac-guide",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/mac-guide"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/mizan-post/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/mizan-post/"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/macbook-after-dark/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/macbook-after-dark/"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/abu-auf-coffee",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/abu-auf-coffee"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/mizan-post",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/mizan-post"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/macbook-after-dark",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/macbook-after-dark"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/najjar.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/najjar.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/smart-object-classifier/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/smart-object-classifier/"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/smart-object-classifier",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/smart-object-classifier"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/smart-factory-safety",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/smart-factory-safety"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/smart-factory-safety/",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/smart-factory-safety/"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/sharaa.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/sharaa.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/aseem.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/aseem.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/sharaa.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/sharaa.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/aseem.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/aseem.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/najjar.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/najjar.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/samah/samah.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/samah/samah.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/riviera.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/riviera.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/elia.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/elia.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/elia.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/elia.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/riviera.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/riviera.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/rosale/rosale.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/rosale/rosale.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/samah/samah.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/samah/samah.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/rosale/rosale.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/rosale/rosale.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/eyama/eyama.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/eyama/eyama.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/badeer/badeer.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/badeer/badeer.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/disney/disney.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/disney/disney.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/barkadelo/barkadelo.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/barkadelo/barkadelo.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/disney/disney.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/disney/disney.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/karma/karma.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/karma/karma.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/barkadelo/barkadelo.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/barkadelo/barkadelo.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/superstar/superstar.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/superstar/superstar.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/msgift/msgift.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/msgift/msgift.html"
+    },
+    {
+      "url": "https://hakimhager35-svg.github.io/concept-sites/mybike/mybike.html",
+      "status": 200,
+      "final": "https://hakimhager35-svg.github.io/concept-sites/mybike/mybike.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/superstar/superstar.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/superstar/superstar.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/mybike/mybike.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/mybike/mybike.html"
+    },
+    {
+      "url": "https://github.com/hakimhager35-svg/concept-sites/blob/main/msgift/msgift.html",
+      "status": 200,
+      "final": "https://github.com/hakimhager35-svg/concept-sites/blob/main/msgift/msgift.html"
+    },
+    {
+      "url": "https://www.linkedin.com/in/hager-hakim-ragab-247b02349/",
+      "status": 999,
+      "final": "https://www.linkedin.com/in/hager-hakim-ragab-247b02349"
+    }
+  ],
+  "fallback": true
+}

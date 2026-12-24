@@ -1,0 +1,327 @@
+[
+  {
+    "project": "قاعة إليا للأفراح",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 1,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "زفاف",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 5,
+        "label": "خطوبة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "كتب كتاب",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 7,
+        "label": "حفل تخرج",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 8,
+        "label": "جلسة تصوير",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 9,
+        "label": "اطلب تصميم موقع زي ده",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [
+      {
+        "required": 2,
+        "initial": false,
+        "valid": false,
+        "status": "FAIL"
+      }
+    ],
+    "links": [
+      {
+        "raw": "#planner",
+        "url": "http://127.0.0.1:56104/concept/elia.html#planner",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "https://wa.me/201284442502?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%82%D8%A7%D8%B9%D8%A9%20%D8%A5%D9%84%D9%8A%D8%A7%3A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D8%B2%D9%81%D8%A7%D9%81%D8%8C%20%D9%88%D8%A7%D9%84%D8%B9%D8%AF%D8%AF%20%D8%AD%D9%88%D8%A7%D9%84%D9%8A%20200%20%D9%81%D8%B1%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%B9%D8%B1%D9%81%D9%88%D9%86%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AE%D8%B5%D9%85%20%D9%88%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85%20%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%8A%D8%A9%D8%9F",
+        "url": "https://wa.me/201284442502?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%82%D8%A7%D8%B9%D8%A9%20%D8%A5%D9%84%D9%8A%D8%A7%3A%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9%20%D8%B2%D9%81%D8%A7%D9%81%D8%8C%20%D9%88%D8%A7%D9%84%D8%B9%D8%AF%D8%AF%20%D8%AD%D9%88%D8%A7%D9%84%D9%8A%20200%20%D9%81%D8%B1%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%B9%D8%B1%D9%81%D9%88%D9%86%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AE%D8%B5%D9%85%20%D9%88%D8%A7%D9%84%D8%A3%D9%8A%D8%A7%D9%85%20%D8%A7%D9%84%D9%81%D8%A7%D8%B6%D9%8A%D8%A9%D8%9F",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Elia+wedding+hall+%D8%B7%D9%86%D8%B7%D8%A7",
+        "url": "https://www.google.com/maps/search/?api=1&query=Elia+wedding+hall+%D8%B7%D9%86%D8%B7%D8%A7",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "بصريات ايما",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "صورة ١",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 1,
+        "label": "صورة ٢",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "صورة ٣",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "الكل",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "طبي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "شمسي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "قراءة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 8,
+        "label": "اطلب الموقع ده",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [
+      {
+        "required": 2,
+        "initial": false,
+        "valid": false,
+        "status": "FAIL"
+      }
+    ],
+    "links": [
+      {
+        "raw": "#show",
+        "url": "http://127.0.0.1:56104/concept/eyama/eyama.html#show",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "#reel",
+        "url": "http://127.0.0.1:56104/concept/eyama/eyama.html#reel",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "#shop",
+        "url": "http://127.0.0.1:56104/concept/eyama/eyama.html#shop",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "#visit",
+        "url": "http://127.0.0.1:56104/concept/eyama/eyama.html#visit",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "https://wa.me/201040017387?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D9%81%D9%8A%20%D8%A8%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%8A%D9%85%D8%A7%20%E2%80%94%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D9%88%D9%8A%D8%B2%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A5%D9%8A%D9%87%D8%9F",
+        "url": "https://wa.me/201040017387?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D9%81%D9%8A%20%D8%A8%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%8A%D9%85%D8%A7%20%E2%80%94%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D9%88%D9%8A%D8%B2%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A5%D9%8A%D9%87%D8%9F",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:01040017387",
+        "url": "tel:01040017387",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA+%D8%A7%D9%8A%D9%85%D8%A7+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA+%D8%A7%D9%8A%D9%85%D8%A7+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "#",
+        "url": "http://127.0.0.1:56104/concept/eyama/eyama.html#",
+        "status": "BLOCKED",
+        "reason": "Script-driven link"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "كارما كار كير ٧٧",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "١\nغسيل خارجي\nرغوة وشطف وتجفيف",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 1,
+        "label": "٢\nغسيل داخلي وخارجي\nبرّه وجوّه في غسلة واحدة",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "TimeoutError: locator.click: Timeout 1500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-qa-index=\"1\"]')\u001b[22m\n\u001b[2m    - locator resolved to "
+      },
+      {
+        "i": 2,
+        "label": "٣\nتنظيف داخلي بالتفصيل\nكراسي وتابلوه وفرش",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "٤\nتلميع ولمعة نهائية\nاللمسة الأخيرة على البوية",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [],
+    "links": [
+      {
+        "raw": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1",
+        "url": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%BA%D8%B3%D9%84%D8%A9",
+        "url": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%BA%D8%B3%D9%84%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201012400680",
+        "url": "tel:+201012400680",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%BA%D8%B3%D9%8A%D9%84%20%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A",
+        "url": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%BA%D8%B3%D9%8A%D9%84%20%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://maps.google.com/?q=%D9%83%D8%A7%D8%B1%D9%85%D8%A7+%D9%83%D8%A7%D8%B1+%D9%83%D9%8A%D8%B1+Karma+car+care+77+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://maps.google.com/?q=%D9%83%D8%A7%D8%B1%D9%85%D8%A7+%D9%83%D8%A7%D8%B1+%D9%83%D9%8A%D8%B1+Karma+car+care+77+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D8%A9",
+        "url": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "url": "https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  }
+]

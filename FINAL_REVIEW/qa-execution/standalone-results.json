@@ -1,0 +1,517 @@
+[
+  {
+    "project": "EduBridge — جسر التعلّم",
+    "width": 390,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "heading": "اسأل وجرّب.\nوافهم خطوة بخطوة.",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "ع",
+        "EN",
+        "المرحلة العمرية",
+        "ابدأ الآن",
+        "🧬 الخلية",
+        "🧬 الحمض النووي (DNA)",
+        "⚛️ الذرة",
+        "❤️ القلب",
+        "🪐 المجموعة الشمسية",
+        "💧 جزيء الماء",
+        "ع\nالعربية\nمن اليمين إلى اليسار",
+        "EN\nEnglish\nLeft to right"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "TimeoutError: locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /^(English|عربي|العربية|EN|AR|Menu|القائمة|ابدأ|Start|Explore|عرض ال"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "EduBridge — جسر التعلّم",
+    "width": 1440,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "heading": "اسأل وجرّب.\nوافهم خطوة بخطوة.",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "ع",
+        "EN",
+        "المرحلة العمرية",
+        "ابدأ الآن",
+        "🧬 الخلية",
+        "🧬 الحمض النووي (DNA)",
+        "⚛️ الذرة",
+        "❤️ القلب",
+        "🪐 المجموعة الشمسية",
+        "💧 جزيء الماء",
+        "ع\nالعربية\nمن اليمين إلى اليسار",
+        "EN\nEnglish\nLeft to right"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "TimeoutError: locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /^(English|عربي|العربية|EN|AR|Menu|القائمة|ابدأ|Start|Explore|عرض ال"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "KAFA — قهوة بطابع مختلف",
+    "width": 390,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "heading": "كل حكاية\nلها مذاق.",
+      "forms": 0,
+      "canvas": 1,
+      "buttons": [
+        "السلة\n0",
+        "فتح القائمة",
+        "٠1\nالقهوة العربية",
+        "٠2\nخلطة الهيل",
+        "٠3\nإسبريسو",
+        "٠4\nلاتيه",
+        "إضافة قهوة كافا العربية للسلة",
+        "إضافة قهوة الهيل الفاخرة للسلة",
+        "إضافة تحميص كافا المتوازن للسلة"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "KAFA — قهوة بطابع مختلف",
+    "width": 1440,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "heading": "كل حكاية\nلها مذاق.",
+      "forms": 0,
+      "canvas": 1,
+      "buttons": [
+        "السلة\n0",
+        "٠1\nالقهوة العربية",
+        "٠2\nخلطة الهيل",
+        "٠3\nإسبريسو",
+        "٠4\nلاتيه",
+        "إضافة قهوة كافا العربية للسلة",
+        "إضافة قهوة الهيل الفاخرة للسلة",
+        "إضافة تحميص كافا المتوازن للسلة"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "Mac / Guide",
+    "width": 390,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "heading": "The newest Mac.",
+      "forms": 0,
+      "canvas": 2,
+      "buttons": [
+        "Switch to Arabic",
+        "MacBook Neo",
+        "MacBook Air 13″",
+        "MacBook Air 15″",
+        "MacBook Pro 14″",
+        "MacBook Pro 16″",
+        "MacBook Pro 14″",
+        "MacBook Pro 16″",
+        "All",
+        "Neo",
+        "Air",
+        "Pro",
+        "Pro OLED",
+        "Open specs ↓"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "Mac / Guide",
+    "width": 1440,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "heading": "The newest Mac.",
+      "forms": 0,
+      "canvas": 2,
+      "buttons": [
+        "Switch to Arabic",
+        "MacBook Neo",
+        "MacBook Air 13″",
+        "MacBook Air 15″",
+        "MacBook Pro 14″",
+        "MacBook Pro 16″",
+        "MacBook Pro 14″",
+        "MacBook Pro 16″",
+        "All",
+        "Neo",
+        "Air",
+        "Pro",
+        "Pro OLED",
+        "Open specs ↓"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "أبو عوف — من الحبة للفنجان",
+    "width": 390,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "كتم الصوت",
+        "من الأول",
+        "كل القهوة",
+        "رجوع",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "أبو عوف — من الحبة للفنجان",
+    "width": 1440,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "كتم الصوت",
+        "من الأول",
+        "كل القهوة",
+        "رجوع",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح",
+        "افتح"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "ميزان — تحليل المحتوى",
+    "width": 390,
+    "errors": [
+      "Cannot read properties of undefined (reading 'model')"
+    ],
+    "network": [
+      {
+        "url": "http://127.0.0.1:61434/tok.js",
+        "status": 404
+      }
+    ],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "heading": "Content Analysis",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "عربي",
+        "EN",
+        "بوست فيه رقم",
+        "بوست كله إحساس",
+        "مقال قصير",
+        "تحليل البوست"
+      ]
+    },
+    "interaction": {
+      "status": "PASS",
+      "action": "عربي"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "ميزان — تحليل المحتوى",
+    "width": 1440,
+    "errors": [
+      "Cannot read properties of undefined (reading 'model')"
+    ],
+    "network": [
+      {
+        "url": "http://127.0.0.1:61434/tok.js",
+        "status": 404
+      }
+    ],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "heading": "Content Analysis",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "عربي",
+        "EN",
+        "بوست فيه رقم",
+        "بوست كله إحساس",
+        "مقال قصير",
+        "تحليل البوست"
+      ]
+    },
+    "interaction": {
+      "status": "PASS",
+      "action": "عربي"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "MacBook Pro — After Dark",
+    "width": 390,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "heading": "After Dark.",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": []
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "MacBook Pro — After Dark",
+    "width": 1440,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "heading": "After Dark.",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": []
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "مصنّف الأشياء الذكية",
+    "width": 390,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "heading": "مصنّف الأشياء الذكية",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "شغّل الكاميرا",
+        "التقط وصنّف",
+        "ارفع صورة"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "مصنّف الأشياء الذكية",
+    "width": 1440,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "heading": "مصنّف الأشياء الذكية",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "شغّل الكاميرا",
+        "التقط وصنّف",
+        "ارفع صورة"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "كشف معدات السلامة",
+    "width": 390,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "heading": "كشف معدات السلامة في المصانع",
+      "forms": 0,
+      "canvas": 1,
+      "buttons": [
+        "صورة تجريبية 1",
+        "صورة تجريبية 2",
+        "صورة تجريبية 3"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "كشف معدات السلامة",
+    "width": 1440,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "heading": "كشف معدات السلامة في المصانع",
+      "forms": 0,
+      "canvas": 1,
+      "buttons": [
+        "صورة تجريبية 1",
+        "صورة تجريبية 2",
+        "صورة تجريبية 3"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "No matching safe navigation control identified"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "EduBridge original",
+    "width": 390,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 390,
+      "heading": "اسأل وجرّب.\nوافهم خطوة بخطوة.",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "ع",
+        "EN",
+        "المرحلة العمرية",
+        "ابدأ الآن",
+        "🧬 الخلية",
+        "🧬 الحمض النووي (DNA)",
+        "⚛️ الذرة",
+        "❤️ القلب",
+        "🪐 المجموعة الشمسية",
+        "💧 جزيء الماء",
+        "ع\nالعربية\nمن اليمين إلى اليسار",
+        "EN\nEnglish\nLeft to right"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "TimeoutError: locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /^(English|عربي|العربية|EN|AR|Menu|القائمة|ابدأ|Start|Explore|عرض ال"
+    },
+    "brokenImages": []
+  },
+  {
+    "project": "EduBridge original",
+    "width": 1440,
+    "errors": [],
+    "network": [],
+    "http": 200,
+    "layout": {
+      "scroll": 1440,
+      "heading": "اسأل وجرّب.\nوافهم خطوة بخطوة.",
+      "forms": 0,
+      "canvas": 0,
+      "buttons": [
+        "ع",
+        "EN",
+        "المرحلة العمرية",
+        "ابدأ الآن",
+        "🧬 الخلية",
+        "🧬 الحمض النووي (DNA)",
+        "⚛️ الذرة",
+        "❤️ القلب",
+        "🪐 المجموعة الشمسية",
+        "💧 جزيء الماء",
+        "ع\nالعربية\nمن اليمين إلى اليسار",
+        "EN\nEnglish\nLeft to right"
+      ]
+    },
+    "interaction": {
+      "status": "BLOCKED",
+      "reason": "TimeoutError: locator.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /^(English|عربي|العربية|EN|AR|Menu|القائمة|ابدأ|Start|Explore|عرض ال"
+    },
+    "brokenImages": []
+  }
+]

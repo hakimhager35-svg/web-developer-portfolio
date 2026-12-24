@@ -1,0 +1,57 @@
+[
+  {
+    "project": "EduBridge — جسر التعلّم",
+    "errors": [],
+    "action": "English language switch",
+    "status": "PASS"
+  },
+  {
+    "project": "KAFA — قهوة بطابع مختلف",
+    "errors": [],
+    "action": "Add coffee to cart",
+    "status": "PASS"
+  },
+  {
+    "project": "Mac / Guide",
+    "errors": [],
+    "action": "Pro filter",
+    "status": "PASS"
+  },
+  {
+    "project": "أبو عوف — من الحبة للفنجان",
+    "errors": [],
+    "action": "Coffee catalog navigation",
+    "status": "PASS"
+  },
+  {
+    "project": "ميزان — تحليل المحتوى",
+    "errors": [],
+    "source": "Published site; source repository generates tok.js and model.onnx during deployment",
+    "status": "PASS",
+    "action": "Published model produced an analysis"
+  },
+  {
+    "project": "MacBook Pro — After Dark",
+    "errors": [],
+    "action": "Scroll experience",
+    "status": "PASS"
+  },
+  {
+    "project": "مصنّف الأشياء الذكية",
+    "errors": [],
+    "action": "Sample image classification",
+    "status": "PASS"
+  },
+  {
+    "project": "كشف معدات السلامة",
+    "errors": [],
+    "action": "Sample image detection",
+    "status": "PASS"
+  },
+  {
+    "project": "EduBridge original",
+    "errors": [],
+    "action": "English language switch",
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "width": 360,
+    "firstKeyboardFocus": "skip-link",
+    "title": "HAGER | Web Developer & Digital Experience Creator",
+    "description": true,
+    "og": true,
+    "favicon": true,
+    "headings": 1,
+    "unnamedButtons": 0,
+    "lcpMs": 2228,
+    "navMs": 465,
+    "resources": 14,
+    "transferredBytes": 720685,
+    "loadedMotion": true,
+    "loadedScene": true,
+    "contrast": [
+      {
+        "selector": ".hero-title",
+        "ratio": 18.11
+      },
+      {
+        "selector": ".hero-description",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".hero-actions .primary",
+        "ratio": 5.87
+      },
+      {
+        "selector": ".section-heading p",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".about-content p",
+        "ratio": 8.08
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "firstKeyboardFocus": "skip-link",
+    "title": "HAGER | Web Developer & Digital Experience Creator",
+    "description": true,
+    "og": true,
+    "favicon": true,
+    "headings": 1,
+    "unnamedButtons": 0,
+    "lcpMs": 444,
+    "navMs": 425,
+    "resources": 13,
+    "transferredBytes": 655299,
+    "loadedMotion": true,
+    "loadedScene": true,
+    "contrast": [
+      {
+        "selector": ".hero-title",
+        "ratio": 18.11
+      },
+      {
+        "selector": ".hero-description",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".hero-actions .primary",
+        "ratio": 5.87
+      },
+      {
+        "selector": ".section-heading p",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".about-content p",
+        "ratio": 8.08
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 768,
+    "firstKeyboardFocus": "skip-link",
+    "title": "HAGER | Web Developer & Digital Experience Creator",
+    "description": true,
+    "og": true,
+    "favicon": true,
+    "headings": 1,
+    "unnamedButtons": 0,
+    "lcpMs": 684,
+    "navMs": 453,
+    "resources": 16,
+    "transferredBytes": 854581,
+    "loadedMotion": true,
+    "loadedScene": true,
+    "contrast": [
+      {
+        "selector": ".hero-title",
+        "ratio": 18.11
+      },
+      {
+        "selector": ".hero-description",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".hero-actions .primary",
+        "ratio": 5.87
+      },
+      {
+        "selector": ".section-heading p",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".about-content p",
+        "ratio": 8.08
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "firstKeyboardFocus": "skip-link",
+    "title": "HAGER | Web Developer & Digital Experience Creator",
+    "description": true,
+    "og": true,
+    "favicon": true,
+    "headings": 1,
+    "unnamedButtons": 0,
+    "lcpMs": 596,
+    "navMs": 387,
+    "resources": 14,
+    "transferredBytes": 720685,
+    "loadedMotion": true,
+    "loadedScene": true,
+    "contrast": [
+      {
+        "selector": ".hero-title",
+        "ratio": 18.11
+      },
+      {
+        "selector": ".hero-description",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".hero-actions .primary",
+        "ratio": 5.87
+      },
+      {
+        "selector": ".section-heading p",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".about-content p",
+        "ratio": 8.08
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "firstKeyboardFocus": "skip-link",
+    "title": "HAGER | Web Developer & Digital Experience Creator",
+    "description": true,
+    "og": true,
+    "favicon": true,
+    "headings": 1,
+    "unnamedButtons": 0,
+    "lcpMs": 764,
+    "navMs": 349,
+    "resources": 14,
+    "transferredBytes": 720685,
+    "loadedMotion": true,
+    "loadedScene": true,
+    "contrast": [
+      {
+        "selector": ".hero-title",
+        "ratio": 18.11
+      },
+      {
+        "selector": ".hero-description",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".hero-actions .primary",
+        "ratio": 5.87
+      },
+      {
+        "selector": ".section-heading p",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".about-content p",
+        "ratio": 8.08
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "firstKeyboardFocus": "skip-link",
+    "title": "HAGER | Web Developer & Digital Experience Creator",
+    "description": true,
+    "og": true,
+    "favicon": true,
+    "headings": 1,
+    "unnamedButtons": 0,
+    "lcpMs": 876,
+    "navMs": 446,
+    "resources": 14,
+    "transferredBytes": 720685,
+    "loadedMotion": true,
+    "loadedScene": true,
+    "contrast": [
+      {
+        "selector": ".hero-title",
+        "ratio": 18.11
+      },
+      {
+        "selector": ".hero-description",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".hero-actions .primary",
+        "ratio": 5.87
+      },
+      {
+        "selector": ".section-heading p",
+        "ratio": 8.52
+      },
+      {
+        "selector": ".about-content p",
+        "ratio": 8.08
+      }
+    ],
+    "errors": []
+  }
+]

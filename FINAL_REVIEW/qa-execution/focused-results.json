@@ -1,0 +1,68 @@
+[
+  {
+    "test": "Disney 3D reset 390",
+    "status": "PASS",
+    "evidence": {
+      "before": "2",
+      "after": "3"
+    }
+  },
+  {
+    "test": "Disney gallery and enquiry 390",
+    "status": "PASS",
+    "evidence": "Gallery opened and closed; enquiry link contains entered values. No message sent."
+  },
+  {
+    "test": "Badeer colour visualizer 390",
+    "status": "PASS",
+    "evidence": "Selected colour and enquiry link updated."
+  },
+  {
+    "test": "Superstar local fonts 390",
+    "status": "PASS",
+    "evidence": "No failed responses or page errors."
+  },
+  {
+    "test": "CUP IT menu and cart 390",
+    "status": "PASS",
+    "evidence": "Item added, total displayed, local demo checkout completed."
+  },
+  {
+    "test": "CUP IT reservation validation 390",
+    "status": "PASS",
+    "evidence": "Required fields validated and demo reservation saved locally."
+  },
+  {
+    "test": "Disney 3D reset 1440",
+    "status": "PASS",
+    "evidence": {
+      "before": "2",
+      "after": "3"
+    }
+  },
+  {
+    "test": "Disney gallery and enquiry 1440",
+    "status": "PASS",
+    "evidence": "Gallery opened and closed; enquiry link contains entered values. No message sent."
+  },
+  {
+    "test": "Badeer colour visualizer 1440",
+    "status": "PASS",
+    "evidence": "Selected colour and enquiry link updated."
+  },
+  {
+    "test": "Superstar local fonts 1440",
+    "status": "PASS",
+    "evidence": "No failed responses or page errors."
+  },
+  {
+    "test": "CUP IT menu and cart 1440",
+    "status": "PASS",
+    "evidence": "Item added, total displayed, local demo checkout completed."
+  },
+  {
+    "test": "CUP IT reservation validation 1440",
+    "status": "PASS",
+    "evidence": "Required fields validated and demo reservation saved locally."
+  }
+]

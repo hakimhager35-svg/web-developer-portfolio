@@ -1,0 +1,114 @@
+[
+  {
+    "folder": "abu-auf-coffee",
+    "info": {
+      "contains": false,
+      "rect": {
+        "x": 14,
+        "y": 6,
+        "w": 88,
+        "h": 52.796875
+      },
+      "targetChain": [
+        {
+          "tag": "BUTTON",
+          "id": "navProducts",
+          "cls": "beanbtn nav",
+          "position": "relative",
+          "z": "12",
+          "pointer": "none"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "cls": "world",
+          "position": "absolute",
+          "z": "auto",
+          "pointer": "auto"
+        },
+        {
+          "tag": "DIV",
+          "id": "stage",
+          "cls": "stage",
+          "position": "fixed",
+          "z": "auto",
+          "pointer": "auto"
+        },
+        {
+          "tag": "BODY",
+          "id": "",
+          "cls": "s1",
+          "position": "static",
+          "z": "auto",
+          "pointer": "auto"
+        },
+        {
+          "tag": "HTML",
+          "id": "",
+          "cls": "",
+          "position": "static",
+          "z": "auto",
+          "pointer": "auto"
+        }
+      ],
+      "topChain": [
+        {
+          "tag": "svg",
+          "id": "",
+          "cls": "[object SVGAnimatedString]",
+          "position": "absolute",
+          "z": "auto",
+          "pointer": "auto"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "cls": "shotinner",
+          "position": "absolute",
+          "z": "auto",
+          "pointer": "auto"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "cls": "shot",
+          "position": "absolute",
+          "z": "2",
+          "pointer": "auto"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "cls": "world",
+          "position": "absolute",
+          "z": "auto",
+          "pointer": "auto"
+        },
+        {
+          "tag": "DIV",
+          "id": "stage",
+          "cls": "stage",
+          "position": "fixed",
+          "z": "auto",
+          "pointer": "auto"
+        },
+        {
+          "tag": "BODY",
+          "id": "",
+          "cls": "s1",
+          "position": "static",
+          "z": "auto",
+          "pointer": "auto"
+        },
+        {
+          "tag": "HTML",
+          "id": "",
+          "cls": "",
+          "position": "static",
+          "z": "auto",
+          "pointer": "auto"
+        }
+      ]
+    }
+  }
+]

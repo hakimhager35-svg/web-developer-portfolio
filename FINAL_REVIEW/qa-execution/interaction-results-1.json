@@ -1,0 +1,366 @@
+[
+  {
+    "project": "عيادة د. عاصم عبيد البيطرية",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "كلب",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 1,
+        "label": "قطة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "تعقيم كلب أو قطة",
+        "visible": true,
+        "disabled": false,
+        "status": "BLOCKED",
+        "reason": "No observable state change"
+      },
+      {
+        "i": 3,
+        "label": "جراحة وحالات إنقاذ",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "حالة صعبة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "حيوان خايف أو عصبي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "متابعة بعد الكشف",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 7,
+        "label": "اطلب تصميم موقع زي ده",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [
+      {
+        "required": 2,
+        "initial": false,
+        "valid": false,
+        "status": "FAIL"
+      }
+    ],
+    "links": [
+      {
+        "raw": "https://wa.me/201026292216",
+        "url": "https://wa.me/201026292216",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201026292216",
+        "url": "tel:+201026292216",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF.%20%D8%B9%D8%A7%D8%B5%D9%85%20%D8%B9%D8%A8%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9%20%D8%B7%D9%86%D8%B7%D8%A7",
+        "url": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF.%20%D8%B9%D8%A7%D8%B5%D9%85%20%D8%B9%D8%A8%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9%20%D8%B7%D9%86%D8%B7%D8%A7",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "سامح حسن بيوتي سالون",
+    "buttons": [
+      {
+        "i": 0,
+        "label": "اطلب الموقع ده",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [
+      {
+        "required": 2,
+        "initial": false,
+        "valid": false,
+        "status": "FAIL"
+      }
+    ],
+    "links": [
+      {
+        "raw": "#team",
+        "url": "http://127.0.0.1:56103/concept/samah/samah.html#team",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "https://wa.me/201098878797?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D8%B3%D8%A7%D9%85%D8%AD%20%D8%AD%D8%B3%D9%86%20%D8%A8%D9%8A%D9%88%D8%AA%D9%8A%20%D8%B5%D8%A7%D9%84%D9%88%D9%86%20%E2%80%94%20%D9%85%D8%B9%3A%20%D8%A3%D9%8A%20%D8%AD%D8%AF%20%D9%85%D8%AA%D8%A7%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%9F",
+        "url": "https://wa.me/201098878797?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D8%B3%D8%A7%D9%85%D8%AD%20%D8%AD%D8%B3%D9%86%20%D8%A8%D9%8A%D9%88%D8%AA%D9%8A%20%D8%B5%D8%A7%D9%84%D9%88%D9%86%20%E2%80%94%20%D9%85%D8%B9%3A%20%D8%A3%D9%8A%20%D8%AD%D8%AF%20%D9%85%D8%AA%D8%A7%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9%20%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D8%9F",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:01098878797",
+        "url": "tel:01098878797",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=Samah+Hasan+Beauty+Salon+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://www.google.com/maps/search/?api=1&query=Samah+Hasan+Beauty+Salon+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "باركاديلو للحيوانات الأليفة",
+    "buttons": [
+      {
+        "i": 1,
+        "label": "قطة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "كلب",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "طير",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "سمك",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "زواحف",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [],
+    "links": [
+      {
+        "raw": "https://wa.me/201094948063?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA",
+        "url": "https://wa.me/201094948063?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201094948063?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA%20%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A",
+        "url": "https://wa.me/201094948063?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA%20%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:+201094948063",
+        "url": "tel:+201094948063",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BarramundiFish/README.md",
+        "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BarramundiFish/README.md",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201094948063?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%82%D8%B7%D8%A9%20%D9%88%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%3A%20(%D9%84%D8%B3%D9%87%20%D8%A8%D8%AD%D8%AF%D8%AF)%20%E2%80%94%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%83%D8%A7%D9%85%D8%9F",
+        "url": "https://wa.me/201094948063?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%82%D8%B7%D8%A9%20%D9%88%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%3A%20(%D9%84%D8%B3%D9%87%20%D8%A8%D8%AD%D8%AF%D8%AF)%20%E2%80%94%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%83%D8%A7%D9%85%D8%9F",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.facebook.com/Barkadelo",
+        "url": "https://www.facebook.com/Barkadelo",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://maps.google.com/?q=Barkadelo+for+pets+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://maps.google.com/?q=Barkadelo+for+pets+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://wa.me/201094948063?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "url": "https://wa.me/201094948063?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "project": "دراي كلين سوبر ستار ٢",
+    "buttons": [
+      {
+        "i": 1,
+        "label": "غسيل وكوي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 2,
+        "label": "تنظيف جاف",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 3,
+        "label": "بقع صعبة",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 4,
+        "label": "سجاد وموكيت",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 5,
+        "label": "أحذية",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 6,
+        "label": "فساتين ومناسبات",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 7,
+        "label": "عادي",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 8,
+        "label": "مستعجل",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 9,
+        "label": "١–٣",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 10,
+        "label": "٤–٨",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      },
+      {
+        "i": 11,
+        "label": "٩ أو أكتر",
+        "visible": true,
+        "disabled": false,
+        "status": "PASS",
+        "reason": "Observable UI change"
+      }
+    ],
+    "forms": [],
+    "links": [
+      {
+        "raw": "#wash",
+        "url": "http://127.0.0.1:56103/concept/superstar/superstar.html#wash",
+        "status": "PASS",
+        "reason": "Anchor target checked"
+      },
+      {
+        "raw": "https://wa.me/201035214244?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AF%D8%B1%D8%A7%D9%8A%20%D9%83%D9%84%D9%8A%D9%86%20%D8%B3%D9%88%D8%A8%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20%D9%A2%20%E2%80%94%20%D8%A7%D9%84%D9%86%D9%88%D8%B9%3A%20%D8%BA%D8%B3%D9%8A%D9%84%20%D9%88%D9%83%D9%88%D9%8A%20%C2%B7%20%D8%A7%D9%84%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%3A%20%D8%B9%D8%A7%D8%AF%D9%8A%20%C2%B7%20%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%3A%20%D9%A4%E2%80%93%D9%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%D8%9F",
+        "url": "https://wa.me/201035214244?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AF%D8%B1%D8%A7%D9%8A%20%D9%83%D9%84%D9%8A%D9%86%20%D8%B3%D9%88%D8%A8%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20%D9%A2%20%E2%80%94%20%D8%A7%D9%84%D9%86%D9%88%D8%B9%3A%20%D8%BA%D8%B3%D9%8A%D9%84%20%D9%88%D9%83%D9%88%D9%8A%20%C2%B7%20%D8%A7%D9%84%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%3A%20%D8%B9%D8%A7%D8%AF%D9%8A%20%C2%B7%20%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%3A%20%D9%A4%E2%80%93%D9%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%D8%9F",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "tel:01035214244",
+        "url": "tel:01035214244",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      },
+      {
+        "raw": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%B1%D8%A7%D9%8A+%D9%83%D9%84%D9%8A%D9%86+Super+Star+2+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "url": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%B1%D8%A7%D9%8A+%D9%83%D9%84%D9%8A%D9%86+Super+Star+2+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9",
+        "status": "BLOCKED",
+        "reason": "External action not followed"
+      }
+    ],
+    "errors": []
+  }
+]
