@@ -94,6 +94,14 @@ footer{padding:30px 0;color:#747b89;font: .67rem "DM Mono",monospace;display:fle
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:75px;min-height:auto}.hero-visual{height:380px;grid-row:1}.hero-copy-wrap{grid-row:2}.scroll-note{display:none}.about-grid{grid-template-columns:1fr;gap:25px}.skills-grid{grid-template-columns:repeat(2,1fr)}.section{padding:75px 0}.section-head{align-items:start;flex-direction:column}.section-intro{max-width:600px}}
 @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav-inner{height:66px}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 24px;background:#0b0d13;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.nav-links.open{display:flex}.menu-btn{display:block}.hero{padding:48px 0 65px;gap:0}.hero-visual{height:310px}.core{width:165px}.core:after{font-size:4.8rem}.orbit{width:290px}.float-tag{font-size:.58rem;padding:9px 11px}.tag-a{left:0}.tag-b{right:0}.tag-c{bottom:10%;left:2%}h1{font-size:clamp(3.2rem,16vw,5rem)}.hero-copy{font-size:.92rem}.projects{grid-template-columns:1fr}.project-art{height:220px}.skills-grid{grid-template-columns:repeat(2,1fr);gap:9px}.skill{padding:17px;min-height:112px}.contact-box{align-items:flex-start;flex-direction:column}footer{flex-direction:column}.btn{padding:13px 17px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* project thumbnails (stage 2) */
+.project-art{aspect-ratio:16/9;height:auto;display:block;background:#0d1017}
+.project-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.project-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(6,8,12,.62));pointer-events:none}
+.project:hover .project-art img{transform:scale(1.035)}
+.art-label{z-index:2}
+@media(max-width:600px){.project-art{height:auto}}
 </style>
 </head>
 <body>
@@ -125,12 +133,67 @@ footer{padding:30px 0;color:#747b89;font: .67rem "DM Mono",monospace;display:fle
  <section class="section" id="work"><div class="wrap">
   <div class="section-head reveal"><div><div class="kicker" data-en="01 / SELECTED WORK" data-ar="01 / أعمال مختارة">01 / SELECTED WORK</div><h2 data-en="Made with purpose." data-ar="مشروعات صُنعت بهدف.">Made with purpose.</h2></div><p class="section-intro" data-en="A selection of real projects and concept work. Each link opens the published project or its live showcase." data-ar="مجموعة من المشروعات الفعلية والتصميمات التجريبية. كل رابط يفتح المشروع المنشور أو معرضه المباشر.">A selection of real projects and concept work. Each link opens the published project or its live showcase.</p></div>
   <div class="projects">
-   <article class="project reveal"><div class="project-art cup"><div class="art-window"><div class="art-top"><i></i><i></i><i></i></div><div class="art-lines"><b></b><b></b><b></b></div><div class="art-block"></div></div><div class="art-label">01 / COFFEE EXPERIENCE</div></div><div class="project-info"><div class="project-top"><h3>KAFA Coffee</h3><span class="project-type">Web concept</span></div><p data-en="A coffee brand website concept with a rich visual direction and a product-focused digital experience." data-ar="تصور لموقع علامة تجارية للقهوة، بهوية بصرية غنية وتجربة رقمية تركز على المنتجات.">A coffee brand website concept with a rich visual direction and a product-focused digital experience.</p><div class="tags"><span>Web Design</span><span>Front-End</span><span>Motion</span></div><a class="project-link" href="https://hakimhager35-svg.github.io/kafa-coffee/" target="_blank" rel="noopener" data-en="VIEW LIVE PROJECT ↗" data-ar="شاهدي المشروع ↗">VIEW LIVE PROJECT ↗</a></div></article>
-   <article class="project reveal"><div class="project-art"><div class="art-window"><div class="art-top"><i></i><i></i><i></i></div><div class="art-lines"><b></b><b></b><b></b></div><div class="art-block"></div></div><div class="art-label">02 / DIGITAL STORE</div></div><div class="project-info"><div class="project-top"><h3>CUP IT</h3><span class="project-type">Storefront demo</span></div><p data-en="A café storefront demo exploring a digital menu, product presentation and ordering-oriented interface." data-ar="نموذج واجهة لمتجر كافيه يستكشف القائمة الرقمية وعرض المنتجات وتجربة مهيأة للطلبات.">A café storefront demo exploring a digital menu, product presentation and ordering-oriented interface.</p><div class="tags"><span>Storefront UI</span><span>Responsive</span><span>JavaScript</span></div><a class="project-link" href="https://hakimhager35-svg.github.io/cup-it-demo/" target="_blank" rel="noopener" data-en="VIEW LIVE DEMO ↗" data-ar="شاهدي النموذج ↗">VIEW LIVE DEMO ↗</a></div></article>
-   <article class="project reveal"><div class="project-art edu"><div class="art-window"><div class="art-top"><i></i><i></i><i></i></div><div class="art-lines"><b></b><b></b><b></b></div><div class="art-block"></div></div><div class="art-label">03 / LEARNING PLATFORM</div></div><div class="project-info"><div class="project-top"><h3>EduBridge</h3><span class="project-type">EdTech project</span></div><p data-en="An educational technology project designed to make learning resources easier to discover and access." data-ar="مشروع تكنولوجيا تعليم يهدف إلى تسهيل اكتشاف الموارد التعليمية والوصول إليها.">An educational technology project designed to make learning resources easier to discover and access.</p><div class="tags"><span>EdTech</span><span>Web Development</span><span>Education</span></div><a class="project-link" href="https://hakimhager35-svg.github.io/Edubridge/" target="_blank" rel="noopener" data-en="EXPLORE EDUBRIDGE ↗" data-ar="استكشفي EduBridge ↗">EXPLORE EDUBRIDGE ↗</a></div></article>
-   <article class="project reveal"><div class="project-art concept"><div class="art-window"><div class="art-top"><i></i><i></i><i></i></div><div class="art-lines"><b></b><b></b><b></b></div><div class="art-block"></div></div><div class="art-label">04 / MULTI-BRAND SHOWCASE</div></div><div class="project-info"><div class="project-top"><h3>Concept Sites</h3><span class="project-type">Website collection</span></div><p data-en="A collection of website concepts for different business categories, demonstrating varied visual directions." data-ar="مجموعة من تصورات المواقع لأنشطة تجارية متنوعة، وتعرض اتجاهات بصرية مختلفة.">A collection of website concepts for different business categories, demonstrating varied visual directions.</p><div class="tags"><span>Business Websites</span><span>UI Design</span><span>Concepts</span></div><a class="project-link" href="https://hakimhager35-svg.github.io/concept-sites/" target="_blank" rel="noopener" data-en="EXPLORE COLLECTION ↗" data-ar="استكشفي المجموعة ↗">EXPLORE COLLECTION ↗</a></div></article>
-  </div>
- </div></section>
+   <article class="project reveal">
+    <a class="project-art" href="https://hakimhager35-svg.github.io/cup-it-demo/" target="_blank" rel="noopener" aria-label="Cup It">
+     <img src="assets/01-cup-it-home.jpg" alt="Cup It café storefront demo homepage" width="1200" height="675" loading="lazy" decoding="async">
+     <span class="art-label">01 / STOREFRONT</span>
+    </a>
+    <div class="project-info">
+     <div class="project-top"><h3>Cup It</h3><span class="project-type">Storefront demo</span></div>
+     <p data-en="A single-page site for a specialty coffee shop: a full categorized menu with prices, a cart with totals, table booking, gallery, map and WhatsApp ordering, plus a small admin panel for editing the menu. Built with HTML, Tailwind CSS and vanilla JavaScript." data-ar="كافيه محتاج يعرض منيوه وأسعاره ويستقبل طلبات من غير مكالمات. اتعمل موقع صفحة واحدة فيه منيو مقسّم أقسام بـ128 سعر بالجنيه، سلة وحساب إجمالي، حجز طاولة، جاليري، خريطة، وزر طلب على واتساب، ولوحة إدارة لتعديل المنيو. التقنيات: HTML + Tailwind CSS + JavaScript.">A single-page site for a specialty coffee shop: a full categorized menu with prices, a cart with totals, table booking, gallery, map and WhatsApp ordering, plus a small admin panel for editing the menu. Built with HTML, Tailwind CSS and vanilla JavaScript.</p>
+     <div class="tags"><span>Menu &amp; Cart</span><span>Table Booking</span><span>WhatsApp Orders</span></div>
+     <a class="project-link" href="https://hakimhager35-svg.github.io/cup-it-demo/" target="_blank" rel="noopener" data-en="VIEW LIVE PROJECT ↗" data-ar="شاهدي المشروع ↗">VIEW LIVE PROJECT ↗</a>
+    </div>
+   </article>
+   <article class="project reveal">
+    <a class="project-art" href="https://hakimhager35-svg.github.io/mac-guide/" target="_blank" rel="noopener" aria-label="Mac Guide">
+     <img src="assets/02-mac-guide.jpg" alt="Mac Guide 3D Mac catalogue homepage" width="1200" height="675" loading="lazy" decoding="async">
+     <span class="art-label">02 / 3D CATALOGUE</span>
+    </a>
+    <div class="project-info">
+     <div class="project-top"><h3>Mac Guide</h3><span class="project-type">3D catalogue</span></div>
+     <p data-en="An interactive 3D product catalogue: seven models with prices, switchable with a rotating view, plus scroll-driven sections. Built with plain HTML/CSS/JS; the 3D uses CSS transforms, no 3D library." data-ar="كتالوج منتجات محتاج يبقى تفاعلي بدل صور مسطحة. اتعمل صفحة كتالوج 3D لسبعة أجهزة بأسعار بالجنيه، تبديل الموديل بيلفّ الجهاز ويغيّر السعر، مع أقسام بتتحرك مع الـscroll. التقنيات: HTML/CSS/JS، والـ3D بـCSS transforms (preserve-3d) من غير أي مكتبة 3D.">An interactive 3D product catalogue: seven models with prices, switchable with a rotating view, plus scroll-driven sections. Built with plain HTML/CSS/JS; the 3D uses CSS transforms, no 3D library.</p>
+     <div class="tags"><span>CSS 3D</span><span>Scroll Animation</span><span>Product Catalogue</span></div>
+     <a class="project-link" href="https://hakimhager35-svg.github.io/mac-guide/" target="_blank" rel="noopener" data-en="VIEW LIVE PROJECT ↗" data-ar="شاهدي المشروع ↗">VIEW LIVE PROJECT ↗</a>
+    </div>
+   </article>
+   <article class="project reveal">
+    <a class="project-art" href="https://hakimhager35-svg.github.io/kafa-coffee/" target="_blank" rel="noopener" aria-label="KAFA Coffee">
+     <img src="assets/03-kafa.jpg" alt="KAFA coffee brand landing page" width="1200" height="675" loading="lazy" decoding="async">
+     <span class="art-label">03 / BRAND SITE</span>
+    </a>
+    <div class="project-info">
+     <div class="project-top"><h3>KAFA Coffee</h3><span class="project-type">Brand site</span></div>
+     <p data-en="A landing page for a coffee brand: Arabic RTL layout, product hero, product and story sections, scroll animations. Built with React, GSAP and AOS. Note: the background videos are stock clips sourced from Pinterest, not licensed brand assets." data-ar="صفحة هبوط لماركة قهوة: تخطيط عربي RTL، هيرو بصورة المنتج، أقسام المنتجات والقصة، وحركات عند التمرير. التقنيات: React + GSAP + AOS. ملاحظة للأمانة: فيديوهات الخلفية مصدرها Pinterest ومش مرخصة، لازم تتبدل بمواد مصورة خاصة قبل أي استخدام تجاري.">A landing page for a coffee brand: Arabic RTL layout, product hero, product and story sections, scroll animations. Built with React, GSAP and AOS. Note: the background videos are stock clips sourced from Pinterest, not licensed brand assets.</p>
+     <div class="tags"><span>RTL Arabic</span><span>GSAP</span><span>Motion</span></div>
+     <a class="project-link" href="https://hakimhager35-svg.github.io/kafa-coffee/" target="_blank" rel="noopener" data-en="VIEW LIVE PROJECT ↗" data-ar="شاهدي المشروع ↗">VIEW LIVE PROJECT ↗</a>
+    </div>
+   </article>
+   <article class="project reveal">
+    <a class="project-art" href="https://hakimhager35-svg.github.io/concept-sites/karma.html" target="_blank" rel="noopener" aria-label="Karma Car Care 77">
+     <img src="assets/04-karma.jpg" alt="Karma Car Care 77 car wash concept site" width="1200" height="675" loading="lazy" decoding="async">
+     <span class="art-label">04 / CONCEPT SITE</span>
+    </a>
+    <div class="project-info">
+     <div class="project-top"><h3>Karma Car Care 77</h3><span class="project-type">Concept site</span></div>
+     <p data-en="A car wash site: package selection that changes the wash shown on an interactive car you drag to rotate, real work photos from the business's Google Maps page, address, opening hours and rating, plus WhatsApp booking and call buttons. The business publishes no prices, so the page sends the price question to WhatsApp instead of inventing numbers. Built with HTML/CSS/JS. This is a proposed design concept, not the car wash's official site." data-ar="مغسلة عربيات محتاجة تعرض خدماتها وصور شغلها وتستقبل حجوزات من غير مكالمات. اتعمل صفحة فيها باكدجات الغسيل، عربية تفاعلية تتلف بالماوس أو بالإصبع والباكدج بيغيّر شكل الغسيل عليها مع اختيار لون العربية، صور حقيقية من شغلهم على جوجل ماب، العنوان والمواعيد والتقييم، وأزرار حجز واتصال على واتساب. الأسعار مش معلنة على صفحتهم، فالصفحة بتوجّه السؤال على واتساب بدل ما تخترع سعر. التقنيات: HTML/CSS/JS. تنبيه: دي صفحة «نموذج تصميم مقترح» مش الموقع الرسمي للمغسلة.">A car wash site: package selection that changes the wash shown on an interactive car you drag to rotate, real work photos from the business's Google Maps page, address, opening hours and rating, plus WhatsApp booking and call buttons. The business publishes no prices, so the page sends the price question to WhatsApp instead of inventing numbers. Built with HTML/CSS/JS. This is a proposed design concept, not the car wash's official site.</p>
+     <div class="tags"><span>Interactive Car</span><span>WhatsApp Booking</span><span>RTL Arabic</span></div>
+     <a class="project-link" href="https://hakimhager35-svg.github.io/concept-sites/karma.html" target="_blank" rel="noopener" data-en="VIEW LIVE PROJECT ↗" data-ar="شاهدي المشروع ↗">VIEW LIVE PROJECT ↗</a>
+    </div>
+   </article>
+   <article class="project reveal">
+    <a class="project-art" href="https://hakimhager35-svg.github.io/Edubridge/" target="_blank" rel="noopener" aria-label="EduBridge">
+     <img src="assets/05-edubridge.jpg" alt="EduBridge bilingual learning platform homepage" width="1200" height="675" loading="lazy" decoding="async">
+     <span class="art-label">05 / LEARNING PLATFORM</span>
+    </a>
+    <div class="project-info">
+     <div class="project-top"><h3>EduBridge</h3><span class="project-type">Learning platform</span></div>
+     <p data-en="A bilingual learning platform: 130 topics, each with a summary, glossary and an interactive 3D model, a filterable library, a guided mentor view, progress tracking and three age stages. Built with HTML/CSS/JS, three.js for the models and local storage for progress." data-ar="منصة تعليمية محتاجة مكتبة محتوى كبيرة بلغتين وتجربة موجّهة للطالب. اتعمل تطبيق صفحة واحدة عربي/إنجليزي فيه 130 موضوع، كل موضوع ملخص ومصطلحات ونموذج تفاعلي، مكتبة بفلترة بالمادة، مرشد موجّه، صفحة تقدم، و3 مراحل سنية (طفل/مرافق/جامعي). التقنيات: HTML/CSS/JS + three.js للنماذج + تخزين محلي للتقدم.">A bilingual learning platform: 130 topics, each with a summary, glossary and an interactive 3D model, a filterable library, a guided mentor view, progress tracking and three age stages. Built with HTML/CSS/JS, three.js for the models and local storage for progress.</p>
+     <div class="tags"><span>Bilingual AR/EN</span><span>130 Topics</span><span>three.js</span></div>
+     <a class="project-link" href="https://hakimhager35-svg.github.io/Edubridge/" target="_blank" rel="noopener" data-en="VIEW LIVE PROJECT ↗" data-ar="شاهدي المشروع ↗">VIEW LIVE PROJECT ↗</a>
+    </div>
+   </article>
+  </div></div></section>
 
  <section class="section" id="skills"><div class="wrap"><div class="section-head reveal"><div><div class="kicker" data-en="02 / TOOLKIT" data-ar="02 / الأدوات">02 / TOOLKIT</div><h2 data-en="Tools I work with." data-ar="تقنيات أعمل بها.">Tools I work with.</h2></div><p class="section-intro" data-en="A practical toolkit for building and presenting web experiences. Specific tools vary by project." data-ar="مجموعة أدوات عملية لبناء تجارب الويب وعرضها. تختلف الأدوات المستخدمة حسب طبيعة كل مشروع.">A practical toolkit for building and presenting web experiences. Specific tools vary by project.</p></div>
   <div class="skills-grid">
