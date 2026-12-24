@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#182342"/><stop offset=".55" stop-color="#465f9c"/><stop offset="1" stop-color="#25224e"/></linearGradient>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#f5f4ff"/><stop offset="1" stop-color="#c6d8fa"/></linearGradient>
+    <linearGradient id="graph" x2="0" y2="1"><stop stop-color="#739af8" stop-opacity=".6"/><stop offset="1" stop-color="#739af8" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" stroke="#c9d8ff" stroke-opacity=".13"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v360H0z"/><path fill="url(#grid)" d="M0 0h640v360H0z"/>
+  <circle cx="335" cy="174" r="143" stroke="#adbcff" stroke-opacity=".3"/><circle cx="335" cy="174" r="120" stroke="#adbcff" stroke-opacity=".16"/>
+  <g transform="translate(133 52) rotate(-5 185 120)">
+    <rect x="5" y="9" width="371" height="244" rx="15" fill="#151b3a" opacity=".6"/>
+    <rect width="371" height="244" rx="15" fill="url(#panel)" stroke="#d9e0ff" stroke-width="2"/>
+    <path d="M0 15A15 15 0 0 1 15 0h59v244H15a15 15 0 0 1-15-15z" fill="#303f75"/>
+    <path d="m16 24 12-7 12 7-12 7zM21 28v6l7 4 7-4v-6" stroke="#b9ccff" stroke-width="2"/>
+    <g stroke="#a7b9ed" stroke-width="3" stroke-linecap="round"><path d="M17 64h37M17 83h30M17 102h35M17 121h24"/></g>
+    <text x="91" y="29" fill="#263867" font-family="Arial,sans-serif" font-size="17" font-weight="bold">EduBridge</text>
+    <path d="M92 40h97" stroke="#8597bb" stroke-width="3" stroke-linecap="round"/>
+    <rect x="91" y="54" width="258" height="105" rx="9" fill="#fff" fill-opacity=".75"/>
+    <path d="M105 140h230M105 116h230M105 92h230" stroke="#b8c9eb" stroke-opacity=".7"/>
+    <path d="m105 137 34-20 28 8 36-29 29 12 35-28 28 11 40-24v76H105z" fill="url(#graph)"/>
+    <path d="m105 137 34-20 28 8 36-29 29 12 35-28 28 11 40-24" stroke="#547ee2" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="#fff" stroke="#547ee2" stroke-width="2"><circle cx="139" cy="117" r="3"/><circle cx="203" cy="96" r="3"/><circle cx="267" cy="80" r="3"/><circle cx="335" cy="67" r="3"/></g>
+    <g fill="#f6f8ff"><rect x="91" y="172" width="78" height="51" rx="7"/><rect x="180" y="172" width="78" height="51" rx="7"/><rect x="270" y="172" width="78" height="51" rx="7"/></g>
+    <g fill="#8eaae9"><rect x="100" y="182" width="18" height="18" rx="4"/><rect x="189" y="182" width="18" height="18" rx="4"/><rect x="279" y="182" width="18" height="18" rx="4"/></g>
+    <path d="M124 188h33m-33 8h22m67-8h33m-33 8h22m67-8h33m-33 8h22" stroke="#8499c1" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(472 218) rotate(12)"><path d="M0 0 44-8l18 12-44 9z" fill="#c6c7ff"/><path d="m18 13 44-9v12l-44 9z" fill="#7468bd"/><path d="M0 0 18 13v12L0 12z" fill="#514991"/></g>
+  <text x="24" y="32" fill="#d9e5ff" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">EDUBRIDGE / LEARNING</text>
+</svg>
