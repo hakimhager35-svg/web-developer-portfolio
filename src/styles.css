@@ -278,3 +278,9 @@ html[dir="rtl"] .hero-name { direction: ltr; text-align: right; }
 .case-study summary { cursor: pointer; color: var(--text); font-weight: 700; }
 .case-study p { margin-top: 10px; }
 .case-study a { color: var(--soft); font-weight: 700; }
+
+.portfolio-context { border-block-start: 1px solid var(--border); }
+.portfolio-context .step a { display: inline-block; margin-block-start: 14px; color: var(--soft); font-weight: 700; }
+@media (max-width: 760px) {
+  .portfolio-context .steps { grid-template-columns: 1fr; }
+}

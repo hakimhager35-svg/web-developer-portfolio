@@ -1,0 +1,797 @@
+[
+  {
+    "name": "معرض النجار للأثاث والمطابخ",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "najjar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "najjar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "najjar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "najjar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "najjar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "najjar",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "عيادة د. عاصم عبيد البيطرية",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "aseem",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "aseem",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "aseem",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "aseem",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "aseem",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "aseem",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "عيادة الشعراء البيطرية",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "sharaa",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "sharaa",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "sharaa",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "sharaa",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "sharaa",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "sharaa",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "قاعة إليا للأفراح",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "elia",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "elia",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "elia",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "elia",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "elia",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "elia",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "قاعة ريفيرا للمناسبات",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "riviera",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "riviera",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "riviera",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "riviera",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "riviera",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "riviera",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "سامح حسن بيوتي سالون",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "samah",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "samah",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "samah",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "samah",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "samah",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "samah",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "Rosale Flowers",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "rosale",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "rosale",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "rosale",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "rosale",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "rosale",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "rosale",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "بصريات ايما",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "eyama",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "eyama",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "eyama",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "eyama",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "eyama",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "eyama",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "بدير للستائر والأنتيكات",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "badeer",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "badeer",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "badeer",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "badeer",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "badeer",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "badeer",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "باركاديلو للحيوانات الأليفة",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "barkadelo",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "barkadelo",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "barkadelo",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "barkadelo",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "barkadelo",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "barkadelo",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "ديزني لاند — حضانة أطفال",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "disney",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "disney",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "disney",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "disney",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "disney",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "disney",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "كارما كار كير ٧٧",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "karma",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "karma",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "karma",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "karma",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "karma",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "karma",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "My Bike Shop",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "mybike",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "mybike",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "mybike",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "mybike",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "mybike",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "mybike",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "دراي كلين سوبر ستار ٢",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "superstar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "superstar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "superstar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "superstar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "superstar",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "superstar",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "M&S Gift Gallery — هدايا وشنط",
+    "checks": [
+      {
+        "width": 360,
+        "scroll": 360,
+        "heading": true,
+        "studio": "msgift",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "scroll": 390,
+        "heading": true,
+        "studio": "msgift",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 768,
+        "scroll": 768,
+        "heading": true,
+        "studio": "msgift",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "scroll": 1024,
+        "heading": true,
+        "studio": "msgift",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "scroll": 1440,
+        "heading": true,
+        "studio": "msgift",
+        "status": 200,
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "scroll": 1920,
+        "heading": true,
+        "studio": "msgift",
+        "status": 200,
+        "errors": []
+      }
+    ]
+  }
+]

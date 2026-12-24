@@ -1,0 +1,408 @@
+From 54b44a1545c05b393444ee346fbf488c5a124497 Mon Sep 17 00:00:00 2001
+From: Codex <codex@localhost>
+Date: Thu, 24 Dec 2026 19:30:34 +0200
+Subject: [PATCH] Draft individual concept editorial layouts
+
+---
+ aseem.html               |  3 +-
+ badeer/badeer.html       |  3 +-
+ barkadelo/barkadelo.html |  3 +-
+ disney/disney.html       |  3 +-
+ elia.html                |  3 +-
+ eyama/eyama.html         |  3 +-
+ karma/karma.html         |  3 +-
+ msgift/msgift.html       |  3 +-
+ mybike/mybike.html       |  3 +-
+ najjar.html              |  3 +-
+ riviera.html             |  3 +-
+ rosale/rosale.html       |  3 +-
+ samah/samah.html         |  3 +-
+ sharaa.html              |  3 +-
+ studio-v2.css            | 89 ++++++++++++++++++++++++++++++++++++++++
+ superstar/superstar.html |  3 +-
+ 16 files changed, 119 insertions(+), 15 deletions(-)
+ create mode 100644 studio-v2.css
+
+diff --git a/aseem.html b/aseem.html
+index 35116b4..ad19702 100644
+--- a/aseem.html
++++ b/aseem.html
+@@ -1,5 +1,5 @@
+ <!DOCTYPE html>
+-<html lang="ar" dir="rtl">
++<html data-studio="aseem" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+@@ -138,6 +138,7 @@
+   .pets.sel-dog .pet[data-k="CAT"] img,.pets.sel-cat .pet[data-k="DOG"] img{filter:grayscale(.55) brightness(.94);transform:scale(.97)}
+   .pets .species{top:10px;inset-inline-end:auto;inset-inline-start:50%;transform:translateX(50%)}
+ </style>
++<link rel="stylesheet" href="./studio-v2.css">
+ </head>
+ <body>
+ <div class="proposal-strip" style="background:#f5b83d;color:#2a1d05;font-size:13.5px;line-height:1.55;padding:9px 14px;text-align:center;border-bottom:1px solid rgba(0,0,0,.14);font-weight:600;position:relative;z-index:80">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · <span style="font-weight:400">الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</span></div>
+diff --git a/badeer/badeer.html b/badeer/badeer.html
+index 9a405fe..9a6c675 100644
+--- a/badeer/badeer.html
++++ b/badeer/badeer.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="badeer" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -92,6 +92,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8E8492;font-s
+ @media(prefers-reduced-motion:reduce){.ci.active{display:none}}
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ <div class="ci" id="ci">
+diff --git a/barkadelo/barkadelo.html b/barkadelo/barkadelo.html
+index bdbda9e..fca5558 100644
+--- a/barkadelo/barkadelo.html
++++ b/barkadelo/barkadelo.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="barkadelo" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -106,6 +106,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8B8172;font-s
+ .aq .badge{pointer-events:none}
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+diff --git a/disney/disney.html b/disney/disney.html
+index 66e50c5..0177120 100644
+--- a/disney/disney.html
++++ b/disney/disney.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="disney" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -100,6 +100,7 @@ body .ux-top{inset-inline-start:auto;inset-inline-end:14px}
+ @media(max-width:860px){.day .model-view{height:275px}}
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+diff --git a/elia.html b/elia.html
+index d830f3c..c9b5676 100644
+--- a/elia.html
++++ b/elia.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="elia" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -83,6 +83,7 @@ input[type=range]{width:100%;accent-color:var(--sage)}
+ footer{border-top:1px solid var(--line);margin-top:24px;padding:20px 0 34px;text-align:center;font-size:12.5px;color:#7A8A80}
+ .fab{position:fixed;inset-inline-end:14px;bottom:14px;z-index:50;background:#25D366;color:#fff;border-radius:999px;padding:12px 17px;font-weight:800;font-size:14px;box-shadow:0 12px 24px -12px #16241D;display:flex;gap:8px;align-items:center}
+ </style>
++<link rel="stylesheet" href="./studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+diff --git a/eyama/eyama.html b/eyama/eyama.html
+index 0b49dc1..97c320a 100644
+--- a/eyama/eyama.html
++++ b/eyama/eyama.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="eyama" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -217,6 +217,7 @@ body .ux-top{inset-inline-start:auto;inset-inline-end:14px;bottom:65px}
+ @media(prefers-reduced-motion:reduce){.slide,.ht,.btn,.chip{transition:none!important}}
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ 
+diff --git a/karma/karma.html b/karma/karma.html
+index eea53e0..c11e5ab 100644
+--- a/karma/karma.html
++++ b/karma/karma.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="karma" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -153,6 +153,7 @@ footer{border-top:1px solid var(--line);margin-top:52px;padding:28px 0 44px;colo
+ @media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح من إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+diff --git a/msgift/msgift.html b/msgift/msgift.html
+index 1d0cb14..c9ab607 100644
+--- a/msgift/msgift.html
++++ b/msgift/msgift.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="msgift" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -85,6 +85,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8B7D6F;font-s
+ .wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:var(--wine);color:#FBF1E3;font-weight:800;padding:11px 16px;border-radius:8px;box-shadow:0 10px 24px rgba(60,20,25,.28);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+diff --git a/mybike/mybike.html b/mybike/mybike.html
+index 460861d..f5e1e61 100644
+--- a/mybike/mybike.html
++++ b/mybike/mybike.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="mybike" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -104,6 +104,7 @@ body .ux-reveal{opacity:1;transform:none} body .ux-top{inset-inline-start:auto;i
+ .model-credit{margin:7px 0 0;font-size:12px;line-height:1.7}
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+diff --git a/najjar.html b/najjar.html
+index 569407d..67cbadc 100644
+--- a/najjar.html
++++ b/najjar.html
+@@ -1,5 +1,5 @@
+ <!DOCTYPE html>
+-<html lang="ar" dir="rtl">
++<html data-studio="najjar" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+@@ -286,6 +286,7 @@
+   #lb .x{position:absolute;top:14px;inset-inline-end:18px;font-size:1.6rem;color:var(--cream);background:none;border:0;cursor:pointer}
+   .note{border:1px solid rgba(201,137,74,.35);background:rgba(201,137,74,.07);border-radius:14px;padding:12px 15px;font-size:.85rem;color:var(--cream-dim);margin-top:18px}
+ </style>
++<link rel="stylesheet" href="./studio-v2.css">
+ </head>
+ <body>
+ <div class="proposal-strip" style="background:#f5b83d;color:#2a1d05;font-size:13.5px;line-height:1.55;padding:9px 14px;text-align:center;border-bottom:1px solid rgba(0,0,0,.14);font-weight:600;position:relative;z-index:80">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · <span style="font-weight:400">الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</span></div>
+diff --git a/riviera.html b/riviera.html
+index a9f840d..e1abb4e 100644
+--- a/riviera.html
++++ b/riviera.html
+@@ -1,5 +1,5 @@
+ <!DOCTYPE html>
+-<html lang="ar" dir="rtl">
++<html data-studio="riviera" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+@@ -143,6 +143,7 @@ footer .fnote{font-size:13.5px;color:rgba(239,223,194,.55);line-height:1.7}
+ .pcap{font-size:11.5px;color:rgba(239,223,194,.66);margin-top:9px;line-height:1.7}
+ 
+ </style>
++<link rel="stylesheet" href="./studio-v2.css">
+ </head>
+ <body>
+ <div class="proposal-strip" style="background:#f5b83d;color:#2a1d05;font-size:13.5px;line-height:1.55;padding:9px 14px;text-align:center;border-bottom:1px solid rgba(0,0,0,.14);font-weight:600;position:relative;z-index:80">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · <span style="font-weight:400">الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</span></div>
+diff --git a/rosale/rosale.html b/rosale/rosale.html
+index 9773bdf..0e75c39 100644
+--- a/rosale/rosale.html
++++ b/rosale/rosale.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl" data-fl="coral">
++<html data-studio="rosale" lang="ar" dir="rtl" data-fl="coral">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -278,6 +278,7 @@ footer .fine{font-size:10.5px;margin-top:8px;line-height:1.9;opacity:.85}
+ }
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ 
+diff --git a/samah/samah.html b/samah/samah.html
+index eb54ab8..62f3480 100644
+--- a/samah/samah.html
++++ b/samah/samah.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="samah" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -82,6 +82,7 @@ footer{border-top:1px solid var(--line);margin-top:24px;padding:20px 0 32px;text
+ 
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+diff --git a/sharaa.html b/sharaa.html
+index 92fd021..9e759eb 100644
+--- a/sharaa.html
++++ b/sharaa.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="sharaa" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -82,6 +82,7 @@ h2{font-size:21px;font-weight:800;margin:34px 0 4px}
+ footer{border-top:1px solid var(--line);margin-top:26px;padding:20px 0 30px;font-size:12.5px;color:#5A7C7A;text-align:center}
+ .fab{position:fixed;inset-inline-end:14px;bottom:14px;z-index:50;background:#25D366;color:#fff;border-radius:999px;padding:12px 17px;font-weight:800;font-size:14px;box-shadow:0 12px 24px -12px #0A5B5A;display:flex;gap:8px;align-items:center}
+ </style>
++<link rel="stylesheet" href="./studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+diff --git a/studio-v2.css b/studio-v2.css
+new file mode 100644
+index 0000000..6e5a870
+--- /dev/null
++++ b/studio-v2.css
+@@ -0,0 +1,89 @@
++/* Individual editorial layouts for the published concept pages. */
++@media(min-width:901px){
++html[data-studio="najjar"] .hero-grid{gap:clamp(28px,5vw,78px)}
++html[data-studio="najjar"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.18}
++html[data-studio="najjar"] .hero .hero-visual{border-radius:4px}
++}
++@media(min-width:901px){
++html[data-studio="aseem"] .hero-grid{gap:clamp(24px,4vw,64px)}
++html[data-studio="aseem"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.35}
++html[data-studio="aseem"] .hero .pcard{border-radius:24px}
++}
++@media(min-width:901px){
++html[data-studio="sharaa"] .hero{max-width:1120px;margin-inline:auto}
++html[data-studio="sharaa"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.3;max-width:950px}
++html[data-studio="sharaa"] .hero .hgrid{gap:24px}
++}
++@media(min-width:901px){
++html[data-studio="elia"] .hero{border-radius:0 0 42px 42px}
++html[data-studio="elia"] .hero img{height:clamp(460px,48vw,760px)}
++html[data-studio="elia"] .hero .in{max-width:1100px;margin-inline:auto;padding-inline:clamp(24px,5vw,80px)}
++html[data-studio="elia"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.2}
++}
++@media(min-width:901px){
++html[data-studio="riviera"] .hero{padding-block:clamp(28px,5vw,80px)}
++html[data-studio="riviera"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.22}
++html[data-studio="riviera"] .hero p.lead{max-width:62ch}
++html[data-studio="riviera"] .hero .kicker{margin-bottom:20px}
++}
++@media(min-width:901px){
++html[data-studio="samah"] .hero{grid-template-columns:.88fr 1.12fr;gap:clamp(24px,4vw,64px);padding-block:44px 28px}
++html[data-studio="samah"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.28}
++html[data-studio="samah"] .hero .ph{border-radius:45% 45% 20px 20px}
++html[data-studio="samah"] .hero .ph img{height:clamp(390px,40vw,620px)}
++}
++@media(min-width:901px){
++html[data-studio="rosale"] .hero .wrap{grid-template-columns:1.12fr .88fr;gap:clamp(26px,5vw,76px)}
++html[data-studio="rosale"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.2}
++html[data-studio="rosale"] .hero{padding-block:42px 24px}
++}
++@media(min-width:901px){
++html[data-studio="eyama"] .hero{min-height:88svh}
++html[data-studio="eyama"] .hero-in{max-width:1240px;padding-inline:clamp(24px,5vw,80px)}
++html[data-studio="eyama"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.14}
++html[data-studio="eyama"] .hero-foot{border-top:1px solid #c6a46666;padding-top:20px}
++}
++@media(min-width:901px){
++html[data-studio="badeer"] .hero{grid-template-columns:.82fr 1.18fr;gap:clamp(28px,5vw,80px);padding-block:42px 22px}
++html[data-studio="badeer"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.35}
++html[data-studio="badeer"] .heroimg{border-radius:100px 14px 14px 14px}
++html[data-studio="badeer"] .heroimg img{height:clamp(380px,38vw,600px)}
++}
++@media(min-width:901px){
++html[data-studio="barkadelo"] .hero{grid-template-columns:1.12fr .88fr;gap:clamp(24px,4vw,60px);padding-block:38px 20px}
++html[data-studio="barkadelo"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.28}
++html[data-studio="barkadelo"] .heroimg{border-radius:28px 80px 28px 28px}
++html[data-studio="barkadelo"] .heroimg img{height:clamp(360px,38vw,580px)}
++}
++@media(min-width:901px){
++html[data-studio="disney"] .hero{grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,68px);padding-block:40px 20px}
++html[data-studio="disney"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.32}
++html[data-studio="disney"] .heroimg{border-radius:70px 28px 70px 28px}
++html[data-studio="disney"] .heroimg img{height:clamp(360px,37vw,560px)}
++}
++@media(min-width:901px){
++html[data-studio="karma"] .hero{padding-block:clamp(30px,4vw,70px) 0}
++html[data-studio="karma"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.22}
++html[data-studio="karma"] .hero .lead{max-width:58ch}
++html[data-studio="karma"] .hero video{border-radius:24px}
++}
++@media(min-width:901px){
++html[data-studio="mybike"] .hero{grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,76px);padding-block:40px 20px}
++html[data-studio="mybike"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.25}
++html[data-studio="mybike"] .heroimg{border-radius:6px 36px 6px 36px}
++html[data-studio="mybike"] .heroimg img{height:clamp(360px,37vw,580px)}
++}
++@media(min-width:901px){
++html[data-studio="superstar"] .hero{grid-template-columns:1.14fr .86fr;gap:clamp(24px,4vw,60px);padding-block:40px 18px}
++html[data-studio="superstar"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.3}
++html[data-studio="superstar"] .hero .ph{border-radius:10px 54px 10px 10px}
++html[data-studio="superstar"] .hero .ph img{height:clamp(360px,38vw,580px)}
++}
++@media(min-width:901px){
++html[data-studio="msgift"] .hero{grid-template-columns:.85fr 1.15fr;gap:clamp(26px,5vw,72px);padding-block:42px 20px}
++html[data-studio="msgift"] .hero h1{font-size:clamp(2.3rem,4.2vw,4.2rem);line-height:1.28}
++html[data-studio="msgift"] .heroimg{border-radius:8px;box-shadow:0 24px 55px -28px #6a354c88}
++html[data-studio="msgift"] .heroimg img{height:clamp(360px,38vw,580px)}
++}
++html[data-studio] a:focus-visible,html[data-studio] button:focus-visible{outline:2px solid currentColor;outline-offset:4px}
++
+diff --git a/superstar/superstar.html b/superstar/superstar.html
+index 47fc9f8..9d08c76 100644
+--- a/superstar/superstar.html
++++ b/superstar/superstar.html
+@@ -1,5 +1,5 @@
+ <!doctype html>
+-<html lang="ar" dir="rtl">
++<html data-studio="superstar" lang="ar" dir="rtl">
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+@@ -76,6 +76,7 @@ footer{border-top:1px solid var(--line);margin-top:24px;padding:20px 0 32px;text
+ .fab{position:fixed;inset-inline-end:14px;bottom:14px;z-index:50;background:#25D366;color:#fff;border-radius:999px;padding:12px 17px;font-weight:800;font-size:14px;box-shadow:0 12px 24px -12px #000;display:flex;gap:8px;align-items:center}
+ </style>
+ <link rel="stylesheet" href="premium-motion.css">
++<link rel="stylesheet" href="../studio-v2.css">
+ </head>
+ <body>
+ <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+-- 
+2.56.0.windows.4
+

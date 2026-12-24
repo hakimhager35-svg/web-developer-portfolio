@@ -1,0 +1,48 @@
+From 4f26ab6c35c0f2fd47d754ef44f36ae7c11cb299 Mon Sep 17 00:00:00 2001
+From: Codex <codex@localhost>
+Date: Thu, 24 Dec 2026 19:30:35 +0200
+Subject: [PATCH] Improve CUP IT responsive header
+
+---
+ index.html              |  1 +
+ portfolio-v2-layout.css | 16 ++++++++++++++++
+ 2 files changed, 17 insertions(+)
+ create mode 100644 portfolio-v2-layout.css
+
+diff --git a/index.html b/index.html
+index ab975fb..ca288a2 100644
+--- a/index.html
++++ b/index.html
+@@ -150,6 +150,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+     }
+     [hidden] { display: none !important; }
+   </style>
++<link rel="stylesheet" href="./portfolio-v2-layout.css">
+ </head>
+ <body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-brand-teal selection:text-light-on-primary">
+ <div id="demoBanner" class="w-full bg-amber-100 text-amber-900 text-center font-label text-label-sm px-gutter-md py-gutter-xs border-b border-amber-300">
+diff --git a/portfolio-v2-layout.css b/portfolio-v2-layout.css
+new file mode 100644
+index 0000000..fbce0f5
+--- /dev/null
++++ b/portfolio-v2-layout.css
+@@ -0,0 +1,16 @@
++/* Compact the storefront header at narrow widths. */
++@media (max-width: 900px) {
++  nav.sticky > div { flex-wrap: wrap; }
++  nav.sticky > div > div:has(> a[href="#menu"]) {
++    order: 3;
++    width: 100%;
++    justify-content: center;
++    gap: 20px;
++  }
++}
++@media (max-width: 430px) {
++  nav.sticky > div { column-gap: 8px; padding-inline: 12px; }
++  nav.sticky button { padding-inline: 9px; }
++  nav.sticky > div > a { gap: 6px; }
++}
++
+-- 
+2.56.0.windows.4
+

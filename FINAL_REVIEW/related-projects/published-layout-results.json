@@ -1,0 +1,2108 @@
+[
+  {
+    "name": "EduBridge — جسر التعلّم",
+    "description": "منصة تعليم عربية وإنجليزية: ١٣٠ موضوعًا بشرح تفاعلي، ومرشد موجّه يجاوب من مكتبة الدروس.",
+    "url": "https://hakimhager35-svg.github.io/edubridge-agentic/",
+    "id": 0,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "00.jpg"
+  },
+  {
+    "name": "KAFA — قهوة بطابع مختلف",
+    "description": "علامة قهوة عربية: أصناف البن وعبواتها، رحلة القهوة، وسلة طلبات — بتصميم عربي دافئ.",
+    "url": "https://hakimhager35-svg.github.io/kafa-coffee/",
+    "id": 1,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "KAFA | قهوة بطابع مختلف",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "كل حكاية\nلها مذاق."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "KAFA | قهوة بطابع مختلف",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "كل حكاية\nلها مذاق."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "KAFA | قهوة بطابع مختلف",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "كل حكاية\nلها مذاق."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "KAFA | قهوة بطابع مختلف",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "كل حكاية\nلها مذاق."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "KAFA | قهوة بطابع مختلف",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "كل حكاية\nلها مذاق."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "KAFA | قهوة بطابع مختلف",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "كل حكاية\nلها مذاق."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "01.jpg"
+  },
+  {
+    "name": "CUP IT — كوفي شوب",
+    "description": "منيو رقمي لمقهى في طنطا: الأصناف، سلة الطلبات، وحجز طاولة.",
+    "url": "https://hakimhager35-svg.github.io/cup-it-demo/",
+    "id": 2,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "CUP IT — WHO CARES COFFEE | Tanta",
+        "scrollWidth": 366,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "CUP IT\nYour Fav Spot for Specialty Coffee"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "CUP IT — WHO CARES COFFEE | Tanta",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "CUP IT\nYour Fav Spot for Specialty Coffee"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "CUP IT — WHO CARES COFFEE | Tanta",
+        "scrollWidth": 793,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "CUP IT\nYour Fav Spot for Specialty Coffee"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "CUP IT — WHO CARES COFFEE | Tanta",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "CUP IT\nYour Fav Spot for Specialty Coffee"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "CUP IT — WHO CARES COFFEE | Tanta",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "CUP IT\nYour Fav Spot for Specialty Coffee"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "CUP IT — WHO CARES COFFEE | Tanta",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "CUP IT\nYour Fav Spot for Specialty Coffee"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "02.jpg"
+  },
+  {
+    "name": "Mac / Guide",
+    "description": "كتالوج ثلاثي الأبعاد لكل أجهزة Mac: الأسعار في مصر وأماكن الشراء.",
+    "url": "https://hakimhager35-svg.github.io/mac-guide/",
+    "id": 3,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "Mac / Guide | The MacBook catalogue",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "The newest Mac."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "Mac / Guide | The MacBook catalogue",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "The newest Mac."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "Mac / Guide | The MacBook catalogue",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "The newest Mac."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "Mac / Guide | The MacBook catalogue",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "The newest Mac."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "Mac / Guide | The MacBook catalogue",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "The newest Mac."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "error": "TimeoutError: page.screenshot: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n",
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "Mac / Guide | The MacBook catalogue",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "The newest Mac."
+        ],
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "أبو عوف — من الحبة للفنجان",
+    "description": "كتالوج قهوة تركي بـ١١ نوعًا: تختار الحبة وتشوف المنتج ومكوناته، من الأول لآخر كوب.",
+    "url": "https://hakimhager35-svg.github.io/abu-auf-coffee/",
+    "id": 4,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "قهوة أبو عوف",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "قهوة أبو عوف",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "قهوة أبو عوف",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "قهوة أبو عوف",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "قهوة أبو عوف",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "error": "Error: page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n",
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "قهوة أبو عوف",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [],
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "ميزان — تحليل المحتوى",
+    "description": "أداة بتحلّل أي بوست عربي وتطلع نسبة المعلومة والعاطفة في ميزان، بموديل شغّال في المتصفح.",
+    "url": "https://hakimhager35-svg.github.io/mizan-post/",
+    "id": 5,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "Content Analysis",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "Content Analysis"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "Content Analysis",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "Content Analysis"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "Content Analysis",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "Content Analysis"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "Content Analysis",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "Content Analysis"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "Content Analysis",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "Content Analysis"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "Content Analysis",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "Content Analysis"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "05.jpg"
+  },
+  {
+    "name": "MacBook Pro — After Dark",
+    "description": "تصوّر تصميمي لجهاز MacBook Pro بإضاءة ليلية: صفحة تفاعلية بتلف حوالين الجهاز.",
+    "url": "https://hakimhager35-svg.github.io/macbook-after-dark/",
+    "id": 6,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "MacBook Pro Concept | After Dark",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "After Dark."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "MacBook Pro Concept | After Dark",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "After Dark."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "MacBook Pro Concept | After Dark",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "After Dark."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "MacBook Pro Concept | After Dark",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "After Dark."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "MacBook Pro Concept | After Dark",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "After Dark."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "MacBook Pro Concept | After Dark",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "After Dark."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "06.jpg"
+  },
+  {
+    "name": "مصنّف الأشياء الذكية",
+    "description": "كاميرا المتصفح بتفرّق بين كوب وموبايل وكتاب، وبتقول نسبة الثقة — موديل شغّال جوه الصفحة.",
+    "url": "https://hakimhager35-svg.github.io/smart-object-classifier/",
+    "id": 7,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "مصنّف الأشياء الذكية — كوب / موبايل / كتاب",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "مصنّف الأشياء الذكية"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "مصنّف الأشياء الذكية — كوب / موبايل / كتاب",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "مصنّف الأشياء الذكية"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "مصنّف الأشياء الذكية — كوب / موبايل / كتاب",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "مصنّف الأشياء الذكية"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "مصنّف الأشياء الذكية — كوب / موبايل / كتاب",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "مصنّف الأشياء الذكية"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "مصنّف الأشياء الذكية — كوب / موبايل / كتاب",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "مصنّف الأشياء الذكية"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "مصنّف الأشياء الذكية — كوب / موبايل / كتاب",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "مصنّف الأشياء الذكية"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "07.jpg"
+  },
+  {
+    "name": "كشف معدات السلامة",
+    "description": "موديل YOLOv8n بيميّز الخوذة والسترة في صور المصانع ويعدّ كل فئة، وكل الكشف بيتم جوه المتصفح من غير سيرفر.",
+    "url": "https://hakimhager35-svg.github.io/smart-factory-safety/",
+    "id": 8,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "Smart Factory Safety AI — كشف معدات السلامة",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "كشف معدات السلامة في المصانع"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "Smart Factory Safety AI — كشف معدات السلامة",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "كشف معدات السلامة في المصانع"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "Smart Factory Safety AI — كشف معدات السلامة",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "كشف معدات السلامة في المصانع"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "Smart Factory Safety AI — كشف معدات السلامة",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "كشف معدات السلامة في المصانع"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "Smart Factory Safety AI — كشف معدات السلامة",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "كشف معدات السلامة في المصانع"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "Smart Factory Safety AI — كشف معدات السلامة",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "كشف معدات السلامة في المصانع"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "08.jpg"
+  },
+  {
+    "name": "معرض النجار للأثاث والمطابخ",
+    "description": "مطابخ بالمقاس وغرف نوم في دمياط الجديدة، بأسعار معلنة وطلب عرض سعر.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/najjar.html",
+    "id": 9,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "معرض النجار للأثاث والمطابخ — دمياط الجديدة",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "مطبخك بيتفصّل\nعلى مقاس بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "معرض النجار للأثاث والمطابخ — دمياط الجديدة",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "مطبخك بيتفصّل\nعلى مقاس بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "معرض النجار للأثاث والمطابخ — دمياط الجديدة",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "مطبخك بيتفصّل\nعلى مقاس بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "معرض النجار للأثاث والمطابخ — دمياط الجديدة",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "مطبخك بيتفصّل\nعلى مقاس بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "معرض النجار للأثاث والمطابخ — دمياط الجديدة",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "مطبخك بيتفصّل\nعلى مقاس بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "معرض النجار للأثاث والمطابخ — دمياط الجديدة",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "مطبخك بيتفصّل\nعلى مقاس بيتك"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "09.jpg"
+  },
+  {
+    "name": "عيادة د. عاصم عبيد البيطرية",
+    "description": "عيادة بيطرية في طنطا: جراحة وتعقيم، وحجز الكشف على واتساب.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/aseem.html",
+    "id": 10,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "عيادة د. عاصم عبيد البيطرية — طنطا",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "جراحة، تعقيم،\nوحالات الناس بتسافر لها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "عيادة د. عاصم عبيد البيطرية — طنطا",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "جراحة، تعقيم،\nوحالات الناس بتسافر لها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "عيادة د. عاصم عبيد البيطرية — طنطا",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "جراحة، تعقيم،\nوحالات الناس بتسافر لها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "عيادة د. عاصم عبيد البيطرية — طنطا",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "جراحة، تعقيم،\nوحالات الناس بتسافر لها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "عيادة د. عاصم عبيد البيطرية — طنطا",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "جراحة، تعقيم،\nوحالات الناس بتسافر لها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "عيادة د. عاصم عبيد البيطرية — طنطا",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "جراحة، تعقيم،\nوحالات الناس بتسافر لها"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "10.jpg"
+  },
+  {
+    "name": "عيادة الشعراء البيطرية",
+    "description": "عيادة بيطرية في دمياط: تطعيم وعلاج ومستلزمات، بمواعيد ليلية.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/sharaa.html",
+    "id": 11,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "عيادة الشعراء البيطرية — دمياط | تطعيم وعلاج ومستلزمات",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "عيادة في دمياط بتفتح لحد ١ بعد منتصف الليل — تطعيم، تحاليل، عمليات، ومستلزمات."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "عيادة الشعراء البيطرية — دمياط | تطعيم وعلاج ومستلزمات",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "عيادة في دمياط بتفتح لحد ١ بعد منتصف الليل — تطعيم، تحاليل، عمليات، ومستلزمات."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "عيادة الشعراء البيطرية — دمياط | تطعيم وعلاج ومستلزمات",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "عيادة في دمياط بتفتح لحد ١ بعد منتصف الليل — تطعيم، تحاليل، عمليات، ومستلزمات."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "عيادة الشعراء البيطرية — دمياط | تطعيم وعلاج ومستلزمات",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "عيادة في دمياط بتفتح لحد ١ بعد منتصف الليل — تطعيم، تحاليل، عمليات، ومستلزمات."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "عيادة الشعراء البيطرية — دمياط | تطعيم وعلاج ومستلزمات",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "عيادة في دمياط بتفتح لحد ١ بعد منتصف الليل — تطعيم، تحاليل، عمليات، ومستلزمات."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "عيادة الشعراء البيطرية — دمياط | تطعيم وعلاج ومستلزمات",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "عيادة في دمياط بتفتح لحد ١ بعد منتصف الليل — تطعيم، تحاليل، عمليات، ومستلزمات."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "11.jpg"
+  },
+  {
+    "name": "قاعة إليا للأفراح",
+    "description": "قاعة أفراح في طنطا: ٤٠٠ مكان، كوشة ودانس فلور، وحجز مباشر.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/elia.html",
+    "id": 12,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "قاعة إليا للأفراح — طنطا | ٤٠٠ مكان · كوشة · دانس فلور",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "٤٠٠ مكان، وساحة في الهوا الطلع\nتتزيّن ليلتك."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "قاعة إليا للأفراح — طنطا | ٤٠٠ مكان · كوشة · دانس فلور",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "٤٠٠ مكان، وساحة في الهوا الطلع\nتتزيّن ليلتك."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "قاعة إليا للأفراح — طنطا | ٤٠٠ مكان · كوشة · دانس فلور",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "٤٠٠ مكان، وساحة في الهوا الطلع\nتتزيّن ليلتك."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "قاعة إليا للأفراح — طنطا | ٤٠٠ مكان · كوشة · دانس فلور",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "٤٠٠ مكان، وساحة في الهوا الطلع\nتتزيّن ليلتك."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "قاعة إليا للأفراح — طنطا | ٤٠٠ مكان · كوشة · دانس فلور",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "٤٠٠ مكان، وساحة في الهوا الطلع\nتتزيّن ليلتك."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "قاعة إليا للأفراح — طنطا | ٤٠٠ مكان · كوشة · دانس فلور",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "٤٠٠ مكان، وساحة في الهوا الطلع\nتتزيّن ليلتك."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "12.jpg"
+  },
+  {
+    "name": "قاعة ريفيرا للمناسبات",
+    "description": "قاعة مناسبات في رأس البر: ٢٠٠ مكان، والسعة والشروط معروفة قبل الحجز.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/riviera.html",
+    "id": 13,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "قاعة ريفيرا للمناسبات · رأس البر",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "قبل ما تحجز القاعة،\nاعرف بالظبط إنت بتحجز إيه."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "قاعة ريفيرا للمناسبات · رأس البر",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "قبل ما تحجز القاعة،\nاعرف بالظبط إنت بتحجز إيه."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "قاعة ريفيرا للمناسبات · رأس البر",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "قبل ما تحجز القاعة،\nاعرف بالظبط إنت بتحجز إيه."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "قاعة ريفيرا للمناسبات · رأس البر",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "قبل ما تحجز القاعة،\nاعرف بالظبط إنت بتحجز إيه."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "قاعة ريفيرا للمناسبات · رأس البر",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "قبل ما تحجز القاعة،\nاعرف بالظبط إنت بتحجز إيه."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "قاعة ريفيرا للمناسبات · رأس البر",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "قبل ما تحجز القاعة،\nاعرف بالظبط إنت بتحجز إيه."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "13.jpg"
+  },
+  {
+    "name": "سامح حسن بيوتي سالون",
+    "description": "سالون نسائي في المنصورة: شعر وبشرة وباديكير، وحجز على واتساب.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/samah/samah.html",
+    "id": 14,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "سامح حسن بيوتي صالون — المنصورة | شعر · بشرة · باديكير",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "الصالون اللي البنات بتروحه عشان حد معيّن بالاسم."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "سامح حسن بيوتي صالون — المنصورة | شعر · بشرة · باديكير",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "الصالون اللي البنات بتروحه عشان حد معيّن بالاسم."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "سامح حسن بيوتي صالون — المنصورة | شعر · بشرة · باديكير",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "الصالون اللي البنات بتروحه عشان حد معيّن بالاسم."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "سامح حسن بيوتي صالون — المنصورة | شعر · بشرة · باديكير",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "الصالون اللي البنات بتروحه عشان حد معيّن بالاسم."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "سامح حسن بيوتي صالون — المنصورة | شعر · بشرة · باديكير",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "الصالون اللي البنات بتروحه عشان حد معيّن بالاسم."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "سامح حسن بيوتي صالون — المنصورة | شعر · بشرة · باديكير",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "الصالون اللي البنات بتروحه عشان حد معيّن بالاسم."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "14.jpg"
+  },
+  {
+    "name": "Rosale Flowers",
+    "description": "ورد المنصورة: بوكيهات وتوصيل ٢٤ ساعة، وتنسيق البوكيه قبل الطلب.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/rosale/rosale.html",
+    "id": 15,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "Rosale Flowers — ورد المنصورة | بوكيهات ورد طبيعي وتوصيل ٢٤ ساعة",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "بوكيه يوصّل الكلام اللي مش عارف تقوله."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "Rosale Flowers — ورد المنصورة | بوكيهات ورد طبيعي وتوصيل ٢٤ ساعة",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "بوكيه يوصّل الكلام اللي مش عارف تقوله."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "Rosale Flowers — ورد المنصورة | بوكيهات ورد طبيعي وتوصيل ٢٤ ساعة",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "بوكيه يوصّل الكلام اللي مش عارف تقوله."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "Rosale Flowers — ورد المنصورة | بوكيهات ورد طبيعي وتوصيل ٢٤ ساعة",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "بوكيه يوصّل الكلام اللي مش عارف تقوله."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "Rosale Flowers — ورد المنصورة | بوكيهات ورد طبيعي وتوصيل ٢٤ ساعة",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "بوكيه يوصّل الكلام اللي مش عارف تقوله."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "Rosale Flowers — ورد المنصورة | بوكيهات ورد طبيعي وتوصيل ٢٤ ساعة",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "بوكيه يوصّل الكلام اللي مش عارف تقوله."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "15.jpg"
+  },
+  {
+    "name": "بصريات ايما",
+    "description": "بصريات في المنصورة: نظارات وعدسات، وتجربة اختيار النظارة قبل الطلب.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/eyama/eyama.html",
+    "id": 16,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "بصريات ايما — المنصورة | نظارات طبية وشمسية وعدسات",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "النظارة الصح\nتبدأ من أول نظرة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "بصريات ايما — المنصورة | نظارات طبية وشمسية وعدسات",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "النظارة الصح\nتبدأ من أول نظرة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "بصريات ايما — المنصورة | نظارات طبية وشمسية وعدسات",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "النظارة الصح\nتبدأ من أول نظرة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "بصريات ايما — المنصورة | نظارات طبية وشمسية وعدسات",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "النظارة الصح\nتبدأ من أول نظرة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "بصريات ايما — المنصورة | نظارات طبية وشمسية وعدسات",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "النظارة الصح\nتبدأ من أول نظرة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "بصريات ايما — المنصورة | نظارات طبية وشمسية وعدسات",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "النظارة الصح\nتبدأ من أول نظرة."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "16.jpg"
+  },
+  {
+    "name": "بدير للستائر والأنتيكات",
+    "description": "ستائر وتفصيل وتركيب في المنصورة، وتجربة تختار فيها لون الستارة وتشوفها على الشباك.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/badeer/badeer.html",
+    "id": 17,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "بدير للستائر والأنتيكات — المنصورة | ستائر · أشجار صناعية · أنتيكات",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "الستارة اللي بتكمّل بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "بدير للستائر والأنتيكات — المنصورة | ستائر · أشجار صناعية · أنتيكات",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "الستارة اللي بتكمّل بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "بدير للستائر والأنتيكات — المنصورة | ستائر · أشجار صناعية · أنتيكات",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "الستارة اللي بتكمّل بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "بدير للستائر والأنتيكات — المنصورة | ستائر · أشجار صناعية · أنتيكات",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "الستارة اللي بتكمّل بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "بدير للستائر والأنتيكات — المنصورة | ستائر · أشجار صناعية · أنتيكات",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "الستارة اللي بتكمّل بيتك"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "بدير للستائر والأنتيكات — المنصورة | ستائر · أشجار صناعية · أنتيكات",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "الستارة اللي بتكمّل بيتك"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "17.jpg"
+  },
+  {
+    "name": "باركاديلو للحيوانات الأليفة",
+    "description": "مستلزمات قطط وكلاب وطيور وأسماك في المنصورة، وتجهيز شنطة العناية لحيوانك قبل الطلب.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/barkadelo/barkadelo.html",
+    "id": 18,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "باركاديلو للحيوانات الأليفة — المنصورة | مستلزمات قطط وكلاب وطيور وأسماك",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "كل حاجة لحيوانك،\nفي مكان واحد"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "باركاديلو للحيوانات الأليفة — المنصورة | مستلزمات قطط وكلاب وطيور وأسماك",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "كل حاجة لحيوانك،\nفي مكان واحد"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "باركاديلو للحيوانات الأليفة — المنصورة | مستلزمات قطط وكلاب وطيور وأسماك",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "كل حاجة لحيوانك،\nفي مكان واحد"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "باركاديلو للحيوانات الأليفة — المنصورة | مستلزمات قطط وكلاب وطيور وأسماك",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "كل حاجة لحيوانك،\nفي مكان واحد"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "باركاديلو للحيوانات الأليفة — المنصورة | مستلزمات قطط وكلاب وطيور وأسماك",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "كل حاجة لحيوانك،\nفي مكان واحد"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "باركاديلو للحيوانات الأليفة — المنصورة | مستلزمات قطط وكلاب وطيور وأسماك",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "كل حاجة لحيوانك،\nفي مكان واحد"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "18.jpg"
+  },
+  {
+    "name": "ديزني لاند — حضانة أطفال",
+    "description": "حضانة أطفال في مدينة مبارك بالمنصورة: فصول وألعاب ومساحات لعب، وحجز زيارة لطفلك.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/disney/disney.html",
+    "id": 19,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "ديزني لاند — حضانة أطفال بالمنصورة | Disney Land International Nursery",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "مكان بيحبّوا فيه الأطفال\nوبيعلّموهم بحب"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "ديزني لاند — حضانة أطفال بالمنصورة | Disney Land International Nursery",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "مكان بيحبّوا فيه الأطفال\nوبيعلّموهم بحب"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "ديزني لاند — حضانة أطفال بالمنصورة | Disney Land International Nursery",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "مكان بيحبّوا فيه الأطفال\nوبيعلّموهم بحب"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "ديزني لاند — حضانة أطفال بالمنصورة | Disney Land International Nursery",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "مكان بيحبّوا فيه الأطفال\nوبيعلّموهم بحب"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "ديزني لاند — حضانة أطفال بالمنصورة | Disney Land International Nursery",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "مكان بيحبّوا فيه الأطفال\nوبيعلّموهم بحب"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "ديزني لاند — حضانة أطفال بالمنصورة | Disney Land International Nursery",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "مكان بيحبّوا فيه الأطفال\nوبيعلّموهم بحب"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "19.jpg"
+  },
+  {
+    "name": "كارما كار كير ٧٧",
+    "description": "غسيل وتنظيف سيارات في المنصورة: تختار الباكدج وتشوف العربية بتتغسل، وتحجز على واتساب.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/karma/karma.html",
+    "id": 20,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "كارما كار كير ٧٧ · المنصورة | غسيل وتنظيف سيارات",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "غسيل وتنظيف عربيات في المنصورة، بلمعة تفرق"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "كارما كار كير ٧٧ · المنصورة | غسيل وتنظيف سيارات",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "غسيل وتنظيف عربيات في المنصورة، بلمعة تفرق"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "كارما كار كير ٧٧ · المنصورة | غسيل وتنظيف سيارات",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "غسيل وتنظيف عربيات في المنصورة، بلمعة تفرق"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "كارما كار كير ٧٧ · المنصورة | غسيل وتنظيف سيارات",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "غسيل وتنظيف عربيات في المنصورة، بلمعة تفرق"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "كارما كار كير ٧٧ · المنصورة | غسيل وتنظيف سيارات",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "غسيل وتنظيف عربيات في المنصورة، بلمعة تفرق"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "كارما كار كير ٧٧ · المنصورة | غسيل وتنظيف سيارات",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "غسيل وتنظيف عربيات في المنصورة، بلمعة تفرق"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "20.jpg"
+  },
+  {
+    "name": "My Bike Shop",
+    "description": "دراجات وقطع غيار وصيانة في المنصورة: تختار مقاسك ولون عجلتك قبل ما تكلمهم.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/mybike/mybike.html",
+    "id": 21,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "My Bike Shop — المنصورة | دراجات وقطع غيار وصيانة",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "عجلة على مقاسك،\nوصيانة تفهم فيها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "My Bike Shop — المنصورة | دراجات وقطع غيار وصيانة",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "عجلة على مقاسك،\nوصيانة تفهم فيها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "My Bike Shop — المنصورة | دراجات وقطع غيار وصيانة",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "عجلة على مقاسك،\nوصيانة تفهم فيها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "My Bike Shop — المنصورة | دراجات وقطع غيار وصيانة",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "عجلة على مقاسك،\nوصيانة تفهم فيها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "My Bike Shop — المنصورة | دراجات وقطع غيار وصيانة",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "عجلة على مقاسك،\nوصيانة تفهم فيها"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "My Bike Shop — المنصورة | دراجات وقطع غيار وصيانة",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "عجلة على مقاسك،\nوصيانة تفهم فيها"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "21.jpg"
+  },
+  {
+    "name": "دراي كلين سوبر ستار ٢",
+    "description": "غسيل وكوي وتنظيف جاف في المنصورة، والصفحة بتجهّز رسالة الطلب بالميعاد والسعر.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/superstar/superstar.html",
+    "id": 22,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "دراي كلين سوبر ستار ٢ — المنصورة | غسيل · كوي · تنظيف جاف",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "الغسيل بيرجع زي الجديد — والبقع بتشيل قبل ما تدفع."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "دراي كلين سوبر ستار ٢ — المنصورة | غسيل · كوي · تنظيف جاف",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "الغسيل بيرجع زي الجديد — والبقع بتشيل قبل ما تدفع."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "دراي كلين سوبر ستار ٢ — المنصورة | غسيل · كوي · تنظيف جاف",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "الغسيل بيرجع زي الجديد — والبقع بتشيل قبل ما تدفع."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "دراي كلين سوبر ستار ٢ — المنصورة | غسيل · كوي · تنظيف جاف",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "الغسيل بيرجع زي الجديد — والبقع بتشيل قبل ما تدفع."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "دراي كلين سوبر ستار ٢ — المنصورة | غسيل · كوي · تنظيف جاف",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "الغسيل بيرجع زي الجديد — والبقع بتشيل قبل ما تدفع."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "دراي كلين سوبر ستار ٢ — المنصورة | غسيل · كوي · تنظيف جاف",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "الغسيل بيرجع زي الجديد — والبقع بتشيل قبل ما تدفع."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "22.jpg"
+  },
+  {
+    "name": "M&S Gift Gallery — هدايا وشنط",
+    "description": "هدايا ودباديب وشنط واكسسوارات في المنصورة: تختار المناسبة ولون العلبة والعلبة بتتفتح على الشاشة، وبعدين تبعت الطلب على واتساب.",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/msgift/msgift.html",
+    "id": 23,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "M&S Gift Gallery — المنصورة | هدايا واكسسوارات وشنط",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "هدية على قد المناسبة"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "M&S Gift Gallery — المنصورة | هدايا واكسسوارات وشنط",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "هدية على قد المناسبة"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "M&S Gift Gallery — المنصورة | هدايا واكسسوارات وشنط",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "هدية على قد المناسبة"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "M&S Gift Gallery — المنصورة | هدايا واكسسوارات وشنط",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "هدية على قد المناسبة"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "M&S Gift Gallery — المنصورة | هدايا واكسسوارات وشنط",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "هدية على قد المناسبة"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "M&S Gift Gallery — المنصورة | هدايا واكسسوارات وشنط",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "هدية على قد المناسبة"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "23.jpg"
+  },
+  {
+    "name": "EduBridge original",
+    "url": "https://hakimhager35-svg.github.io/Edubridge/",
+    "id": 24,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "EduBridge | مرشد تعلّم للمواضيع المتاحة",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "اسأل وجرّب.\nوافهم خطوة بخطوة."
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "24.jpg"
+  },
+  {
+    "name": "Concept Sites",
+    "url": "https://hakimhager35-svg.github.io/concept-sites/",
+    "id": 25,
+    "checks": [
+      {
+        "width": 360,
+        "status": 200,
+        "title": "concept sites | concept-sites",
+        "scrollWidth": 360,
+        "viewport": 360,
+        "brokenImages": [],
+        "headings": [
+          "concept-sites",
+          "concept sites"
+        ],
+        "errors": []
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "title": "concept sites | concept-sites",
+        "scrollWidth": 390,
+        "viewport": 390,
+        "brokenImages": [],
+        "headings": [
+          "concept-sites",
+          "concept sites"
+        ],
+        "errors": []
+      },
+      {
+        "width": 768,
+        "status": 200,
+        "title": "concept sites | concept-sites",
+        "scrollWidth": 768,
+        "viewport": 768,
+        "brokenImages": [],
+        "headings": [
+          "concept-sites",
+          "concept sites"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1024,
+        "status": 200,
+        "title": "concept sites | concept-sites",
+        "scrollWidth": 1024,
+        "viewport": 1024,
+        "brokenImages": [],
+        "headings": [
+          "concept-sites",
+          "concept sites"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "title": "concept sites | concept-sites",
+        "scrollWidth": 1440,
+        "viewport": 1440,
+        "brokenImages": [],
+        "headings": [
+          "concept-sites",
+          "concept sites"
+        ],
+        "errors": []
+      },
+      {
+        "width": 1920,
+        "status": 200,
+        "title": "concept sites | concept-sites",
+        "scrollWidth": 1920,
+        "viewport": 1920,
+        "brokenImages": [],
+        "headings": [
+          "concept-sites",
+          "concept sites"
+        ],
+        "errors": []
+      }
+    ],
+    "preview": "25.jpg"
+  }
+]
